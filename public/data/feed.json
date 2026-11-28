@@ -1,10 +1,66 @@
 {
-  "generatedAt": "2026-11-28T12:54:15.962Z",
-  "fetchedAt": "2026-11-28T12:54:15.958Z",
+  "generatedAt": "2026-11-28T20:52:42.678Z",
+  "fetchedAt": "2026-11-28T20:52:42.675Z",
   "sourceCount": 25,
-  "itemCount": 183,
+  "itemCount": 180,
   "totalItemCount": 822,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+      "title": "Can a Language Model Write Like an Economist?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […]",
+      "publishedAt": "2026-11-28T19:24:06.000Z",
+      "articleId": "a88275852dd06da5"
+    },
+    {
+      "id": "Construction Physics:https://www.construction-physics.com/p/reading-list-11282026",
+      "title": "Reading List 11/28/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-11282026",
+      "source": "Construction Physics",
+      "sourceUrl": "https://www.construction-physics.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Prefab startup Boxabl’s struggles, Asian electricity demand, SpaceX’s “Starmind” satellite constellation, Anthropic’s internal compute use, and more.",
+      "publishedAt": "2026-11-28T18:16:29.000Z",
+      "articleId": "e6d4234f4e8257f0"
+    },
+    {
+      "id": "Noahpinion:https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
+      "title": "It’s now or never for permitting reform in Congress",
+      "url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
+      "source": "Noahpinion",
+      "sourceUrl": "https://www.noahpinion.blog/",
+      "access": "open",
+      "summary": "A guest post by Alec Stapp of the Institute for Progress",
+      "publishedAt": "2026-11-28T17:17:22.000Z",
+      "articleId": "d114f4238c8d75c2"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
+      "title": "Saturday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living traditional […]",
+      "publishedAt": "2026-11-28T15:29:06.000Z",
+      "articleId": "6173317589039f89"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-november-23-27",
+      "title": "The Week That Was (November 23-27, 2026)",
+      "url": "https://neilpaine.substack.com/p/the-week-that-was-november-23-27",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
+      "publishedAt": "2026-11-28T10:01:54.000Z",
+      "articleId": "481f55e3435197fa"
+    },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/icafdgyupfcus58qpg98r5yjou17eje6mdz5dsrw.html",
       "title": "Turn Your Leftover Turkey Into These Turkey and Egg Rice Bowls",
@@ -362,17 +418,6 @@
       "articleId": "01462423d248bd6e"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html?utm_source=rss&utm_medium=rss&utm_campaign=avoiding-disempowerment-through-protectionism",
-      "title": "Avoiding disempowerment through protectionism?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Recently many people are debating whether AI will lead to our disempowerment. One simple example is that we might use AI to pursue or solve various intellectual tasks for us, rather than doing it ourselves. So say there are twenty important math problems, and we let the AIs (with some human guidance) take a crack […]",
-      "publishedAt": "2026-11-25T05:44:00.000Z",
-      "articleId": "c33853bbca40bbe6"
-    },
-    {
       "id": "Walking the World:https://walkingtheworld.substack.com/p/sioux-falls-a-twin-city-dust-up-and",
       "title": "Sioux Falls, a Twin City dust-up, and a bus ride",
       "url": "https://walkingtheworld.substack.com/p/sioux-falls-a-twin-city-dust-up-and",
@@ -418,17 +463,6 @@
       "summary": "WELCOME TO … NBA Thanksgiving",
       "publishedAt": "2026-11-24T20:49:04.000Z",
       "articleId": "b4fbc67baef3c7da"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/gambling-for-goals.html?utm_source=rss&utm_medium=rss&utm_campaign=gambling-for-goals",
-      "title": "Gambling for Goals",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/gambling-for-goals.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Young adults in advanced economies have grown more pessimistic about their economic prospects in recent years. At the same time, gambling-like financial activities have proliferated. We link these trends through a Friedman-Savage (1948) motive: when life goals such as homeownership or marriage seem out of reach, individuals turn to financial gambles. We test this theory […]",
-      "publishedAt": "2026-11-24T19:33:13.000Z",
-      "articleId": "862ae4b89a9c5c52"
     },
     {
       "id": "Silver Bulletin:https://www.natesilver.net/p/ai-is-moving-way-too-fast",
@@ -969,18 +1003,6 @@
       "summary": "Harbaugh has been among the most conservative coaches in the NFL on fourth downs this season. But that hasn't always been his style.",
       "publishedAt": "2026-11-18T12:29:25.000Z",
       "articleId": "6a505a8179ba9e2e"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/what-does-it-mean-to-be-laser-focused",
-      "title": "What does it mean to be “laser-focused on affordability”?",
-      "url": "https://www.slowboring.com/p/what-does-it-mean-to-be-laser-focused",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Policy consensus is harder than agreeing on a slogan.",
-      "publishedAt": "2026-11-18T11:03:10.000Z",
-      "articleId": "bc33c40349da17b9"
     },
     {
       "id": "Stratechery:https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
@@ -2008,62 +2030,6 @@
       "summary": "Thoughts about fiction, and reviews of Stendhal, Nabokov, and others",
       "publishedAt": "2026-10-29T23:43:14.000Z",
       "articleId": "82ac39c1340e4249"
-    },
-    {
-      "id": "Understanding AI:https://www.understandingai.org/p/anthropics-financials-are-surprisingly",
-      "title": "Anthropic’s financials are surprisingly strong",
-      "url": "https://www.understandingai.org/p/anthropics-financials-are-surprisingly",
-      "source": "Understanding AI",
-      "sourceUrl": "https://www.understandingai.org/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "What I learned reading all 421 pages of the Anthropic S-1",
-      "publishedAt": "2026-10-29T19:10:41.000Z",
-      "articleId": "f7d0f7defa946d5d"
-    },
-    {
-      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/the-worst-taylor-swift-song",
-      "title": "The Worst Taylor Swift Song",
-      "url": "https://www.cantgetmuchhigher.com/p/the-worst-taylor-swift-song",
-      "source": "Can't Get Much Higher",
-      "sourceUrl": "https://www.cantgetmuchhigher.com/",
-      "access": "open",
-      "summary": "Because everyone writes a bad song sometimes",
-      "publishedAt": "2026-10-29T17:31:18.000Z",
-      "articleId": "63370c693f4cf053"
-    },
-    {
-      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/links-for-october-2026",
-      "title": "Links For October 2026",
-      "url": "https://www.astralcodexten.com/p/links-for-october-2026",
-      "source": "Astral Codex Ten",
-      "sourceUrl": "https://www.astralcodexten.com/",
-      "access": "open",
-      "summary": "...",
-      "publishedAt": "2026-10-29T16:33:24.000Z",
-      "articleId": "b350d1b0d0011128"
-    },
-    {
-      "id": "Construction Physics:https://www.construction-physics.com/p/a-new-kind-of-chemistry",
-      "title": "A New Kind of Chemistry",
-      "url": "https://www.construction-physics.com/p/a-new-kind-of-chemistry",
-      "source": "Construction Physics",
-      "sourceUrl": "https://www.construction-physics.com/",
-      "access": "open",
-      "summary": "Thanks to Kyle Schiller at Marathon Fusion for conversations and information that informed this essay.",
-      "publishedAt": "2026-10-29T15:45:10.000Z",
-      "articleId": "2ba8a7682a9afdce"
-    },
-    {
-      "id": "Works in Progress:https://www.worksinprogress.news/p/join-us-at-building-abundance-how",
-      "title": "Join us at Building Abundance: How Britain can flourish in the age of AI",
-      "url": "https://www.worksinprogress.news/p/join-us-at-building-abundance-how",
-      "source": "Works in Progress",
-      "sourceUrl": "https://www.worksinprogress.news/",
-      "access": "open",
-      "summary": "A Works in Progress conference on growth, state capacity and AI at the London School of Economics on December 3rd.",
-      "publishedAt": "2026-10-29T13:25:37.000Z",
-      "articleId": "0e9759b715678109"
     }
   ],
   "weather": null,
@@ -2162,7 +2128,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 3,
+      "itemCount": 4,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2186,7 +2152,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 13,
+      "itemCount": 12,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
