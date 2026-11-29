@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-29T01:59:22.316Z",
-  "fetchedAt": "2026-11-29T01:59:22.314Z",
+  "generatedAt": "2026-11-29T10:14:42.496Z",
+  "fetchedAt": "2026-11-29T10:14:42.493Z",
   "sourceCount": 25,
-  "itemCount": 184,
-  "totalItemCount": 852,
+  "itemCount": 179,
+  "totalItemCount": 812,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+      "title": "Can America grow its way out of debt?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% […]",
+      "publishedAt": "2026-11-29T06:05:34.000Z",
+      "articleId": "d9cdc9eb428d69c5"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
       "title": "Can a Language Model Write Like an Economist?",
@@ -396,17 +407,6 @@
       "articleId": "b9b01057701701dc"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html?utm_source=rss&utm_medium=rss&utm_campaign=how-did-the-united-states-become-a-lawyerly-society",
-      "title": "How did the United States become a lawyerly society?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Between 1970 and 1990 the U.S. legal services industry underwent a dramatic demand shift. Its employment share more than doubled and the relative wages of lawyers rose by 60%, in contrast to stability before and after. We attribute this shift to three related changes in the legal environment: a wave of new legislation and regulation […]",
-      "publishedAt": "2026-11-25T10:18:10.000Z",
-      "articleId": "d3607ab8f639d520"
-    },
-    {
       "id": "Neil Paine:https://neilpaine.substack.com/p/thanksgiving-football-has-two-main",
       "title": "Thanksgiving Football Has Two Main Courses",
       "url": "https://neilpaine.substack.com/p/thanksgiving-football-has-two-main",
@@ -530,18 +530,6 @@
       "summary": "Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won't be the last.",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "articleId": "a4a70966ff708941"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-mets-are-baseballs-ultimate-salary",
-      "title": "The Mets Are Baseball’s Ultimate Salary-Cap Rorschach Test",
-      "url": "https://neilpaine.substack.com/p/the-mets-are-baseballs-ultimate-salary",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Do moves like the $450 million Steve Cohen just dropped for Tarik Skubal mean MLB should or shouldn’t have a cap? Yes.",
-      "publishedAt": "2026-11-24T10:01:58.000Z",
-      "articleId": "39c09fb9ce297c4f"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/why-the-new-right-is-failing",
@@ -678,18 +666,6 @@
       "articleId": "084ac8aec48a1178"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-nhls-thanksgiving-playoff-rule",
-      "title": "The NHL’s Thanksgiving Playoff Rule Is No Turkey",
-      "url": "https://neilpaine.substack.com/p/the-nhls-thanksgiving-playoff-rule",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Hockey’s longstanding rule of thumb holds up: Nearly 77% of teams in playoff position on Turkey Day go on to qualify. But which spots does this year’s model see changing hands?",
-      "publishedAt": "2026-11-23T10:02:52.000Z",
-      "articleId": "e6fe5ef040f05a06"
-    },
-    {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7793452/2026/11/22/new-york-giants-jacksonville-jaguars-result-score/",
       "title": "Giants defense torments Jaguars en route to signature win: Is NY a real contender?",
       "url": "https://www.nytimes.com/athletic/7793452/2026/11/22/new-york-giants-jacksonville-jaguars-result-score/",
@@ -771,17 +747,6 @@
       "articleId": "1f06122ff64f993f"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-november-16-20",
-      "title": "The Week That Was (November 16-20, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-november-16-20",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-11-21T10:01:38.000Z",
-      "articleId": "0eccd30334326bd7"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/down-in-dc/",
       "title": "2026.47: Down in DC",
       "url": "https://stratechery.com/2026/down-in-dc/",
@@ -859,17 +824,6 @@
       "summary": "Maybe this is the wrong frame for the AI safety discussion.",
       "publishedAt": "2026-11-20T10:13:06.000Z",
       "articleId": "5eaa9c7e7b032f26"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/dusty-bakers-greatness-followed-him",
-      "title": "Dusty Baker’s Greatness Followed Him Everywhere",
-      "url": "https://neilpaine.substack.com/p/dusty-bakers-greatness-followed-him",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "As Cooperstown considers his Hall of Fame case, Baker’s ability to get the most out of five very different teams matters as much as the World Series ring he finally won.",
-      "publishedAt": "2026-11-20T10:02:24.000Z",
-      "articleId": "82cc0c88299f846f"
     },
     {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/1v5rmcxb6g9gewr6gdeys2m22o1lail9tqhryo1p.html",
@@ -992,18 +946,6 @@
       "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
       "publishedAt": "2026-11-19T11:00:00.000Z",
       "articleId": "1810ca1f74cea5bd"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/ucla-is-currently-the-college-football",
-      "title": "UCLA Is Currently the College Football Playoff’s Main Character",
-      "url": "https://neilpaine.substack.com/p/ucla-is-currently-the-college-football",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The unbeaten Bruins could earn a bye, host a playoff game... or miss the field entirely. My (experimental) forecast shows what’s riding on college football’s final two regular-season weekends.",
-      "publishedAt": "2026-11-19T10:02:06.000Z",
-      "articleId": "6f55dd49c6234f9b"
     },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/kumvalzu18zb4srgcheyhitn2rhel14ek6z7hmbr.html",
@@ -2094,10 +2036,10 @@
     {
       "name": "Tyler Cowen's Ethnic Dining Guide",
       "url": "https://tylercowensethnicdiningguide.com/",
-      "mode": "rss",
-      "itemCount": 10,
+      "mode": "failed",
+      "itemCount": 0,
       "feedUrl": "https://tylercowensethnicdiningguide.com/index.php/feed/",
-      "error": null
+      "error": "Status code 415"
     },
     {
       "name": "Astral Codex Ten",
@@ -2126,16 +2068,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2166,16 +2108,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss",
-      "itemCount": 15,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss",
-      "itemCount": 9,
+      "mode": "rss-proxy",
+      "itemCount": 4,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
