@@ -1,10 +1,55 @@
 {
-  "generatedAt": "2026-11-30T01:54:21.867Z",
-  "fetchedAt": "2026-11-30T01:54:21.864Z",
+  "generatedAt": "2026-11-30T11:28:43.923Z",
+  "fetchedAt": "2026-11-30T11:28:43.920Z",
   "sourceCount": 25,
-  "itemCount": 180,
+  "itemCount": 181,
   "totalItemCount": 823,
   "items": [
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/you-can-just-say-true-things",
+      "title": "You can just say true things",
+      "url": "https://www.slowboring.com/p/you-can-just-say-true-things",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Men are taller than women, winning Michigan by seven in a D+14 year is a poor result, and more",
+      "publishedAt": "2026-11-30T11:01:53.000Z",
+      "articleId": "ca9a6f9832faef64"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "title": "Agentic Commerce and Cart Construction",
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "articleId": "b5b9f4583c4fea23"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html?utm_source=rss&utm_medium=rss&utm_campaign=words-of-wisdom-18",
+      "title": "Words of wisdom",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "IMO the way this is all playing out validates the idea that the best possible world is one or two leading US labs who are at the frontier can coordinate with industry and authorities around safety rather than Chinese companies or open models leading the frontier From Adam Ozimek, referring to very recent advances in […]",
+      "publishedAt": "2026-11-30T07:34:59.000Z",
+      "articleId": "215e799ebf4e2819"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
+      "title": "What I’ve been reading",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Stephen H. Smith, Albion’s Glory: A Celebration of Twentieth Century English Composers. Do you wish to know which works by Herbert Howells to listen to and why? If so, this is the book for you. And yes that is I. Wasif Jawhariyyeh, The Storyteller of Jerusalem: The Life and Times of Wasif Jawhariyyeh, 1904-1948. An […]",
+      "publishedAt": "2026-11-30T06:07:24.000Z",
+      "articleId": "a619c87f8dc982bc"
+    },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7823474/2026/11/29/giants-gritty-win-colts-john-harbaugh/",
       "title": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts",
@@ -37,6 +82,17 @@
       "summary": "The Giants struggled but escaped thanks to two scores Xavier Gipson, recently signed off the Eagles' practice squad.",
       "publishedAt": "2026-11-29T21:14:20.000Z",
       "articleId": "f9d3f853754abcd7"
+    },
+    {
+      "id": "Scott Sumner:https://scottsumner.substack.com/p/teds-15-questions",
+      "title": "Ted’s 15 questions",
+      "url": "https://scottsumner.substack.com/p/teds-15-questions",
+      "source": "Scott Sumner",
+      "sourceUrl": "https://scottsumner.substack.com/",
+      "access": "open",
+      "summary": "Random thoughts on various topics",
+      "publishedAt": "2026-11-29T19:44:54.000Z",
+      "articleId": "177d542095af5cf9"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn",
@@ -351,17 +407,6 @@
       "articleId": "43516e3e4ec43c98"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html?utm_source=rss&utm_medium=rss&utm_campaign=what-we-are-grateful-for",
-      "title": "What we are grateful for",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Here is The Free Press symposium. Here is an excerpt from my piece, which has a chance of turning out to be prescient by a day: Since I was born in 1962, what has been the biggest fundamental theoretical breakthrough? We put a man on the moon and built the internet, but what about on […]",
-      "publishedAt": "2026-11-26T12:14:54.000Z",
-      "articleId": "c0e7b81f35ebf4e5"
-    },
-    {
       "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-revisiting",
       "title": "“The Argument” podcast, ad free: Revisiting the affirmative action debate",
       "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-revisiting",
@@ -372,17 +417,6 @@
       "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
       "publishedAt": "2026-11-26T11:01:59.000Z",
       "articleId": "55bf6364962d3705"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html?utm_source=rss&utm_medium=rss&utm_campaign=five-facts-about-stablecoins",
-      "title": "Five Facts About Stablecoins",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply, velocity has risen sharply, and transactions have shifted toward low-value transfers. Second, using transaction timing to refine exchange-based attribution, we find activity spread across […]",
-      "publishedAt": "2026-11-26T10:50:37.000Z",
-      "articleId": "0f25ea3006fb43f8"
     },
     {
       "id": "Neil Paine:https://neilpaine.substack.com/p/the-college-football-playoffs-perfect",
@@ -981,18 +1015,6 @@
       "articleId": "77b069b7d61a27ba"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-why-b47",
-      "title": "“The Argument” podcast, ad free: Why is Gen Z so mad?",
-      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-why-b47",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
-      "publishedAt": "2026-11-19T11:02:02.000Z",
-      "articleId": "090d1f26fac7206a"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
       "title": "An Interview With Eric Seufert About Agentic Commerce",
       "url": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
@@ -1397,17 +1419,6 @@
       "summary": "Commanders QB Jayden Daniels throws a last-minute go-ahead touchdown to Stefon Diggs after his first two interceptions of the season.",
       "publishedAt": "2026-11-13T04:22:45.000Z",
       "articleId": "24c9a40076589abc"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/",
-      "title": "Sharp Tech on Video: Nvidia After Jensen Huang, Ominous News for American AI, D.C. Gets Its Revenge",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-      "publishedAt": "2026-11-13T03:47:52.000Z",
-      "articleId": "0541c22cacf27977"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/ai-company-employees-should-unionize",
