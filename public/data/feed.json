@@ -1,10 +1,121 @@
 {
-  "generatedAt": "2026-12-01T19:06:47.874Z",
-  "fetchedAt": "2026-12-01T19:06:47.871Z",
+  "generatedAt": "2026-12-02T15:36:57.852Z",
+  "fetchedAt": "2026-12-02T15:36:57.849Z",
   "sourceCount": 25,
-  "itemCount": 185,
-  "totalItemCount": 823,
+  "itemCount": 186,
+  "totalItemCount": 821,
   "items": [
+    {
+      "id": "Works in Progress:https://www.worksinprogress.news/p/why-is-pop-culture-dying",
+      "title": "Why is pop culture dying?",
+      "url": "https://www.worksinprogress.news/p/why-is-pop-culture-dying",
+      "source": "Works in Progress",
+      "sourceUrl": "https://www.worksinprogress.news/",
+      "access": "open",
+      "summary": "The internet is destroying film, music, books and television. Worse is to come.",
+      "publishedAt": "2026-12-02T14:40:47.000Z",
+      "articleId": "4161ef2fcf706143"
+    },
+    {
+      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/last-waltzers-an-album-a-day",
+      "title": "Last Waltzers: An Album a Day",
+      "url": "https://www.cantgetmuchhigher.com/p/last-waltzers-an-album-a-day",
+      "source": "Can't Get Much Higher",
+      "sourceUrl": "https://www.cantgetmuchhigher.com/",
+      "access": "open",
+      "summary": "Featuring Neil Young, Eric Clapton, Joni Mitchell, and others",
+      "publishedAt": "2026-12-02T14:31:10.000Z",
+      "articleId": "10e2779e2fcd43ca"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling",
+      "title": "The Great Levelling",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "In an important new paper, Andrés Irarrázaval, who is on the job market from LSE, shows that income inequality has fallen much more than we think when measured in a realistic manner: This paper reveals a global Great Levelling, hidden by standard top income shares. The average top 1% share of national income was 18% […]",
+      "publishedAt": "2026-12-02T12:18:13.000Z",
+      "articleId": "e86dd55528e26a3d"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/medicare-for-all",
+      "title": "How to pay for Medicare for All",
+      "url": "https://www.slowboring.com/p/medicare-for-all",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The numbers are big, but it works fine — then comes the hard part.",
+      "publishedAt": "2026-12-02T11:02:21.000Z",
+      "articleId": "de68ba0770daec1f"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "articleId": "693c26f8d442ae8c"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
+      "title": "Henry Oliver on AI and writing styles",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "I have a more “jagged” view of this situation. Rather than “AI is clearly able to beat a human being in a blinded test of writing ability” I would say that a particular sub-set of modern writing is being taken over by AI submissions, or, perhaps, a sub-set of the literati who do the judging. […]",
+      "publishedAt": "2026-12-02T08:12:49.000Z",
+      "articleId": "bb91f36d5a5e610a"
+    },
+    {
+      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
+      "title": "The One Comment All The Real Effective Altruists Had About “The Altruists”",
+      "url": "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
+      "source": "Astral Codex Ten",
+      "sourceUrl": "https://www.astralcodexten.com/",
+      "access": "open",
+      "summary": "...",
+      "publishedAt": "2026-12-02T06:57:11.000Z",
+      "articleId": "8005fb12bfa2cc86"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
+      "title": "Testing Greg Clark’s views on genetics and social status",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "From a new NBER working paper by Zachary Ward: A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in […]",
+      "publishedAt": "2026-12-02T05:30:11.000Z",
+      "articleId": "2a47e159e8cd66eb"
+    },
+    {
+      "id": "David French (NYT):https://www.nytimes.com/2026/11/26/opinion/charity-holiday-gift-epilepsy.html",
+      "title": "Donate This Holiday Season: CURE Epilepsy Needs Your Help",
+      "url": "https://www.nytimes.com/2026/11/26/opinion/charity-holiday-gift-epilepsy.html",
+      "source": "David French (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/david-french",
+      "access": "paywalled",
+      "summary": "Unlikely friends, a common cause.",
+      "publishedAt": "2026-12-02T00:57:55.000Z",
+      "articleId": "baced0437e7e7c79"
+    },
+    {
+      "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/66b11132ep251yz3v3qec731kfqfoh9vzdm3awnc.html",
+      "title": "Money Stuff: All the Bonds Are for AI",
+      "url": "https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/66b11132ep251yz3v3qec731kfqfoh9vzdm3awnc.html",
+      "source": "Money Stuff (Bloomberg)",
+      "sourceUrl": "https://www.bloomberg.com/account/newsletters/money-stuff",
+      "access": "open",
+      "summary": "All the Bonds Are for AI Fear, secrets, leisure, hoax. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser AA vs A The standard theory is that the price of a financial asset is determined by its systematic risk. An asset that pays $100 96% of the time but $0 in the 4% of cases when the stock market crashes has a lot of systematic risk, so it is less desirable than an asset that pays $100 95% of the time, but $0 in the 5% of cases when there’s a hurricane or whatever. The thing that markets should price is not risk but systematic risk: not just the probability of losing money, but also the correlation with the rest of the market. Because, the theory goes, you can diversify away idiosyncratic risk: Buy a bunch of uncorrelated assets, and if one loses money the rest will be fine. But you can’t diversify away systematic risk: If the market goes down, everything correlated with the market goes down at the same time. “The required risk premium for any asset … reflects its covariation with bad times,” writes Antti Ilmanen . A credit rating, on the other hand, is more or less a judgment about how likely a company is to pay its debts. [1] A company that makes lots of money can probably pay its debts more easily than one that makes less money, so it should have a higher credit rating. But that doesn’t mean that its bonds should have a higher price (or lower yield). A company with a 97% probability of paying back its debts, with that probability 100% correlated with the broad market, should probably have a higher credit rating than a company with a 95% probability of paying back its debts, with that probability totally random and uncorrelated with anything else. The first company is safer . But the first company might have to pay more interest on its bonds, because it has more systematic risk , and that is what the market prices. We have discussed this fact before . There’s a well-known paper — “ Economic Catastrophe Bonds ,” by Joshua Coval, Jakub Jurek and Erik Stafford — pointing out that (1) investors sometimes get this wrong and (2) especially in the mortgage-backed securities market leading up to the 2008 global financial crisis. “In fixed income markets,” they write, “many investors focus exclusively on estimates of expected payoffs, such as credit ratings, without considering the state of the...",
+      "publishedAt": "2026-12-02T00:31:53.921Z",
+      "articleId": "13348ac4ab475c27"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
       "title": "Michael Caine, RIP",
@@ -26,6 +137,18 @@
       "summary": "1. A quick take on post-quantum lattice-based algorithms. 2. Is this the socialist left-wing vision for Europe? How about financial repression, implied tax hikes, partial default on debt, inflation, and then…what…? “National sovereignty”? “Call the opponents fascists”? Avoid “austerity” by confiscating the resources up front? Where is the part of the picture where the economy […]",
       "publishedAt": "2026-12-01T17:31:23.000Z",
       "articleId": "571f12a834b293c6"
+    },
+    {
+      "id": "The Lowe Post:https://zachlowe.substack.com/p/golden-state-warriors-steph-curry-trade-rumors",
+      "title": "The Warriors Still Have a Hand to Play",
+      "url": "https://zachlowe.substack.com/p/golden-state-warriors-steph-curry-trade-rumors",
+      "source": "The Lowe Post",
+      "sourceUrl": "https://zachlowe.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "I expect Golden State to be aggressive ahead of the trade deadline. Where that might lead, exactly, is unclear.",
+      "publishedAt": "2026-12-01T17:06:36.000Z",
+      "articleId": "25813f92ad1b4d64"
     },
     {
       "id": "Silver Bulletin:https://www.natesilver.net/p/the-media-has-newsletter-envy",
@@ -103,6 +226,18 @@
       "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
       "publishedAt": "2026-12-01T11:00:00.000Z",
       "articleId": "222e2e47849f841c"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/did-michael-irvin-have-the-greatest",
+      "title": "Did Michael Irvin Have the Greatest Peak of Any NFL Receiver?",
+      "url": "https://neilpaine.substack.com/p/did-michael-irvin-have-the-greatest",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The Playmaker couldn’t compete with Jerry Rice in terms of longevity. But even so, his five-year run from 1991-95 stands up against anybody’s in NFL history.",
+      "publishedAt": "2026-12-01T10:01:26.000Z",
+      "articleId": "a539497b1bc2d508"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
@@ -204,17 +339,6 @@
       "summary": "1. “A study of classical concertgoers has revealed that over a quarter admit to “faking” their enjoyment of the music being performed. More than a third, meanwhile, admit to having willed a piece to end, and many even try to count the pages of music the violinist has left to play. And over 10 per […]",
       "publishedAt": "2026-11-30T16:58:10.000Z",
       "articleId": "a9865e8a18d14336"
-    },
-    {
-      "id": "David French (NYT):https://www.nytimes.com/2026/11/26/opinion/charity-holiday-gift-epilepsy.html",
-      "title": "Donate This Holiday Season: CURE Epilepsy Needs Your Help",
-      "url": "https://www.nytimes.com/2026/11/26/opinion/charity-holiday-gift-epilepsy.html",
-      "source": "David French (NYT)",
-      "sourceUrl": "https://www.nytimes.com/by/david-french",
-      "access": "paywalled",
-      "summary": "Unlikely friends, a common cause.",
-      "publishedAt": "2026-11-30T15:43:28.000Z",
-      "articleId": "baced0437e7e7c79"
     },
     {
       "id": "Works in Progress:https://www.worksinprogress.news/p/the-greatest-architect-youve-never",
@@ -396,28 +520,6 @@
       "articleId": "05e0a829e47e8d15"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
-      "title": "Can America grow its way out of debt?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% […]",
-      "publishedAt": "2026-11-29T06:05:34.000Z",
-      "articleId": "d9cdc9eb428d69c5"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
-      "title": "Can a Language Model Write Like an Economist?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […]",
-      "publishedAt": "2026-11-28T19:24:06.000Z",
-      "articleId": "a88275852dd06da5"
-    },
-    {
       "id": "Construction Physics:https://www.construction-physics.com/p/reading-list-11282026",
       "title": "Reading List 11/28/2026",
       "url": "https://www.construction-physics.com/p/reading-list-11282026",
@@ -439,17 +541,6 @@
       "summary": "A guest post by Alec Stapp of the Institute for Progress",
       "publishedAt": "2026-11-28T17:17:22.000Z",
       "articleId": "d114f4238c8d75c2"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
-      "title": "Saturday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living traditional […]",
-      "publishedAt": "2026-11-28T15:29:06.000Z",
-      "articleId": "6173317589039f89"
     },
     {
       "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-november-23-27",
@@ -541,18 +632,6 @@
       "articleId": "316d9396276980f4"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-nbas-possession-maxxers-are-having",
-      "title": "The NBA’s Possession-Maxxers Are Having It Both Ways",
-      "url": "https://neilpaine.substack.com/p/the-nbas-possession-maxxers-are-having",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "For decades, teams who took more shots tended to score less efficiently. Now that relationship has reversed, helping explain why winning the shot-attempt battle suddenly means winning more games, too.",
-      "publishedAt": "2026-11-27T10:02:22.000Z",
-      "articleId": "b63bbd6bea4e9ac9"
-    },
-    {
       "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/does-thanksgiving-music-exist-c1e",
       "title": "Does Thanksgiving Music Exist?",
       "url": "https://www.cantgetmuchhigher.com/p/does-thanksgiving-music-exist-c1e",
@@ -574,17 +653,6 @@
       "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
       "publishedAt": "2026-11-26T11:01:59.000Z",
       "articleId": "55bf6364962d3705"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-college-football-playoffs-perfect",
-      "title": "The College Football Playoff’s Perfect Thanksgiving Chaos Recipes",
-      "url": "https://neilpaine.substack.com/p/the-college-football-playoffs-perfect",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "Which rivalry-weekend results would leave the selection committee with the biggest mess on its plate?",
-      "publishedAt": "2026-11-26T10:01:24.000Z",
-      "articleId": "b6db3cfed90ffe88"
     },
     {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/8rtyms2a335td4zw9eklfix9qmtvq2haq5v6wzis.html",
@@ -1005,30 +1073,6 @@
       "articleId": "4af6bbd7818224cd"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/live-podcast-and-a-discount",
-      "title": "Live podcast — and a discount!",
-      "url": "https://www.slowboring.com/p/live-podcast-and-a-discount",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Jerusalem and I are doing our very first live edition of The Argument, and we’re offering paid subscribers a discount on tickets.",
-      "publishedAt": "2026-11-20T16:03:07.000Z",
-      "articleId": "68c1ed13b1cf9483"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-health-insurance-premium-fix",
-      "title": "The health insurance premium fix that everyone hates",
-      "url": "https://www.slowboring.com/p/the-health-insurance-premium-fix",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Plus dad books, future stars, Flock cameras, and more",
-      "publishedAt": "2026-11-20T11:01:58.000Z",
-      "articleId": "54cc77f8b7fcfe0e"
-    },
-    {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7796615/2026/11/20/giants-jaguars-preview-week-11-harbaugh-skattebo/",
       "title": "Giants' schedule ramps up in difficulty with Sunday's game against Jaguars",
       "url": "https://www.nytimes.com/athletic/7796615/2026/11/20/giants-jaguars-preview-week-11-harbaugh-skattebo/",
@@ -1264,17 +1308,6 @@
       "articleId": "971c77c02835c252"
     },
     {
-      "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/d5pzn0wr6gfxbzflgjxfojdk1sj190idj8tsdo3w.html",
-      "title": "Money Stuff: The Agents Will Trade the Bonds",
-      "url": "https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/d5pzn0wr6gfxbzflgjxfojdk1sj190idj8tsdo3w.html",
-      "source": "Money Stuff (Bloomberg)",
-      "sourceUrl": "https://www.bloomberg.com/account/newsletters/money-stuff",
-      "access": "open",
-      "summary": "The Agents Will Trade the Bonds MEV, SBF, Martha Stewart, Pokemon. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser Agent bond traders Here is one way to do a trade: Me: I will pay $98 for your thing. You: I will sell it to you for $100. Me: I can pay $98.50. You: I can go to $99.50. Me: I could do $98.75 You: I could do $99.25. Me: What if I paid $98.90? You: What if you paid $99.10? Me: $98.95? You: $99.05? Me: Okay $98.97, final bid. You: $99.03, final offer. Me: If you can go to $98.99 we’re done. You: If you can get up to $99.01 we’re done. Me: $98.995. You: $99.005. Me: $98.999. You: $99.001. Me: $98.9997. You: $99.0003. I could keep doing this all day, but you got the idea quite some time ago. Is this an efficient use of your or my time? No. Is it an efficient use of an artificial intelligence agent’s time? Also no. But in like three years, the way bond portfolios will work is that some human portfolio manager will call up a robot and briefly describe, in plain English, the characteristics — duration and yield and sector and credit quality and whatever — that she wants in a bond portfolio, and the robot will go out and do the tedious work of finding the right bonds and deciding what to pay for them and negotiating their purchase. And arguably the first step on the path to that future is for the portfolio manager to get an AI agent, and for a dealer bank to get an AI agent, and for the portfolio manager’s bot to connect with the dealer bank’s bot, and for the two bots to negotiate one discrete bond trade within parameters set by humans. What will that negotiation look like? Oh, you could imagine lots of things! PM bot: I know this bond last traded at $100, but that was 20 minutes ago, and since then stocks in this sector have gone down by 0.14%, and my regression model suggests that has reduced credit quality such that the bond should be worth $99.85. Bank bot: No, actually, BBB bonds in other sectors but with similar credit metrics have traded slightly tighter in the last 20 minutes, so my model says you should pay $100.15. Or: PM bot: I need some exposure to this sector and would buy this bond if I could get it for $99.85, but there are plenty of other possible bonds for me, and I don’t need it urgently. But I suspect that you have more of this bond in inventory than you want, so why...",
-      "publishedAt": "2026-11-17T19:30:53.839Z",
-      "articleId": "ea0139ab63bdab74"
-    },
-    {
       "id": "Silver Bulletin:https://www.natesilver.net/p/silver-bulletin-is-hiring-an-editor",
       "title": "Silver Bulletin is hiring an editor and a developer",
       "url": "https://www.natesilver.net/p/silver-bulletin-is-hiring-an-editor",
@@ -1352,17 +1385,6 @@
       "summary": "Sichuan and the Sun Belt",
       "publishedAt": "2026-11-16T13:30:47.000Z",
       "articleId": "e671d25c65b847b3"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/obituaries/",
-      "title": "Obituaries",
-      "url": "https://stratechery.com/2026/obituaries/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "The demise of Jensen Huang was the end of a great many things, including Nvidia's long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.",
-      "publishedAt": "2026-11-16T11:02:49.000Z",
-      "articleId": "d2d6bb6549730325"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/bumbition",
@@ -2073,18 +2095,6 @@
       "summary": "\"We're not part of any secret society oath that says you can only talk to somebody. We didn't get memo'd on that.\"",
       "publishedAt": "2026-11-02T21:31:46.000Z",
       "articleId": "42eb1b3881c37fe5"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/anthropics-moat-is-claude",
-      "title": "Anthropic’s moat is Claude",
-      "url": "https://www.noahpinion.blog/p/anthropics-moat-is-claude",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The bull case for Anthropic’s IPO.",
-      "publishedAt": "2026-11-02T11:03:51.000Z",
-      "articleId": "6c22097c05e17f76"
     }
   ],
   "weather": null,
@@ -2183,7 +2193,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 4,
+      "itemCount": 3,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2207,7 +2217,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 14,
+      "itemCount": 13,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
