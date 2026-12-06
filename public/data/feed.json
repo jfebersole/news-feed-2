@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-05T19:13:22.523Z",
-  "fetchedAt": "2026-12-05T19:13:22.521Z",
+  "generatedAt": "2026-12-06T01:38:41.762Z",
+  "fetchedAt": "2026-12-06T01:38:41.759Z",
   "sourceCount": 25,
-  "itemCount": 184,
+  "itemCount": 185,
   "totalItemCount": 822,
   "items": [
+    {
+      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+      "title": "How Could AI Kill All Humans?",
+      "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+      "source": "Astral Codex Ten",
+      "sourceUrl": "https://www.astralcodexten.com/",
+      "access": "open",
+      "summary": "...",
+      "publishedAt": "2026-12-05T20:26:18.000Z",
+      "articleId": "690bfd8ffaa9f076"
+    },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/8cjn1tatplmxl2uznkl6dmpud32vc02vf18922hi.html",
       "title": "How to Roast a Perfect Prime Rib",
@@ -2075,7 +2086,7 @@
   ],
   "weather": null,
   "weatherGeneratedAt": null,
-  "weatherError": "Capital Weather RSS did not include a DC-area forecast with a daily digit.",
+  "weatherError": "Feed not recognized as RSS 1 or 2.",
   "sources": [
     {
       "name": "Marginal Revolution",
