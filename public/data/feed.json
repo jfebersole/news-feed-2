@@ -1,10 +1,32 @@
 {
-  "generatedAt": "2026-12-06T01:38:41.762Z",
-  "fetchedAt": "2026-12-06T01:38:41.759Z",
+  "generatedAt": "2026-12-06T10:15:41.952Z",
+  "fetchedAt": "2026-12-06T10:15:41.949Z",
   "sourceCount": 25,
-  "itemCount": 185,
-  "totalItemCount": 822,
+  "itemCount": 191,
+  "totalItemCount": 855,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
+      "title": "To what extent can AI replace economists?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine […]",
+      "publishedAt": "2026-12-06T07:21:36.000Z",
+      "articleId": "fa027e457118b601"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
+      "title": "Incentives matter, installment #1637",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases […]",
+      "publishedAt": "2026-12-06T05:24:49.000Z",
+      "articleId": "280f7bc031082adf"
+    },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
       "title": "How Could AI Kill All Humans?",
@@ -440,6 +462,18 @@
       "articleId": "b3dd552008980f4a"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/tiger-woods-has-been-a-hypothetical",
+      "title": "Tiger Woods Has Been a Hypothetical Golfer Longer Than He Was a Real One",
+      "url": "https://neilpaine.substack.com/p/tiger-woods-has-been-a-hypothetical",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "At some point, waiting for Tiger to play golf took up more of his career than watching him play it.",
+      "publishedAt": "2026-12-03T10:01:54.000Z",
+      "articleId": "ec74896af8693416"
+    },
+    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
       "title": "Democrats must reject degrowth",
       "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
@@ -519,17 +553,6 @@
       "articleId": "4b450f68365733e4"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
-      "title": "Wednesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask the AI what changes to make?” 3. Tribute to Roger Noll. […]",
-      "publishedAt": "2026-12-02T17:15:15.000Z",
-      "articleId": "5d6162d808a85698"
-    },
-    {
       "id": "Slow Boring:https://www.slowboring.com/p/reminder-discount-for-our-live-podcast",
       "title": "Reminder: Discount for our live podcast",
       "url": "https://www.slowboring.com/p/reminder-discount-for-our-live-podcast",
@@ -564,17 +587,6 @@
       "articleId": "10e2779e2fcd43ca"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling",
-      "title": "The Great Levelling",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "In an important new paper, Andrés Irarrázaval, who is on the job market from LSE, shows that income inequality has fallen much more than we think when measured in a realistic manner: This paper reveals a global Great Levelling, hidden by standard top income shares. The average top 1% share of national income was 18% […]",
-      "publishedAt": "2026-12-02T12:18:13.000Z",
-      "articleId": "e86dd55528e26a3d"
-    },
-    {
       "id": "Slow Boring:https://www.slowboring.com/p/medicare-for-all",
       "title": "How to pay for Medicare for All",
       "url": "https://www.slowboring.com/p/medicare-for-all",
@@ -596,6 +608,18 @@
       "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
       "publishedAt": "2026-12-02T11:00:00.000Z",
       "articleId": "693c26f8d442ae8c"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/who-is-the-nfls-most-important-team",
+      "title": "Who Is the NFL’s Most Important Team? (Not Its Best Team.)",
+      "url": "https://neilpaine.substack.com/p/who-is-the-nfls-most-important-team",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "With 6 weeks left in the 2026 regular season, a handful of teams are about to have an outsized influence on the playoff fates of pretty much everybody else.",
+      "publishedAt": "2026-12-02T10:01:30.000Z",
+      "articleId": "3d6e245899fdac8f"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
@@ -709,6 +733,18 @@
       "articleId": "222e2e47849f841c"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/did-michael-irvin-have-the-greatest",
+      "title": "Did Michael Irvin Have the Greatest Peak of Any NFL Receiver?",
+      "url": "https://neilpaine.substack.com/p/did-michael-irvin-have-the-greatest",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The Playmaker couldn’t compete with Jerry Rice in terms of longevity. But even so, his five-year run from 1991-95 stands up against anybody’s in NFL history.",
+      "publishedAt": "2026-12-01T10:01:26.000Z",
+      "articleId": "a539497b1bc2d508"
+    },
+    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
       "title": "Humanity was hitting a wall before AI came",
       "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
@@ -811,6 +847,18 @@
       "articleId": "b5b9f4583c4fea23"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/when-will-baseball-be-back-it-could",
+      "title": "When Will Baseball Be Back? It Could Be May — Or Not at All.",
+      "url": "https://neilpaine.substack.com/p/when-will-baseball-be-back-it-could",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Prediction markets have one answer, but pro-sports labor history offers a darker possibility: a lost season.",
+      "publishedAt": "2026-11-30T10:02:09.000Z",
+      "articleId": "47e1f63c5fa4c693"
+    },
+    {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7823474/2026/11/29/giants-gritty-win-colts-john-harbaugh/",
       "title": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts",
       "url": "https://www.nytimes.com/athletic/7823474/2026/11/29/giants-gritty-win-colts-john-harbaugh/",
@@ -901,6 +949,17 @@
       "articleId": "d114f4238c8d75c2"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-november-23-27",
+      "title": "The Week That Was (November 23-27, 2026)",
+      "url": "https://neilpaine.substack.com/p/the-week-that-was-november-23-27",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
+      "publishedAt": "2026-11-28T10:01:54.000Z",
+      "articleId": "481f55e3435197fa"
+    },
+    {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/icafdgyupfcus58qpg98r5yjou17eje6mdz5dsrw.html",
       "title": "Turn Your Leftover Turkey Into These Turkey and Egg Rice Bowls",
       "url": "https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/icafdgyupfcus58qpg98r5yjou17eje6mdz5dsrw.html",
@@ -979,6 +1038,18 @@
       "articleId": "316d9396276980f4"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-nbas-possession-maxxers-are-having",
+      "title": "The NBA’s Possession-Maxxers Are Having It Both Ways",
+      "url": "https://neilpaine.substack.com/p/the-nbas-possession-maxxers-are-having",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "For decades, teams who took more shots tended to score less efficiently. Now that relationship has reversed, helping explain why winning the shot-attempt battle suddenly means winning more games, too.",
+      "publishedAt": "2026-11-27T10:02:22.000Z",
+      "articleId": "b63bbd6bea4e9ac9"
+    },
+    {
       "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/does-thanksgiving-music-exist-c1e",
       "title": "Does Thanksgiving Music Exist?",
       "url": "https://www.cantgetmuchhigher.com/p/does-thanksgiving-music-exist-c1e",
@@ -1000,6 +1071,17 @@
       "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
       "publishedAt": "2026-11-26T11:01:59.000Z",
       "articleId": "55bf6364962d3705"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-college-football-playoffs-perfect",
+      "title": "The College Football Playoff’s Perfect Thanksgiving Chaos Recipes",
+      "url": "https://neilpaine.substack.com/p/the-college-football-playoffs-perfect",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "Which rivalry-weekend results would leave the selection committee with the biggest mess on its plate?",
+      "publishedAt": "2026-11-26T10:01:24.000Z",
+      "articleId": "b6db3cfed90ffe88"
     },
     {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/8rtyms2a335td4zw9eklfix9qmtvq2haq5v6wzis.html",
@@ -2071,22 +2153,11 @@
       "summary": "New York hasn't won a road game against the Eagles since 2013, but Philadelphia's QB was a practice-squad player until three weeks ago.",
       "publishedAt": "2026-11-06T11:30:40.000Z",
       "articleId": "c433b0df12c183ba"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/for-the-democrats-now-comes-the-hard",
-      "title": "For the Democrats, now comes the hard part",
-      "url": "https://www.noahpinion.blog/p/for-the-democrats-now-comes-the-hard",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "The Dems have to figure out what they stand for, and what they want to do.",
-      "publishedAt": "2026-11-06T06:46:24.000Z",
-      "articleId": "39f4f087e302d339"
     }
   ],
   "weather": null,
   "weatherGeneratedAt": null,
-  "weatherError": "Feed not recognized as RSS 1 or 2.",
+  "weatherError": "Capital Weather RSS did not include a DC-area forecast with a daily digit.",
   "sources": [
     {
       "name": "Marginal Revolution",
@@ -2131,16 +2202,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2171,16 +2242,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 16,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 2,
+      "mode": "rss",
+      "itemCount": 9,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
