@@ -1,10 +1,78 @@
 {
-  "generatedAt": "2026-12-08T01:52:47.690Z",
-  "fetchedAt": "2026-12-08T01:52:47.686Z",
+  "generatedAt": "2026-12-08T13:06:48.090Z",
+  "fetchedAt": "2026-12-08T13:06:48.087Z",
   "sourceCount": 25,
-  "itemCount": 184,
-  "totalItemCount": 824,
+  "itemCount": 192,
+  "totalItemCount": 857,
   "items": [
+    {
+      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7846695/2026/12/08/new-york-giants-abdul-carter-49ers/",
+      "title": "Abdul Carter's return won't fix all Giants' problems, but pass rush is toothless without him",
+      "url": "https://www.nytimes.com/athletic/7846695/2026/12/08/new-york-giants-abdul-carter-49ers/",
+      "source": "Dan Duggan (The Athletic)",
+      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
+      "access": "paywalled",
+      "summary": "The Giants' defense has some warts, and it became apparent Sunday against the 49ers how many of those Carter helps cover up.",
+      "publishedAt": "2026-12-08T12:51:45.000Z",
+      "articleId": "3b040af1e655e281"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-voters-can-have-a-little-slop",
+      "title": "The voters can have a little slop economics, as a treat",
+      "url": "https://www.slowboring.com/p/the-voters-can-have-a-little-slop",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "But we’re also going to need politicians who know what they’re talking about",
+      "publishedAt": "2026-12-08T11:02:09.000Z",
+      "articleId": "efd393434bec098a"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "articleId": "a461798baf540a15"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/curt-cignetti-is-complaining-about",
+      "title": "Curt Cignetti Is Complaining About the Wrong Thing",
+      "url": "https://neilpaine.substack.com/p/curt-cignetti-is-complaining-about",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Indiana’s coach is right that the Big Ten champs lost out in the College Football Playoff selection process, but it’s not because they didn’t get a first-round home game.",
+      "publishedAt": "2026-12-08T10:01:47.000Z",
+      "articleId": "2a6fb7d48ad44bc4"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23",
+      "title": "Questions that are rarely asked",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results. Obviously you should press the button, as positive and negative utilities do not in […]",
+      "publishedAt": "2026-12-08T07:54:13.000Z",
+      "articleId": "6600d97c80a93b85"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026",
+      "title": "Classical music listening in 2026",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not […]",
+      "publishedAt": "2026-12-08T05:37:21.000Z",
+      "articleId": "99b688a4e3f9d04f"
+    },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
       "title": "Testing The Multiple Stage Fallacy",
@@ -70,7 +138,7 @@
       "sourceUrl": "https://www.nytimes.com/by/david-french",
       "access": "paywalled",
       "summary": "It would cause more problems than it solves.",
-      "publishedAt": "2026-12-07T17:40:14.000Z",
+      "publishedAt": "2026-12-07T17:40:15.000Z",
       "articleId": "db68ae11253255a3"
     },
     {
@@ -83,6 +151,17 @@
       "summary": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct […]",
       "publishedAt": "2026-12-07T16:54:21.000Z",
       "articleId": "fdb4570a31adaeb0"
+    },
+    {
+      "id": "Scott Sumner:https://scottsumner.substack.com/p/some-thoughts-on-lags-and-business",
+      "title": "Some thoughts on lags and business cycles",
+      "url": "https://scottsumner.substack.com/p/some-thoughts-on-lags-and-business",
+      "source": "Scott Sumner",
+      "sourceUrl": "https://scottsumner.substack.com/",
+      "access": "open",
+      "summary": "Why macroeconomics will become increasingly unimportant",
+      "publishedAt": "2026-12-07T16:43:00.000Z",
+      "articleId": "ae18f504b992896b"
     },
     {
       "id": "Slow Boring:https://www.slowboring.com/p/reminder-help-us-help-people",
@@ -138,6 +217,18 @@
       "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
       "publishedAt": "2026-12-07T11:00:00.000Z",
       "articleId": "7bff1597ac9844b2"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/all-sports-is-national-now",
+      "title": "All Sports Is National Now",
+      "url": "https://neilpaine.substack.com/p/all-sports-is-national-now",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The SEC Championship Game is the latest casualty of a much bigger trend in American sports.",
+      "publishedAt": "2026-12-07T10:02:34.000Z",
+      "articleId": "6a9717078e581fd7"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
@@ -419,17 +510,6 @@
       "articleId": "28d0d7061ac2242b"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the Top Five.",
-      "publishedAt": "2026-12-04T18:14:48.000Z",
-      "articleId": "75a669d025aaf440"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/agent-questions/",
       "title": "2026.49: Agent Questions",
       "url": "https://stratechery.com/2026/agent-questions/",
@@ -439,17 +519,6 @@
       "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "articleId": "d63dd8af09974097"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
-      "title": "High-skilled immigration and wages",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall. We have written before that skilled workers at […]",
-      "publishedAt": "2026-12-04T16:57:24.000Z",
-      "articleId": "34c11d39082e74ac"
     },
     {
       "id": "Works in Progress:https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
@@ -653,6 +722,18 @@
       "articleId": "3608d262e4894ea5"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/tiger-woods-has-been-a-hypothetical",
+      "title": "Tiger Woods Has Been a Hypothetical Golfer Longer Than He Was a Real One",
+      "url": "https://neilpaine.substack.com/p/tiger-woods-has-been-a-hypothetical",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "At some point, waiting for Tiger to play golf took up more of his career than watching him play it.",
+      "publishedAt": "2026-12-03T10:01:54.000Z",
+      "articleId": "ec74896af8693416"
+    },
+    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
       "title": "Democrats must reject degrowth",
       "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
@@ -754,6 +835,18 @@
       "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
       "publishedAt": "2026-12-02T11:00:00.000Z",
       "articleId": "693c26f8d442ae8c"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/who-is-the-nfls-most-important-team",
+      "title": "Who Is the NFL’s Most Important Team? (Not Its Best Team.)",
+      "url": "https://neilpaine.substack.com/p/who-is-the-nfls-most-important-team",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "With 6 weeks left in the 2026 regular season, a handful of teams are about to have an outsized influence on the playoff fates of pretty much everybody else.",
+      "publishedAt": "2026-12-02T10:01:30.000Z",
+      "articleId": "3d6e245899fdac8f"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
@@ -867,6 +960,18 @@
       "articleId": "222e2e47849f841c"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/did-michael-irvin-have-the-greatest",
+      "title": "Did Michael Irvin Have the Greatest Peak of Any NFL Receiver?",
+      "url": "https://neilpaine.substack.com/p/did-michael-irvin-have-the-greatest",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The Playmaker couldn’t compete with Jerry Rice in terms of longevity. But even so, his five-year run from 1991-95 stands up against anybody’s in NFL history.",
+      "publishedAt": "2026-12-01T10:01:26.000Z",
+      "articleId": "a539497b1bc2d508"
+    },
+    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
       "title": "Humanity was hitting a wall before AI came",
       "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
@@ -967,6 +1072,18 @@
       "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
       "publishedAt": "2026-11-30T11:00:00.000Z",
       "articleId": "b5b9f4583c4fea23"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/when-will-baseball-be-back-it-could",
+      "title": "When Will Baseball Be Back? It Could Be May — Or Not at All.",
+      "url": "https://neilpaine.substack.com/p/when-will-baseball-be-back-it-could",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Prediction markets have one answer, but pro-sports labor history offers a darker possibility: a lost season.",
+      "publishedAt": "2026-11-30T10:02:09.000Z",
+      "articleId": "47e1f63c5fa4c693"
     },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7823474/2026/11/29/giants-gritty-win-colts-john-harbaugh/",
@@ -1415,17 +1532,6 @@
       "summary": "BAAJA, rayon for missiles, US gas consumption, Cyberarmageddon, and more.",
       "publishedAt": "2026-11-21T13:04:03.000Z",
       "articleId": "1f06122ff64f993f"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/down-in-dc/",
-      "title": "2026.47: Down in DC",
-      "url": "https://stratechery.com/2026/down-in-dc/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
-      "publishedAt": "2026-11-20T19:09:57.000Z",
-      "articleId": "c9a56a8320a05d6f"
     },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7796615/2026/11/20/giants-jaguars-preview-week-11-harbaugh-skattebo/",
@@ -2058,17 +2164,6 @@
       "summary": "The drummer in Sonic Youth, punk legend Steve Shelly, stops by to talk about his famed band and the record label he runs.",
       "publishedAt": "2026-11-08T15:31:09.000Z",
       "articleId": "1f5dbd524ea5e9e6"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7756700/2026/11/08/eagles-giants-score-result-final/",
-      "title": "Giants hand Eagles seventh straight loss; is it time for drastic changes in Philadelphia?",
-      "url": "https://www.nytimes.com/athletic/7756700/2026/11/08/eagles-giants-score-result-final/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "New York overcomes a J.J. McCarthy injury to maintain hold on first place in NFC East; Philadelphia heads into bye with changes to ponder.",
-      "publishedAt": "2026-11-08T05:01:10.000Z",
-      "articleId": "55dedd16e1e5fe79"
     }
   ],
   "weather": null,
@@ -2118,16 +2213,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2158,16 +2253,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 16,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 2,
+      "mode": "rss",
+      "itemCount": 8,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2191,7 +2286,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 15,
+      "itemCount": 16,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
