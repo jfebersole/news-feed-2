@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "paywalled": false,
+  "access": "open",
+  "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html",
+  "source": "Marginal Revolution",
+  "title": "Structural Macroeconomics with AI Agents",
+  "subtitle": null,
+  "byline": null,
+  "publishedAt": null,
+  "contentHtml": "<blockquote><p>We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an \\textit{AI agent}. We benchmark the resulting estimation against the model’s rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model’s poor empirical fit to the governing empirical moments limits its applicability.</p></blockquote>\n<p>That is from <a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7067438\" target=\"_blank\" rel=\"noopener noreferrer\">a new paper</a> by Antonio Coppola and Andreas Schaab.&nbsp; NBER version <a href=\"https://www.nber.org/papers/w36089#fromrss\" target=\"_blank\" rel=\"noopener noreferrer\">here</a>, but right now that site is down for me.</p>",
+  "wordCount": 234,
+  "imageCount": 0,
+  "linkCount": 2
+}
