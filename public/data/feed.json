@@ -1,10 +1,76 @@
 {
-  "generatedAt": "2026-12-09T00:04:57.671Z",
-  "fetchedAt": "2026-12-09T00:04:57.667Z",
+  "generatedAt": "2026-12-09T11:11:19.477Z",
+  "fetchedAt": "2026-12-09T11:11:19.475Z",
   "sourceCount": 25,
   "itemCount": 189,
   "totalItemCount": 825,
   "items": [
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-good-news-on-health-care-costs",
+      "title": "The good news on health care costs",
+      "url": "https://www.slowboring.com/p/the-good-news-on-health-care-costs",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "open",
+      "summary": "Technology has finally started saving us money.",
+      "publishedAt": "2026-12-09T11:01:57.000Z",
+      "articleId": "25e3bca5fde98a45"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "articleId": "5f549e748d4f2a3e"
+    },
+    {
+      "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html",
+      "title": "5 Takeaways From Ezra Klein’s Interview With Barack Obama",
+      "url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html",
+      "source": "Ezra Klein (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/ezra-klein",
+      "access": "paywalled",
+      "summary": "The former president shares his advice to incoming Democrats.",
+      "publishedAt": "2026-12-09T10:03:56.000Z",
+      "articleId": "0707baeb7398cd93"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
+      "title": "How consistent is the body of U.S. law anyway?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it. We also demonstrated how a bill could be linted before Congress, to catch […]",
+      "publishedAt": "2026-12-09T08:38:06.000Z",
+      "articleId": "1d210c306e8784ab"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
+      "title": "Adversarial Hiring",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption […]",
+      "publishedAt": "2026-12-09T06:07:16.000Z",
+      "articleId": "ecd8586d3b978fb9"
+    },
+    {
+      "id": "Noahpinion:https://www.noahpinion.blog/p/america-needs-safe-subways",
+      "title": "America needs safe subways",
+      "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+      "source": "Noahpinion",
+      "sourceUrl": "https://www.noahpinion.blog/",
+      "access": "open",
+      "summary": "It’s not about race, it’s about public spaces that work for everyone.",
+      "publishedAt": "2026-12-09T00:36:57.000Z",
+      "articleId": "4af561fdf3f5689e"
+    },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
       "title": "Paradoxes Of Prescriptivism",
@@ -118,6 +184,18 @@
       "articleId": "ff5c83958ddd2445"
     },
     {
+      "id": "The Lowe Post:https://zachlowe.substack.com/p/revelations-of-a-relapsed-sports-fan",
+      "title": "Revelations of a Relapsed Sports Fan",
+      "url": "https://zachlowe.substack.com/p/revelations-of-a-relapsed-sports-fan",
+      "source": "The Lowe Post",
+      "sourceUrl": "https://zachlowe.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The unexpected rewards of falling back in love with the Mets",
+      "publishedAt": "2026-12-08T13:24:29.000Z",
+      "articleId": "56a608d81138f240"
+    },
+    {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7846695/2026/12/08/new-york-giants-abdul-carter-49ers/",
       "title": "Abdul Carter's return won't fix all Giants' problems, but pass rush is toothless without him",
       "url": "https://www.nytimes.com/athletic/7846695/2026/12/08/new-york-giants-abdul-carter-49ers/",
@@ -150,6 +228,18 @@
       "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
       "publishedAt": "2026-12-08T11:00:00.000Z",
       "articleId": "a461798baf540a15"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/curt-cignetti-is-complaining-about",
+      "title": "Curt Cignetti Is Complaining About the Wrong Thing",
+      "url": "https://neilpaine.substack.com/p/curt-cignetti-is-complaining-about",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Indiana’s coach is right that the Big Ten champs lost out in the College Football Playoff selection process, but it’s not because they didn’t get a first-round home game.",
+      "publishedAt": "2026-12-08T10:01:47.000Z",
+      "articleId": "2a6fb7d48ad44bc4"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23",
@@ -431,28 +521,6 @@
       "articleId": "791dfba5c32bada4"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
-      "title": "To what extent can AI replace economists?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine […]",
-      "publishedAt": "2026-12-06T07:21:36.000Z",
-      "articleId": "fa027e457118b601"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
-      "title": "Incentives matter, installment #1637",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases […]",
-      "publishedAt": "2026-12-06T05:24:49.000Z",
-      "articleId": "280f7bc031082adf"
-    },
-    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
       "title": "How Could AI Kill All Humans?",
       "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
@@ -497,17 +565,6 @@
       "summary": "BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more.",
       "publishedAt": "2026-12-05T13:02:24.000Z",
       "articleId": "7d5b89dc49a50730"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-nov-30-dec-4-2026",
-      "title": "The Week That Was (Nov. 30-Dec. 4, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-nov-30-dec-4-2026",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-05T10:01:52.000Z",
-      "articleId": "ef5178d40cbac350"
     },
     {
       "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
@@ -1058,18 +1115,6 @@
       "articleId": "602df42c02cbdffb"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/you-can-just-say-true-things",
-      "title": "You can just say true things",
-      "url": "https://www.slowboring.com/p/you-can-just-say-true-things",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Men are taller than women, winning Michigan by seven in a D+14 year is a poor result, and more",
-      "publishedAt": "2026-11-30T11:01:53.000Z",
-      "articleId": "ca9a6f9832faef64"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
       "title": "Agentic Commerce and Cart Construction",
       "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
@@ -1447,17 +1492,6 @@
       "summary": "The Jaguars entered Sunday with one of the hottest offenses in the NFL. The Giants didn't care. \"They (had) to come see us.\"",
       "publishedAt": "2026-11-23T11:00:41.000Z",
       "articleId": "8c46818e663a7201"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-      "title": "Amazon Earnings, The Chip Question, About Agents",
-      "url": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
-      "publishedAt": "2026-11-23T11:00:00.000Z",
-      "articleId": "084ac8aec48a1178"
     },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7793452/2026/11/22/new-york-giants-jacksonville-jaguars-result-score/",
@@ -2090,40 +2124,6 @@
       "summary": "Thinking like a Party elite.",
       "publishedAt": "2026-11-09T11:24:10.000Z",
       "articleId": "de272b21489cb806"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/noah-brad-delong-and-dan-wang-discuss",
-      "title": "Noah, Brad DeLong, and Dan Wang discuss the Anthropic IPO",
-      "url": "https://www.noahpinion.blog/p/noah-brad-delong-and-dan-wang-discuss",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "The Hexapodia Podcast is back!",
-      "publishedAt": "2026-11-09T07:59:29.000Z",
-      "articleId": "d92386d01150862e"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7765898/2026/11/08/j-j-mccarthy-new-york-giants-eagles-gritty/",
-      "title": "J.J. McCarthy, Giants gut out win vs. Eagles in a season being defined by their grit",
-      "url": "https://www.nytimes.com/athletic/7765898/2026/11/08/j-j-mccarthy-new-york-giants-eagles-gritty/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "McCarthy's gutsy effort was emblematic of a Giants team that doesn't care about style points but simply finds ways to win.",
-      "publishedAt": "2026-11-09T01:28:45.000Z",
-      "articleId": "c05274d57233f131"
-    },
-    {
-      "id": "Walking the World:https://walkingtheworld.substack.com/p/book-group-from-dawn-to-decadence",
-      "title": "Book Group: From Dawn to Decadence",
-      "url": "https://walkingtheworld.substack.com/p/book-group-from-dawn-to-decadence",
-      "source": "Walking the World",
-      "sourceUrl": "https://walkingtheworld.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Let’s read about 500 years of Western Cultural Life together",
-      "publishedAt": "2026-11-09T00:42:51.000Z",
-      "articleId": "485d1e02015a008a"
     }
   ],
   "weather": null,
