@@ -1,10 +1,100 @@
 {
-  "generatedAt": "2026-12-12T03:17:05.410Z",
-  "fetchedAt": "2026-12-12T03:17:05.406Z",
+  "generatedAt": "2026-12-12T19:30:56.442Z",
+  "fetchedAt": "2026-12-12T19:30:56.440Z",
   "sourceCount": 25,
-  "itemCount": 186,
-  "totalItemCount": 822,
+  "itemCount": 190,
+  "totalItemCount": 856,
   "items": [
+    {
+      "id": "Scott Sumner:https://scottsumner.substack.com/p/when-its-cruel-to-be-kind",
+      "title": "When it's cruel to be kind",
+      "url": "https://scottsumner.substack.com/p/when-its-cruel-to-be-kind",
+      "source": "Scott Sumner",
+      "sourceUrl": "https://scottsumner.substack.com/",
+      "access": "open",
+      "summary": "How price controls increase the supply of jerks",
+      "publishedAt": "2026-12-12T19:26:45.000Z",
+      "articleId": "680b7ae8be6b54bf"
+    },
+    {
+      "id": "Works in Progress:https://www.worksinprogress.news/p/give-the-gift-of-progress",
+      "title": "Give the gift of progress",
+      "url": "https://www.worksinprogress.news/p/give-the-gift-of-progress",
+      "source": "Works in Progress",
+      "sourceUrl": "https://www.worksinprogress.news/",
+      "access": "open",
+      "summary": "Not everyone wants to spend Christmas reading about the daily routines of Victorian aristocrats or the genetics of thoroughbred racehorses.",
+      "publishedAt": "2026-12-12T17:01:45.000Z",
+      "articleId": "d7f2e329fb6d7914"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+      "title": "Saturday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy, […]",
+      "publishedAt": "2026-12-12T16:10:00.000Z",
+      "articleId": "d35e66922d0b8ced"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/todays-millennials-tomorrows-boomers",
+      "title": "Today’s millennials, tomorrow’s boomers",
+      "url": "https://www.slowboring.com/p/todays-millennials-tomorrows-boomers",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Congress isn’t really getting younger. Everyone is getting older.",
+      "publishedAt": "2026-12-12T14:01:46.000Z",
+      "articleId": "ba045055b56fbd40"
+    },
+    {
+      "id": "Construction Physics:https://www.construction-physics.com/p/reading-list-121226",
+      "title": "Reading List 12/12/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121226",
+      "source": "Construction Physics",
+      "sourceUrl": "https://www.construction-physics.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.",
+      "publishedAt": "2026-12-12T13:02:22.000Z",
+      "articleId": "55763efa8f8853fc"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
+      "title": "The Week That Was (December 7-11, 2026)",
+      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
+      "publishedAt": "2026-12-12T10:01:11.000Z",
+      "articleId": "5daea9d7bc823e12"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
+      "title": "The internal OpenAI model has studied economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading […]",
+      "publishedAt": "2026-12-12T08:11:14.000Z",
+      "articleId": "9725b126b00e4b67"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+      "title": "Are multi-agent systems excessively bureaucratic?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we’re sharing real examples of these governance challenges drawn from our […]",
+      "publishedAt": "2026-12-12T06:05:23.000Z",
+      "articleId": "40f348d6c09a9102"
+    },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/questionable-metaphors",
       "title": "Questionable Metaphors",
@@ -115,6 +205,18 @@
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
       "publishedAt": "2026-12-11T11:00:00.000Z",
       "articleId": "03a7503a9c67b402"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-flyers-cant-afford-to-get-matvei",
+      "title": "The Flyers Can’t Afford to Get Matvei Michkov Wrong",
+      "url": "https://neilpaine.substack.com/p/the-flyers-cant-afford-to-get-matvei",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The young Russian’s biggest supporters — and his biggest critics — have a point. How the Flyers navigate his development will shape the franchise’s future.",
+      "publishedAt": "2026-12-11T10:02:20.000Z",
+      "articleId": "dbe193f2f83da61a"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad",
@@ -518,26 +620,16 @@
       "articleId": "5f549e748d4f2a3e"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
-      "title": "How consistent is the body of U.S. law anyway?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it. We also demonstrated how a bill could be linted before Congress, to catch […]",
-      "publishedAt": "2026-12-09T08:38:06.000Z",
-      "articleId": "1d210c306e8784ab"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
-      "title": "Adversarial Hiring",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption […]",
-      "publishedAt": "2026-12-09T06:07:16.000Z",
-      "articleId": "ecd8586d3b978fb9"
+      "id": "Neil Paine:https://neilpaine.substack.com/p/does-mlb-have-a-competitive-balance",
+      "title": "Does MLB Have a Competitive-Balance Problem?",
+      "url": "https://neilpaine.substack.com/p/does-mlb-have-a-competitive-balance",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Yes... and no. Baseball does a surprisingly good job of spreading championships around. But it hasn’t been as good at spreading around *opportunities* to win them.",
+      "publishedAt": "2026-12-09T10:01:35.000Z",
+      "articleId": "98e74b6945f5f297"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/america-needs-safe-subways",
@@ -571,17 +663,6 @@
       "summary": "Gatekeeping the Pump-and-Dumps GRAT, NAIC, word count. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser Pump and dump Over the last few years, there was a wave of Asian microcap pump-and-dumps in the US. The basic methodology went something like this. [1] A small company, often with operations mostly in China, would do an initial public offering in the US. It would list on a US stock exchange and sell some shares to US investors, but most of the shares would go to buddies of the people running the company. Those insiders would trade the stock back and forth with one another at escalating prices, while also talking up the stock on social media and in WhatsApp “investment clubs.” The company’s market capitalization would soar, because of this hype and because its public float was much less than people assumed. (The company might have sold 1 million shares in the IPO, but 900,000 of those might have gone to the insiders, with only 100,000 actually being available to the public, so a little bit of demand would move the price a lot.) Then the insiders would dump their stock at a profit, the stock would collapse, and they’d move on to the next company. This happened a lot and was very annoying because everyone knew about it. Some tiny Asian company would file to go public, with some small brokerage firm underwriting it, and the US Securities and Exchange Commission and and Nasdaq would review its filings and make sure that it met all of the legal requirements, and it would go public and turn out to be a pump-and-dump. And then the same brokerage firm would show up with another tiny Asian company looking to go public, and Nasdaq would be like “well everything seems to be in order here but this isn’t another pump-and-dump is it?” And the broker would be like “ha ha ha ha ha! ha! ha ha,” and Nasdaq would list the company and it would turn out to be a pump-and-dump. And then the broker would show up again and Nasdaq would be like “come on guys,” and the broker would be like “what? what,” and Nasdaq would list the company and it would turn out to be a pump-and-dump. And on and on. The SEC counts 55 of them in 2024 and 2025. Who, you might ask, is in charge here? Surely part of the point of a US public stock listing must be that someone signed off on the company: Somebody had responsibility for...",
       "publishedAt": "2026-12-08T20:35:39.435Z",
       "articleId": "4a24efbca00f38c2"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
-      "title": "Tuesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers (WSJ). 5. “AURA is physical AI brought into the IVF lab, a system that perceives, reasons, and executes the 200-plus precise steps […]",
-      "publishedAt": "2026-12-08T17:04:29.000Z",
-      "articleId": "8639b017359d9754"
     },
     {
       "id": "Slow Boring:https://www.slowboring.com/p/tomorrow-live-podcast-with-governor",
@@ -686,6 +767,18 @@
       "articleId": "a461798baf540a15"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/curt-cignetti-is-complaining-about",
+      "title": "Curt Cignetti Is Complaining About the Wrong Thing",
+      "url": "https://neilpaine.substack.com/p/curt-cignetti-is-complaining-about",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Indiana’s coach is right that the Big Ten champs lost out in the College Football Playoff selection process, but it’s not because they didn’t get a first-round home game.",
+      "publishedAt": "2026-12-08T10:01:47.000Z",
+      "articleId": "2a6fb7d48ad44bc4"
+    },
+    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
       "title": "Testing The Multiple Stage Fallacy",
       "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
@@ -784,6 +877,18 @@
       "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
       "publishedAt": "2026-12-07T11:00:00.000Z",
       "articleId": "7bff1597ac9844b2"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/all-sports-is-national-now",
+      "title": "All Sports Is National Now",
+      "url": "https://neilpaine.substack.com/p/all-sports-is-national-now",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The SEC Championship Game is the latest casualty of a much bigger trend in American sports.",
+      "publishedAt": "2026-12-07T10:02:34.000Z",
+      "articleId": "6a9717078e581fd7"
     },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/8obh9ktvnaewdk2n51d5p9y97hvbngeko7ho8ubl.html",
@@ -887,6 +992,17 @@
       "summary": "BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more.",
       "publishedAt": "2026-12-05T13:02:24.000Z",
       "articleId": "7d5b89dc49a50730"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-nov-30-dec-4-2026",
+      "title": "The Week That Was (Nov. 30-Dec. 4, 2026)",
+      "url": "https://neilpaine.substack.com/p/the-week-that-was-nov-30-dec-4-2026",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
+      "publishedAt": "2026-12-05T10:01:52.000Z",
+      "articleId": "ef5178d40cbac350"
     },
     {
       "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
@@ -1108,18 +1224,6 @@
       "summary": "A plea for the Rich Guy Community to pay more attention to what it’s doing",
       "publishedAt": "2026-12-03T11:00:46.000Z",
       "articleId": "1335149158e72227"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-can-ff3",
-      "title": "“The Argument” podcast, ad free: Can liberals regulate vice?",
-      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-can-ff3",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
-      "publishedAt": "2026-12-03T11:00:43.000Z",
-      "articleId": "a327b3b78a6c20f3"
     },
     {
       "id": "Stratechery:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
@@ -2031,61 +2135,6 @@
       "summary": "Commanders QB Jayden Daniels throws a last-minute go-ahead touchdown to Stefon Diggs after his first two interceptions of the season.",
       "publishedAt": "2026-11-13T04:22:45.000Z",
       "articleId": "24c9a40076589abc"
-    },
-    {
-      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/why-are-there-so-many-monsters",
-      "title": "Why are There So Many Monsters?",
-      "url": "https://www.cantgetmuchhigher.com/p/why-are-there-so-many-monsters",
-      "source": "Can't Get Much Higher",
-      "sourceUrl": "https://www.cantgetmuchhigher.com/",
-      "access": "open",
-      "summary": "Examining the orange CD adorning bargain bins everywhere",
-      "publishedAt": "2026-11-12T18:30:36.000Z",
-      "articleId": "f8450d0a3074120f"
-    },
-    {
-      "id": "Scott Sumner:https://scottsumner.substack.com/p/vote-the-person-not-the-issues",
-      "title": "Vote the person, not the issues",
-      "url": "https://scottsumner.substack.com/p/vote-the-person-not-the-issues",
-      "source": "Scott Sumner",
-      "sourceUrl": "https://scottsumner.substack.com/",
-      "access": "open",
-      "summary": "Plus a few thoughts on spy scandals",
-      "publishedAt": "2026-11-12T15:50:27.000Z",
-      "articleId": "f3f8df4473064767"
-    },
-    {
-      "id": "Silver Bulletin:https://www.natesilver.net/p/jd-vance-and-the-vp-curse",
-      "title": "JD Vance and the VP curse",
-      "url": "https://www.natesilver.net/p/jd-vance-and-the-vp-curse",
-      "source": "Silver Bulletin",
-      "sourceUrl": "https://www.natesilver.net/",
-      "access": "open",
-      "summary": "If you’re the VP to an unpopular president, the rest of your career usually doesn’t go well. Plus, a post-midterm Republican primary draft on Still Counting EP12.",
-      "publishedAt": "2026-11-12T15:00:41.000Z",
-      "articleId": "7605803d576f75b2"
-    },
-    {
-      "id": "Construction Physics:https://www.construction-physics.com/p/technology-as-a-search-problem",
-      "title": "Technology as a Search Problem",
-      "url": "https://www.construction-physics.com/p/technology-as-a-search-problem",
-      "source": "Construction Physics",
-      "sourceUrl": "https://www.construction-physics.com/",
-      "access": "open",
-      "summary": "One of my ongoing research interests is understanding the nature of technological progress: How does new technology come into the world and improve over time?",
-      "publishedAt": "2026-11-12T13:01:45.000Z",
-      "articleId": "93e9c6194ae7a42c"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7775066/2026/11/12/giants-trade-deadline-commanders-preview/",
-      "title": "Giants look to move past uneventful trade deadline with Commanders rematch",
-      "url": "https://www.nytimes.com/athletic/7775066/2026/11/12/giants-trade-deadline-commanders-preview/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "After Week 5's first meeting ended in a now infamous tie, the two teams meet again Thursday night at MetLife Stadium.",
-      "publishedAt": "2026-11-12T12:56:15.000Z",
-      "articleId": "53f7ed743b789d12"
     }
   ],
   "weather": null,
@@ -2135,16 +2184,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2175,16 +2224,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 18,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 1,
+      "mode": "rss",
+      "itemCount": 7,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },

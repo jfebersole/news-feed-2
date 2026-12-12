@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "paywalled": false,
+  "access": "open",
+  "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
+  "source": "Marginal Revolution",
+  "title": "Are multi-agent systems excessively bureaucratic?",
+  "subtitle": null,
+  "byline": null,
+  "publishedAt": null,
+  "contentHtml": "<blockquote><p><span>New research: In our internal multi-agent systems at&nbsp;</span><span><a href=\"https://x.com/AnthropicAI\" target=\"_blank\" rel=\"noopener noreferrer\">@AnthropicAI</a></span><span>, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. </span></p>\n<p><span>Today, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions. </span></p>\n<p><span>Our takeaways: </span></p>\n<p><span>–Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly. </span></p>\n<p><span>–Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily. </span></p>\n<p><span>–Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up. Figuring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. </span></p>\n<p><span>We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.</span></p></blockquote>\n<p><a href=\"https://x.com/ahall_research/status/2130724703157273020\" target=\"_blank\" rel=\"noopener noreferrer\">From Andy Hall</a>, with <a href=\"https://www.anthropic.com/research/multi-agent-governance\" target=\"_blank\" rel=\"noopener noreferrer\">a paper</a> at the link.</p>",
+  "wordCount": 217,
+  "imageCount": 0,
+  "linkCount": 3
+}

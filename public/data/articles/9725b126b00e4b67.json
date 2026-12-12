@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "paywalled": false,
+  "access": "open",
+  "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html",
+  "source": "Marginal Revolution",
+  "title": "The internal OpenAI model has studied economics",
+  "subtitle": null,
+  "byline": null,
+  "publishedAt": null,
+  "contentHtml": "<blockquote><p>New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:</p>\n<p>– The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.</p>\n<p>– After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.</p>\n<p>– On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.</p></blockquote>\n<p>Here is <a href=\"https://x.com/marcus_j_w/status/2130399992393458108?s=46\" target=\"_blank\" rel=\"noopener noreferrer\">the link from Marcus Williams</a>, and here is <a href=\"https://openai.com/safety-alignment/update-aware-reasoning/\" target=\"_blank\" rel=\"noopener noreferrer\">the full blog post</a>, via <a href=\"https://x.com/nabeelqu\" target=\"_blank\" rel=\"noopener noreferrer\">Nabeel</a>.&nbsp; As for 6.3, it seems pretty fantastic so far.</p>",
+  "wordCount": 193,
+  "imageCount": 0,
+  "linkCount": 3
+}
