@@ -1,10 +1,77 @@
 {
-  "generatedAt": "2026-12-13T08:30:46.463Z",
-  "fetchedAt": "2026-12-13T08:30:46.460Z",
+  "generatedAt": "2026-12-14T00:46:45.061Z",
+  "fetchedAt": "2026-12-14T00:46:45.058Z",
   "sourceCount": 25,
-  "itemCount": 182,
-  "totalItemCount": 822,
+  "itemCount": 181,
+  "totalItemCount": 823,
   "items": [
+    {
+      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7861291/2026/12/13/seahawks-giants-nfl-score-results/",
+      "title": "Sam Darnold throws 5 TD passes in rout of Giants; are Seahawks rounding into Super Bowl form?",
+      "url": "https://www.nytimes.com/athletic/7861291/2026/12/13/seahawks-giants-nfl-score-results/",
+      "source": "Dan Duggan (The Athletic)",
+      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
+      "access": "paywalled",
+      "summary": "Sam Darnold finished with a perfect 158.3 passer rating in Sunday's rout of the Giants.",
+      "publishedAt": "2026-12-14T00:35:14.000Z",
+      "articleId": "ab55b9e6f890202a"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
+      "title": "Dealing with robots and existential risk (from the comments)",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g. […]",
+      "publishedAt": "2026-12-13T19:51:51.000Z",
+      "articleId": "01663a448072f930"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/sunday-thread-mailbag-acb",
+      "title": "Sunday Thread + Mailbag",
+      "url": "https://www.slowboring.com/p/sunday-thread-mailbag-acb",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "full",
+      "summary": "Ask your questions below.",
+      "publishedAt": "2026-12-13T18:01:15.000Z",
+      "articleId": "495e1f81bc19a5ce"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. Casey Handmer takes a look at Alzheimer’s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite liked that show, and surely it is on the verge of becoming more […]",
+      "publishedAt": "2026-12-13T16:56:34.000Z",
+      "articleId": "f2b9aa7b718c8e6e"
+    },
+    {
+      "id": "David French (NYT):https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html",
+      "title": "I’m Sick of Antihero Worship",
+      "url": "https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html",
+      "source": "David French (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/david-french",
+      "access": "paywalled",
+      "summary": "Evil is seductive but it is still evil. Good people are flawed but they are still good.",
+      "publishedAt": "2026-12-13T15:05:52.000Z",
+      "articleId": "ec45c53e1953dc0a"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
+      "title": "Questions that are increasingly asked",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen […]",
+      "publishedAt": "2026-12-13T13:09:34.000Z",
+      "articleId": "13f5ae075b4d8b25"
+    },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
       "title": "What’s the purpose of banning Chinese cars?",
@@ -37,6 +104,17 @@
       "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress.",
       "publishedAt": "2026-12-12T22:36:43.000Z",
       "articleId": "5bb6cb079251f43f"
+    },
+    {
+      "id": "Scott Sumner:https://scottsumner.substack.com/p/when-its-cruel-to-be-kind",
+      "title": "When it's cruel to be kind",
+      "url": "https://scottsumner.substack.com/p/when-its-cruel-to-be-kind",
+      "source": "Scott Sumner",
+      "sourceUrl": "https://scottsumner.substack.com/",
+      "access": "open",
+      "summary": "How price controls increase the supply of jerks",
+      "publishedAt": "2026-12-12T19:26:45.000Z",
+      "articleId": "680b7ae8be6b54bf"
     },
     {
       "id": "Works in Progress:https://www.worksinprogress.news/p/give-the-gift-of-progress",
@@ -83,6 +161,17 @@
       "summary": "Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.",
       "publishedAt": "2026-12-12T13:02:22.000Z",
       "articleId": "55763efa8f8853fc"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
+      "title": "The Week That Was (December 7-11, 2026)",
+      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
+      "publishedAt": "2026-12-12T10:01:11.000Z",
+      "articleId": "5daea9d7bc823e12"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
@@ -452,28 +541,6 @@
       "articleId": "2c979307319732b7"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
-      "title": "Department of Uh Oh",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks. During the experiment, the average experimental elasticity is-0.31, whereas the average observational elasticity is-2.02. The gap is even wider in the difference-in-differences, and replicates at […]",
-      "publishedAt": "2026-12-10T09:34:46.000Z",
-      "articleId": "00d2a1accb110828"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose",
-      "title": "My excellent Conversation with Kevin Roose",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s real accelerationists, why only […]",
-      "publishedAt": "2026-12-10T05:55:02.000Z",
-      "articleId": "36a4121fa56b8824"
-    },
-    {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/eg58rd5p2gx1h0g3krzk2qvhxf7sc4vu6l7dk0pt.html",
       "title": "Kenji’s Complete Guide to Buying and Preparing Prime Rib Part 2: At Home",
       "url": "https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/eg58rd5p2gx1h0g3krzk2qvhxf7sc4vu6l7dk0pt.html",
@@ -539,17 +606,6 @@
       "summary": "What If the Stocks Are Fake? Buckets, Denmark, foundation. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser Freedom Holding Here’s a business model that people come up with from time to time. Some people like to speculate. They will speculate on stocks, options, cryptocurrencies, regular currencies, sports outcomes, the weather, whatever. When they are speculating, they often want a fun bet, one with a fast resolution and a big payoff. They’d prefer to bet $10 on an option that will pay $0 (with high probability) or $100 (with low probability) this afternoon, rather than on a bond that will pay $11 (with very high probability) in a year. They are looking for speed, leverage and volatility, because they are speculating for entertainment and/or addiction reasons, and those things are entertaining and addictive. They need a broker. You could be their broker. You could take their money and buy stocks, options, crypto, whatever for them. You could charge them commissions every time they trade, which is a lot; you could lend them money to buy the stocks, because they love leverage, and charge them a lot of interest. The stylized fact is that, over time, they will tend to lose approximately all of their money, and you will tend to capture most of it. Their trades are, roughly speaking, random; if your customer base is a bunch of fun/adrenaline-seeking retail speculators, they probably have no particular edge. They are basically flipping lots of coins and paying you a commission each time. And their trades have the basic shape of “borrow a lot of money to buy volatile things”; when the volatile things’ prices go down, you liquidate their trades and keep their money. These are all crude stylized statistical facts and will not be 100% true. Some customers will make money, through luck or skill. If your customers are speculating on stocks , they will have some tailwinds — stocks mostly go up — so they might make money despite themselves. And if you lend them money to buy volatile stuff, the stuff might go down faster than you can liquidate and you might lose money. But the basic model is that you take their money, you buy stuff for them, you charge them commissions and interest, and over some fairly predictable period of time you end up with all of their money. There is, however, another, more...",
       "publishedAt": "2026-12-09T19:41:37.389Z",
       "articleId": "0cb9bf945f324b76"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2",
-      "title": "What should I ask Karl Ove Knausgaard?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him?",
-      "publishedAt": "2026-12-09T19:35:25.000Z",
-      "articleId": "dab654855896c62d"
     },
     {
       "id": "The Lowe Post:https://zachlowe.substack.com/p/zachs-random-takes-nba-cup-final-prediction",
@@ -1143,17 +1199,6 @@
       "summary": "The Brew Shop - Weekly Email Update Check out what is new to the shop this week ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­...",
       "publishedAt": "2026-12-03T17:29:17.614Z",
       "articleId": "6543035130359bdd"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-billionaires-funding-degrowth",
-      "title": "The billionaires funding degrowth",
-      "url": "https://www.slowboring.com/p/the-billionaires-funding-degrowth",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "open",
-      "summary": "A plea for the Rich Guy Community to pay more attention to what it’s doing",
-      "publishedAt": "2026-12-03T11:00:46.000Z",
-      "articleId": "1335149158e72227"
     },
     {
       "id": "Stratechery:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
@@ -1987,62 +2032,6 @@
       "summary": "And it’s not *just* because I prefer the Democrats.",
       "publishedAt": "2026-11-14T09:00:44.000Z",
       "articleId": "9eaab8b79e770a60"
-    },
-    {
-      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/vote-in-the-2026-book-review-contest",
-      "title": "Vote In The 2026 Book Review Contest",
-      "url": "https://www.astralcodexten.com/p/vote-in-the-2026-book-review-contest",
-      "source": "Astral Codex Ten",
-      "sourceUrl": "https://www.astralcodexten.com/",
-      "access": "open",
-      "summary": "...",
-      "publishedAt": "2026-11-14T00:23:27.000Z",
-      "articleId": "7770f65c95db72b9"
-    },
-    {
-      "id": "Silver Bulletin:https://www.natesilver.net/p/the-nvidia-story-is-a-bfd",
-      "title": "The NVIDIA story is a BFD",
-      "url": "https://www.natesilver.net/p/the-nvidia-story-is-a-bfd",
-      "source": "Silver Bulletin",
-      "sourceUrl": "https://www.natesilver.net/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "13 slightly speculative takes on the political fallout",
-      "publishedAt": "2026-11-13T20:08:40.000Z",
-      "articleId": "a12ed35c4d7f1deb"
-    },
-    {
-      "id": "David French (NYT):https://www.nytimes.com/2026/11/12/opinion/pete-hegseth-impeach-congress.html",
-      "title": "Impeach Pete Hegseth Before More Damage Is Done",
-      "url": "https://www.nytimes.com/2026/11/12/opinion/pete-hegseth-impeach-congress.html",
-      "source": "David French (NYT)",
-      "sourceUrl": "https://www.nytimes.com/by/david-french",
-      "access": "paywalled",
-      "summary": "We cannot give up on holding the secretary of defense to account.",
-      "publishedAt": "2026-11-13T16:22:04.000Z",
-      "articleId": "54a5d1723835f917"
-    },
-    {
-      "id": "Walking the World:https://walkingtheworld.substack.com/p/why-and-how-to-walk-the-world",
-      "title": "Why, and How To, Walk the World",
-      "url": "https://walkingtheworld.substack.com/p/why-and-how-to-walk-the-world",
-      "source": "Walking the World",
-      "sourceUrl": "https://walkingtheworld.substack.com/",
-      "access": "open",
-      "summary": "Additional thoughts after five years",
-      "publishedAt": "2026-11-13T11:42:38.000Z",
-      "articleId": "53280d96e93bf5b0"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7778326/2026/11/13/giants-mccarthy-skattebo-harbaugh-tnf-commanders/",
-      "title": "The Giants stumble and let one slip. 'It’s a missed opportunity'",
-      "url": "https://www.nytimes.com/athletic/7778326/2026/11/13/giants-mccarthy-skattebo-harbaugh-tnf-commanders/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "New York missed a golden chance to extend its lead in the NFC East after a late 24-21 loss to Washington Thursday night.",
-      "publishedAt": "2026-11-13T10:30:21.000Z",
-      "articleId": "3ef970a62cb36fd8"
     }
   ],
   "weather": null,
@@ -2141,7 +2130,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 1,
+      "itemCount": 2,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },

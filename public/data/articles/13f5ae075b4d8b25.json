@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "paywalled": false,
+  "access": "open",
+  "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
+  "source": "Marginal Revolution",
+  "title": "Questions that are increasingly asked",
+  "subtitle": null,
+  "byline": null,
+  "publishedAt": null,
+  "contentHtml": "<p>By Joshua Saxe, read <a href=\"https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=ikk5&amp;utm_medium=ios\" target=\"_blank\" rel=\"noopener noreferrer\">the whole piece</a>.&nbsp; Excerpt:</p>\n<blockquote><p>Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans.</p></blockquote>\n<p>I have not seen a convincing rebuttal, though there is plenty of “just wait” talk.&nbsp; But note this:</p>\n<blockquote><p>There’s a clear mechanism: <a href=\"https://docs.google.com/presentation/d/1oIDirp28BaoT3uAUUNlBOild-gslObmf/edit?slide=id.p1#slide=id.p1\" target=\"_blank\" rel=\"noopener noreferrer\">the toolbox of agent control techniques</a> we’ve already invented works at the population level when we use it, and we’ve barely begun to use and improve it (most agents are under-secured!). So agent control doesn’t hinge on an earth-shattering scientific breakthrough. For now, it’s an engineering problem: keep improving these techniques incrementally, and make sure they’re deployed where the stakes are highest, in critical infrastructure, medical systems and the like.</p></blockquote>\n<p>And an estimate on the numbers:</p>\n<blockquote><p>Between March and November the software and IT work done by agents rose tenfold, to 85m human-equivalent hours a week, the work of 2.1 million full-time staff (see below).</p>\n<p>Much of the work is only loosely monitored by human overseers. By my modeling, 38m hours a week in November, 46% of all agent hours worked, were unsupervised. Where people do watch, they wave things through, <a href=\"https://claude.com/blog/auto-mode-default-in-claude-code\" target=\"_blank\" rel=\"noopener noreferrer\">approving 97% of permission requests</a> (anyone doing software engineering with agents knows exactly what I’m talking about!).</p></blockquote>\n<p>And this:</p>\n<blockquote><p>Overall, the data and trendlines show that misalignment is a real risk, but it’s been miscategorized as today’s top AI safety risk. The damage from AI comes from humans who use it to commit crimes, concentrate power or, say, surveil and oppress populations, not from agents going rogue.</p></blockquote>\n<p>Recommended.</p>",
+  "wordCount": 265,
+  "imageCount": 0,
+  "linkCount": 3
+}
