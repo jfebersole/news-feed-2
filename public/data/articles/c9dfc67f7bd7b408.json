@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "paywalled": false,
+  "access": "open",
+  "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html",
+  "source": "Marginal Revolution",
+  "title": "AI in science: early insights",
+  "subtitle": null,
+  "byline": null,
+  "publishedAt": null,
+  "contentHtml": "<blockquote><p>Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode and Gemini API), over 185,000 agentic LLM trajectories from Google Antigravity, a new database of over 22,000 specialized AI tools, and surveys of over 1,600 scientists. We map these data, using privacy-preserving methods, to two taxonomies of scientific fields and tasks to study how AI is changing science. Four main findings emerge. First, we find broad adoption: AI is used in a majority of scientific tasks and in almost all scientific subfields. Second, we find complementarity between AI types. At a granular level, there is little overlap between the tasks performed by LLMs, agents and specialized tools; in addition, we find evidence that they could mutually reinforce each other: over one in ten coding agent trajectories mention specialized AI tools. Third, scientists report large productivity gains from using AI: a saving of about 8 hours per week for AI users; most importantly, two thirds of them also say they can now answer questions that were impractical or impossible before. Finally, we show that AI is already changing the scientific process. As some stages of scientific research become easier, bottlenecks shift downstream and lead to increased demand for verification. Our findings suggest that AI holds significant potential to increase scientific productivity and innovation. However, its ultimate impact will be governed by the development of new workflows and the elimination of emerging bottlenecks.</p></blockquote>\n<p>That is <a href=\"https://ai.google/static/documents/AIinScience2.0.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">a new paper from Google DeepMind</a>, with many co-authors, led by Codreanu and Imas.</p>",
+  "wordCount": 292,
+  "imageCount": 0,
+  "linkCount": 1
+}
