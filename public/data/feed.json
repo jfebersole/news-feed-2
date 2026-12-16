@@ -1,10 +1,66 @@
 {
-  "generatedAt": "2026-12-16T06:29:57.163Z",
-  "fetchedAt": "2026-12-16T06:29:57.159Z",
+  "generatedAt": "2026-12-16T17:54:46.852Z",
+  "fetchedAt": "2026-12-16T17:54:46.849Z",
   "sourceCount": 25,
-  "itemCount": 185,
-  "totalItemCount": 824,
+  "itemCount": 183,
+  "totalItemCount": 823,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
+      "title": "Wednesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […]",
+      "publishedAt": "2026-12-16T16:50:42.000Z",
+      "articleId": "b728fa7d45ba9489"
+    },
+    {
+      "id": "Works in Progress:https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "title": "Our buildings really have grown uglier",
+      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "source": "Works in Progress",
+      "sourceUrl": "https://www.worksinprogress.news/",
+      "access": "open",
+      "summary": "Cycles of taste cannot explain the unpopularity of postwar building.",
+      "publishedAt": "2026-12-16T11:13:52.000Z",
+      "articleId": "141627e02de90bad"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/kids-should-do-homework",
+      "title": "Kids should do homework",
+      "url": "https://www.slowboring.com/p/kids-should-do-homework",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Leveling down in the name of “equity” is a bad bet.",
+      "publishedAt": "2026-12-16T11:02:19.000Z",
+      "articleId": "29d5fcd69049200b"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "articleId": "28aba226c706e1e7"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
+      "title": "*Google on the Brink*",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter […]",
+      "publishedAt": "2026-12-16T08:13:55.000Z",
+      "articleId": "0ac030ce270e1733"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
       "title": "Where do the very talented women end up?",
@@ -127,6 +183,30 @@
       "summary": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
       "publishedAt": "2026-12-15T11:00:00.000Z",
       "articleId": "303f883e597402bf"
+    },
+    {
+      "id": "Walking the World:https://walkingtheworld.substack.com/p/japan-is-simply-the-best",
+      "title": "Japan is Simply the Best",
+      "url": "https://walkingtheworld.substack.com/p/japan-is-simply-the-best",
+      "source": "Walking the World",
+      "sourceUrl": "https://walkingtheworld.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Why a country of rules feels so freeing -- or, the freedom of social conformity",
+      "publishedAt": "2026-12-15T10:54:08.000Z",
+      "articleId": "2cd19b378b2df0a9"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
+      "title": "The Most ABSURD Bowls of 2026-27 — and Maybe the Last Time We Get to Rank All Of Them",
+      "url": "https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "This year’s 36 non-playoff bowls are a record. I ranked them from least to most ridiculous, then looked at what a 24-team playoff could do to the whole operation.",
+      "publishedAt": "2026-12-15T10:01:43.000Z",
+      "articleId": "7ff0085a50057c8a"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -297,18 +377,6 @@
       "articleId": "4e3065ca097177b8"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/wake-forest-may-never-get-this-chance",
-      "title": "Wake Forest May Never Get This Chance Again",
-      "url": "https://neilpaine.substack.com/p/wake-forest-may-never-get-this-chance",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The Demon Deacons are three wins from a national championship — but not letting Jake Dickert coach them in the College Football Playoff could haunt them for decades.",
-      "publishedAt": "2026-12-14T10:02:01.000Z",
-      "articleId": "4069eaeaf0c2bcdd"
-    },
-    {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc",
       "title": "How AI can revolutionize historical research",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html",
@@ -376,17 +444,6 @@
       "articleId": "f2b9aa7b718c8e6e"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
-      "title": "Questions that are increasingly asked",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen […]",
-      "publishedAt": "2026-12-13T13:09:34.000Z",
-      "articleId": "13f5ae075b4d8b25"
-    },
-    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
       "title": "What’s the purpose of banning Chinese cars?",
       "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
@@ -396,17 +453,6 @@
       "summary": "Is this about giving ourselves time to compete, or are we simply fighting the future?",
       "publishedAt": "2026-12-13T07:05:00.000Z",
       "articleId": "c3002925be60c4ae"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
-      "title": "What I’ve been reading",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may […]",
-      "publishedAt": "2026-12-13T06:08:53.000Z",
-      "articleId": "889d953bb6a23ff2"
     },
     {
       "id": "Scott Sumner:https://scottsumner.substack.com/p/when-its-cruel-to-be-kind",
@@ -453,17 +499,6 @@
       "summary": "Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.",
       "publishedAt": "2026-12-12T13:02:22.000Z",
       "articleId": "55763efa8f8853fc"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
-      "title": "The Week That Was (December 7-11, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-12T10:01:11.000Z",
-      "articleId": "5daea9d7bc823e12"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/questionable-metaphors",
@@ -1114,18 +1149,6 @@
       "articleId": "36a7861c6692e871"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/sunday-thread-mailbag-a53",
-      "title": "Sunday Thread + Mailbag",
-      "url": "https://www.slowboring.com/p/sunday-thread-mailbag-a53",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "full",
-      "summary": "Ask your questions below.",
-      "publishedAt": "2026-12-06T18:01:50.000Z",
-      "articleId": "14e4fb775b6ed6b7"
-    },
-    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
       "title": "How Could AI Kill All Humans?",
       "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
@@ -1235,17 +1258,6 @@
       "summary": "Antibiotics are one of the most important medical discoveries of the 20th century.",
       "publishedAt": "2026-12-04T13:02:09.000Z",
       "articleId": "38d6830eb3f3eab5"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-      "publishedAt": "2026-12-04T11:34:51.000Z",
-      "articleId": "1a1c4a5559d029f7"
     },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7835475/2026/12/04/giants-49ers-analysis-prediction/",
@@ -2041,40 +2053,6 @@
       "summary": "Featuring Fiona Apple, Chumbawamba, Jason Mraz, and others",
       "publishedAt": "2026-11-17T14:31:51.000Z",
       "articleId": "b638930b7b369cdb"
-    },
-    {
-      "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/11/15/opinion/democrats-permitting-reform-bill-affordability.html",
-      "title": "The Risk Democrats Need to Take",
-      "url": "https://www.nytimes.com/2026/11/15/opinion/democrats-permitting-reform-bill-affordability.html",
-      "source": "Ezra Klein (NYT)",
-      "sourceUrl": "https://www.nytimes.com/by/ezra-klein",
-      "access": "paywalled",
-      "summary": "Democrats everywhere ran on putting affordability first. The permitting reform bill is an early test of whether they meant it.",
-      "publishedAt": "2026-11-16T16:55:42.000Z",
-      "articleId": "47554c4ded3b5cf2"
-    },
-    {
-      "id": "Works in Progress:https://www.worksinprogress.news/p/sichuan-and-the-sun-belt",
-      "title": "Don’t put all your eggs in one city",
-      "url": "https://www.worksinprogress.news/p/sichuan-and-the-sun-belt",
-      "source": "Works in Progress",
-      "sourceUrl": "https://www.worksinprogress.news/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Sichuan and the Sun Belt",
-      "publishedAt": "2026-11-16T13:30:47.000Z",
-      "articleId": "e671d25c65b847b3"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/bumbition",
-      "title": "Bumbition",
-      "url": "https://www.noahpinion.blog/p/bumbition",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "An alternative route to success in life.",
-      "publishedAt": "2026-11-16T09:52:30.000Z",
-      "articleId": "ff35ffb912afc122"
     }
   ],
   "weather": null,
@@ -2173,7 +2151,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 2,
+      "itemCount": 1,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
