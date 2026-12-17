@@ -1,10 +1,66 @@
 {
-  "generatedAt": "2026-12-17T18:21:54.164Z",
-  "fetchedAt": "2026-12-17T18:21:54.162Z",
+  "generatedAt": "2026-12-17T22:45:31.664Z",
+  "fetchedAt": "2026-12-17T22:45:31.659Z",
   "sourceCount": 25,
-  "itemCount": 188,
-  "totalItemCount": 847,
+  "itemCount": 183,
+  "totalItemCount": 822,
   "items": [
+    {
+      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/load-bearing",
+      "title": "Load-Bearing",
+      "url": "https://www.astralcodexten.com/p/load-bearing",
+      "source": "Astral Codex Ten",
+      "sourceUrl": "https://www.astralcodexten.com/",
+      "access": "paywalled",
+      "paywallType": "full",
+      "summary": "...",
+      "publishedAt": "2026-12-17T22:42:33.000Z",
+      "articleId": "7be6ffa50e56bd02"
+    },
+    {
+      "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/9fhyhvxhl9pao7hlcak48puz9ti467bfv41gu5x9.html",
+      "title": "Money Stuff: Empty Voting",
+      "url": "https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/9fhyhvxhl9pao7hlcak48puz9ti467bfv41gu5x9.html",
+      "source": "Money Stuff (Bloomberg)",
+      "sourceUrl": "https://www.bloomberg.com/account/newsletters/money-stuff",
+      "access": "open",
+      "summary": "Empty Voting RTW, x-risk, RVG, BDO. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser Programming note: Money Stuff will be off for the next two weeks, back in 2027. Have a great holiday season and we’ll see you in the new year. RTW The usual rule at US public companies is that shareholders can vote on big corporate decisions like mergers or contested director elections, and each share gets one vote. (Some companies, particularly in tech, have super-voting stock, but most don’t.) This has an obvious economic logic: The people with more economic exposure to the company, with more skin in the game, have more say over how it is run. [1] Incentives are aligned. But in practice, in modern markets, it’s pretty easy to separate voting rights and economic exposure. [2] You buy stock, which carries economic exposure to the company and also voting rights. And then you hedge out the economic exposure, leaving you with just the voting rights. Basically any way that you can think of to hedge — buying put options, selling total return swaps, selling variable-share forwards , selling perpetual futures — will not reduce your voting rights. [3] But the simplest way is to buy stock and also sell short the same amount of stock. Your long position — the stock you bought — has voting rights. But if you short stock — if you borrow shares from a stock lender and sell them — that doesn’t give you negative voting rights. (It gives your stock lender negative voting rights . [4] ) If you do both things — buying and separately shorting, “ shorting against the box ,” as they say — then you get votes with no economic exposure. Why would you do this? I dunno. Here are some possible answers: You are an actual investor in the stock, you have real economic exposure, and you care deeply about some close vote. Perhaps you’re an activist running a proxy fight, or an arbitrageur in a contested merger situation. You own, say, 1% of the stock. If you owned 9.9% of the stock, you’d have more votes, and the vote would be more likely to go your way. But you cannot buy 9.9% of the stock for some good reason. Perhaps you don’t have enough money. Or perhaps you technically have enough money, but putting that much money into a single stock would exceed your risk limits. On the other hand, if you went to your prime broker and said “would...",
+      "publishedAt": "2026-12-17T20:08:33.740Z",
+      "articleId": "4a4f0d24878557d5"
+    },
+    {
+      "id": "Silver Bulletin:https://www.natesilver.net/p/a-guide-to-cooper-and-sbpm",
+      "title": "A guide to COOPER and SBPM",
+      "url": "https://www.natesilver.net/p/a-guide-to-cooper-and-sbpm",
+      "source": "Silver Bulletin",
+      "sourceUrl": "https://www.natesilver.net/",
+      "access": "open",
+      "summary": "How we calculate our college basketball team and player ratings.",
+      "publishedAt": "2026-12-17T19:02:15.000Z",
+      "articleId": "f79a06356c907c21"
+    },
+    {
+      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/the-christmas-two-hit-wonder",
+      "title": "The Christmas Two-Hit Wonder",
+      "url": "https://www.cantgetmuchhigher.com/p/the-christmas-two-hit-wonder",
+      "source": "Can't Get Much Higher",
+      "sourceUrl": "https://www.cantgetmuchhigher.com/",
+      "access": "open",
+      "summary": "It’s hard to make a holiday hit when you don’t have any others",
+      "publishedAt": "2026-12-17T18:30:49.000Z",
+      "articleId": "aad4a8f5162d901a"
+    },
+    {
+      "id": "Brew Shop:https://kill-the-newsletter.com/feeds/qj2dfk4wwkor5zxttuy5/entries/28x9x7m7zz1kgv4g3lqcn38e4l7xqptq16jgkcgw.html",
+      "title": "The Brew Shop - Weekly Email Update",
+      "url": "https://kill-the-newsletter.com/feeds/qj2dfk4wwkor5zxttuy5/entries/28x9x7m7zz1kgv4g3lqcn38e4l7xqptq16jgkcgw.html",
+      "source": "Brew Shop",
+      "sourceUrl": "https://www.arlbrew.com/",
+      "access": "open",
+      "summary": "The Brew Shop - Weekly Email Update Check out what is new to the shop this week ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­...",
+      "publishedAt": "2026-12-17T18:22:36.066Z",
+      "articleId": "0b79447ba471d0d9"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
       "title": "Thursday assorted links",
@@ -390,18 +446,6 @@
       "articleId": "2cd19b378b2df0a9"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
-      "title": "The Most ABSURD Bowls of 2026-27 — and Maybe the Last Time We Get to Rank All Of Them",
-      "url": "https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "This year’s 36 non-playoff bowls are a record. I ranked them from least to most ridiculous, then looked at what a 24-team playoff could do to the whole operation.",
-      "publishedAt": "2026-12-15T10:01:43.000Z",
-      "articleId": "7ff0085a50057c8a"
-    },
-    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
       "title": "How to Take Care of Rabbits",
       "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -559,18 +603,6 @@
       "articleId": "4e3065ca097177b8"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/wake-forest-may-never-get-this-chance",
-      "title": "Wake Forest May Never Get This Chance Again",
-      "url": "https://neilpaine.substack.com/p/wake-forest-may-never-get-this-chance",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The Demon Deacons are three wins from a national championship — but not letting Jake Dickert coach them in the College Football Playoff could haunt them for decades.",
-      "publishedAt": "2026-12-14T10:02:01.000Z",
-      "articleId": "4069eaeaf0c2bcdd"
-    },
-    {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7861291/2026/12/13/seahawks-giants-nfl-score-results/",
       "title": "Sam Darnold throws 5 TD passes in rout of Giants; are Seahawks rounding into Super Bowl form?",
       "url": "https://www.nytimes.com/athletic/7861291/2026/12/13/seahawks-giants-nfl-score-results/",
@@ -651,17 +683,6 @@
       "articleId": "55763efa8f8853fc"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
-      "title": "The Week That Was (December 7-11, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-12T10:01:11.000Z",
-      "articleId": "5daea9d7bc823e12"
-    },
-    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/questionable-metaphors",
       "title": "Questionable Metaphors",
       "url": "https://www.astralcodexten.com/p/questionable-metaphors",
@@ -738,18 +759,6 @@
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
       "publishedAt": "2026-12-11T11:00:00.000Z",
       "articleId": "03a7503a9c67b402"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-flyers-cant-afford-to-get-matvei",
-      "title": "The Flyers Can’t Afford to Get Matvei Michkov Wrong",
-      "url": "https://neilpaine.substack.com/p/the-flyers-cant-afford-to-get-matvei",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The young Russian’s biggest supporters — and his biggest critics — have a point. How the Flyers navigate his development will shape the franchise’s future.",
-      "publishedAt": "2026-12-11T10:02:20.000Z",
-      "articleId": "dbe193f2f83da61a"
     },
     {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/cf6cz9jgqit0cbwwwsaycq8uebkrz7eih5cv0iwu.html",
@@ -930,18 +939,6 @@
       "articleId": "2c979307319732b7"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/weve-basically-learned-nothing-about",
-      "title": "We’ve Basically Learned Nothing About the Sixers So Far — And That’s OK",
-      "url": "https://neilpaine.substack.com/p/weve-basically-learned-nothing-about",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The most an NBA Superteam can do at this point of a season is disqualify itself anyway.",
-      "publishedAt": "2026-12-10T10:01:55.000Z",
-      "articleId": "3e42b7a68cf5cdc5"
-    },
-    {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/eg58rd5p2gx1h0g3krzk2qvhxf7sc4vu6l7dk0pt.html",
       "title": "Kenji’s Complete Guide to Buying and Preparing Prime Rib Part 2: At Home",
       "url": "https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/eg58rd5p2gx1h0g3krzk2qvhxf7sc4vu6l7dk0pt.html",
@@ -1074,17 +1071,6 @@
       "summary": "...",
       "publishedAt": "2026-12-08T23:45:44.000Z",
       "articleId": "e417ba2ccb2c4546"
-    },
-    {
-      "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/eh8qd5usnxtkl4vep169yqrj4h05df3yt8vwxqjy.html",
-      "title": "Money Stuff: Gatekeeping the Pump-and-Dumps",
-      "url": "https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/eh8qd5usnxtkl4vep169yqrj4h05df3yt8vwxqjy.html",
-      "source": "Money Stuff (Bloomberg)",
-      "sourceUrl": "https://www.bloomberg.com/account/newsletters/money-stuff",
-      "access": "open",
-      "summary": "Gatekeeping the Pump-and-Dumps GRAT, NAIC, word count. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser Pump and dump Over the last few years, there was a wave of Asian microcap pump-and-dumps in the US. The basic methodology went something like this. [1] A small company, often with operations mostly in China, would do an initial public offering in the US. It would list on a US stock exchange and sell some shares to US investors, but most of the shares would go to buddies of the people running the company. Those insiders would trade the stock back and forth with one another at escalating prices, while also talking up the stock on social media and in WhatsApp “investment clubs.” The company’s market capitalization would soar, because of this hype and because its public float was much less than people assumed. (The company might have sold 1 million shares in the IPO, but 900,000 of those might have gone to the insiders, with only 100,000 actually being available to the public, so a little bit of demand would move the price a lot.) Then the insiders would dump their stock at a profit, the stock would collapse, and they’d move on to the next company. This happened a lot and was very annoying because everyone knew about it. Some tiny Asian company would file to go public, with some small brokerage firm underwriting it, and the US Securities and Exchange Commission and and Nasdaq would review its filings and make sure that it met all of the legal requirements, and it would go public and turn out to be a pump-and-dump. And then the same brokerage firm would show up with another tiny Asian company looking to go public, and Nasdaq would be like “well everything seems to be in order here but this isn’t another pump-and-dump is it?” And the broker would be like “ha ha ha ha ha! ha! ha ha,” and Nasdaq would list the company and it would turn out to be a pump-and-dump. And then the broker would show up again and Nasdaq would be like “come on guys,” and the broker would be like “what? what,” and Nasdaq would list the company and it would turn out to be a pump-and-dump. And on and on. The SEC counts 55 of them in 2024 and 2025. Who, you might ask, is in charge here? Surely part of the point of a US public stock listing must be that someone signed off on the company: Somebody had responsibility for...",
-      "publishedAt": "2026-12-08T20:35:39.435Z",
-      "articleId": "4a24efbca00f38c2"
     },
     {
       "id": "Slow Boring:https://www.slowboring.com/p/tomorrow-live-podcast-with-governor",
@@ -2003,17 +1989,6 @@
       "articleId": "df222cdff668411c"
     },
     {
-      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/the-ai-forecasting-agenda",
-      "title": "The AI Forecasting Agenda",
-      "url": "https://www.astralcodexten.com/p/the-ai-forecasting-agenda",
-      "source": "Astral Codex Ten",
-      "sourceUrl": "https://www.astralcodexten.com/",
-      "access": "open",
-      "summary": "...",
-      "publishedAt": "2026-11-19T20:29:45.000Z",
-      "articleId": "34b1d8eaa373a4e6"
-    },
-    {
       "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/the-alphabet-broke-the-grammys",
       "title": "The Alphabet Broke the Grammys",
       "url": "https://www.cantgetmuchhigher.com/p/the-alphabet-broke-the-grammys",
@@ -2024,17 +1999,6 @@
       "summary": "But the Grammys fought back",
       "publishedAt": "2026-11-19T18:31:42.000Z",
       "articleId": "7a9bc184bfef3174"
-    },
-    {
-      "id": "Brew Shop:https://kill-the-newsletter.com/feeds/qj2dfk4wwkor5zxttuy5/entries/wead7pm2wgo2j5vbz8lq90sf9a0x47f1aylt9imc.html",
-      "title": "The Brew Shop - Weekly Email Update",
-      "url": "https://kill-the-newsletter.com/feeds/qj2dfk4wwkor5zxttuy5/entries/wead7pm2wgo2j5vbz8lq90sf9a0x47f1aylt9imc.html",
-      "source": "Brew Shop",
-      "sourceUrl": "https://www.arlbrew.com/",
-      "access": "open",
-      "summary": "The Brew Shop - Weekly Email Update Check out what is new to the shop this week ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­...",
-      "publishedAt": "2026-11-19T16:56:29.783Z",
-      "articleId": "afb13a353eb91e89"
     },
     {
       "id": "Works in Progress:https://www.worksinprogress.news/p/the-trouble-with-serendipity",
@@ -2092,30 +2056,6 @@
       "summary": "Teen happiness; AI capabilities; Inflation; Inclusionary zoning; Cloud laws; Pronatalism; The Democrats",
       "publishedAt": "2026-11-18T09:50:29.000Z",
       "articleId": "f7a6bc6fbc7098c4"
-    },
-    {
-      "id": "Silver Bulletin:https://www.natesilver.net/p/did-democrats-blow-it-in-florida",
-      "title": "Did Democrats blow it in Florida?",
-      "url": "https://www.natesilver.net/p/did-democrats-blow-it-in-florida",
-      "source": "Silver Bulletin",
-      "sourceUrl": "https://www.natesilver.net/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Democrats came close in the Sunshine State. But in a national blue tsunami, should they have done better?",
-      "publishedAt": "2026-11-17T21:04:34.000Z",
-      "articleId": "e81fc6e4e140be97"
-    },
-    {
-      "id": "The Lowe Post:https://zachlowe.substack.com/p/lamelo-ball-trade-wolves-hornets-contracts",
-      "title": "The Aftershocks of the LaMelo Trade",
-      "url": "https://zachlowe.substack.com/p/lamelo-ball-trade-wolves-hornets-contracts",
-      "source": "The Lowe Post",
-      "sourceUrl": "https://zachlowe.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The stakes couldn’t be higher for either team—and the NBA’s big-contract problem looms over all of it",
-      "publishedAt": "2026-11-17T20:54:08.000Z",
-      "articleId": "971c77c02835c252"
     }
   ],
   "weather": null,
@@ -2133,10 +2073,10 @@
     {
       "name": "Tyler Cowen's Ethnic Dining Guide",
       "url": "https://tylercowensethnicdiningguide.com/",
-      "mode": "failed",
-      "itemCount": 0,
+      "mode": "rss",
+      "itemCount": 10,
       "feedUrl": "https://tylercowensethnicdiningguide.com/index.php/feed/",
-      "error": "Status code 415"
+      "error": null
     },
     {
       "name": "Astral Codex Ten",
@@ -2165,16 +2105,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2205,16 +2145,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss",
-      "itemCount": 19,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss",
-      "itemCount": 7,
+      "mode": "rss-proxy",
+      "itemCount": 2,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2222,7 +2162,7 @@
       "name": "Silver Bulletin",
       "url": "https://www.natesilver.net/",
       "mode": "rss",
-      "itemCount": 15,
+      "itemCount": 14,
       "feedUrl": "https://www.natesilver.net/feed",
       "error": null
     },
