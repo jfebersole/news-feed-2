@@ -1,10 +1,77 @@
 {
-  "generatedAt": "2026-12-18T09:27:18.492Z",
-  "fetchedAt": "2026-12-18T09:27:18.489Z",
+  "generatedAt": "2026-12-18T16:11:20.934Z",
+  "fetchedAt": "2026-12-18T16:11:20.932Z",
   "sourceCount": 25,
   "itemCount": 181,
   "totalItemCount": 820,
   "items": [
+    {
+      "id": "David French (NYT):https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html",
+      "title": "Shots and Prayers",
+      "url": "https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html",
+      "source": "David French (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/david-french",
+      "access": "paywalled",
+      "summary": "Religious liberty has American enemies.",
+      "publishedAt": "2026-12-18T15:16:02.000Z",
+      "articleId": "aa9e115fd5cba2ad"
+    },
+    {
+      "id": "Works in Progress:https://www.worksinprogress.news/p/why-wont-california-burn",
+      "title": "Why won’t California burn?",
+      "url": "https://www.worksinprogress.news/p/why-wont-california-burn",
+      "source": "Works in Progress",
+      "sourceUrl": "https://www.worksinprogress.news/",
+      "access": "open",
+      "summary": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.",
+      "publishedAt": "2026-12-18T14:09:53.000Z",
+      "articleId": "30383b1158149892"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
+      "title": "The Prediction Market Paradox",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest example is a bipartisan, Alexandria Ocasio-Cortez–sponsored bill that would make it illegal for Kalshi and Polymarket to offer prediction […]",
+      "publishedAt": "2026-12-18T12:16:50.000Z",
+      "articleId": "ff42cc55635fee3c"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-most-underrated-policy-change",
+      "title": "The most underrated policy change of my lifetime",
+      "url": "https://www.slowboring.com/p/the-most-underrated-policy-change",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Plus Kathy Hochul, Russian nationalism, and the best case for autonomous vehicles",
+      "publishedAt": "2026-12-18T11:02:51.000Z",
+      "articleId": "cd6e344076cdf5dd"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "articleId": "db16c61b3ff77242"
+    },
+    {
+      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7872091/2026/12/18/giants-browns-preview-harbaugh-todd-monken-shedeur-sanders/",
+      "title": "Giants need a rebound as John Harbaugh faces Todd Monken, Shedeur Sanders",
+      "url": "https://www.nytimes.com/athletic/7872091/2026/12/18/giants-browns-preview-harbaugh-todd-monken-shedeur-sanders/",
+      "source": "Dan Duggan (The Athletic)",
+      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
+      "access": "paywalled",
+      "summary": "New York braces for quarterback Shedeur Sanders, who is completing 74.2 percent of his passes this season for Cleveland.",
+      "publishedAt": "2026-12-18T10:45:45.000Z",
+      "articleId": "34d85d893372fe74"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
       "title": "How does AI change talent spotting?",
@@ -138,17 +205,6 @@
       "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
       "publishedAt": "2026-12-17T11:00:00.000Z",
       "articleId": "615023cd9bcd825f"
-    },
-    {
-      "id": "David French (NYT):https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html",
-      "title": "Shots and Prayers",
-      "url": "https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html",
-      "source": "David French (NYT)",
-      "sourceUrl": "https://www.nytimes.com/by/david-french",
-      "access": "paywalled",
-      "summary": "Religious liberty has American enemies.",
-      "publishedAt": "2026-12-17T10:04:42.000Z",
-      "articleId": "aa9e115fd5cba2ad"
     },
     {
       "id": "Neil Paine:https://neilpaine.substack.com/p/the-49ers-are-the-best-their-championship",
@@ -476,17 +532,6 @@
       "summary": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime Lakers, and you could go see them at affordable rates by buying Clippers tickets. Nothing had burnt down yet, […]",
       "publishedAt": "2026-12-15T07:36:31.000Z",
       "articleId": "128733d5b4f9c3ea"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
-      "title": "How does time allocation change during Xmas season?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative […]",
-      "publishedAt": "2026-12-15T05:51:29.000Z",
-      "articleId": "3538939a29a6cacd"
     },
     {
       "id": "Silver Bulletin:https://www.natesilver.net/p/sbsq-33-did-the-midterms-reshape",
@@ -1061,18 +1106,6 @@
       "articleId": "e417ba2ccb2c4546"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/tomorrow-live-podcast-with-governor",
-      "title": "Tomorrow! Live podcast with Governor Kathy Hochul and more",
-      "url": "https://www.slowboring.com/p/tomorrow-live-podcast-with-governor",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Join us for the very first live edition of The Argument podcast, with a discount for paid subscribers",
-      "publishedAt": "2026-12-08T16:01:55.000Z",
-      "articleId": "96d5c7de81879eae"
-    },
-    {
       "id": "Understanding AI:https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
       "title": "Robotaxis could be revolutionary for blind people",
       "url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
@@ -1193,17 +1226,6 @@
       "summary": "Why macroeconomics will become increasingly unimportant",
       "publishedAt": "2026-12-07T16:43:00.000Z",
       "articleId": "ae18f504b992896b"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "articleId": "7bff1597ac9844b2"
     },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/8obh9ktvnaewdk2n51d5p9y97hvbngeko7ho8ubl.html",
@@ -2010,28 +2032,6 @@
       "summary": "The AI boom is getting a little crazy.",
       "publishedAt": "2026-11-18T21:34:00.000Z",
       "articleId": "befe78ea6a681010"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7790941/2026/11/18/new-york-giants-john-harbaugh-aggressive-fourth-downs/",
-      "title": "Why John Harbaugh may need to dial up the aggression to keep Giants out front in the NFC East",
-      "url": "https://www.nytimes.com/athletic/7790941/2026/11/18/new-york-giants-john-harbaugh-aggressive-fourth-downs/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "Harbaugh has been among the most conservative coaches in the NFL on fourth downs this season. But that hasn't always been his style.",
-      "publishedAt": "2026-11-18T12:29:25.000Z",
-      "articleId": "6a505a8179ba9e2e"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/roundup-91-rocketing-into-the-technofuture",
-      "title": "Roundup #91: Rocketing into the technofuture",
-      "url": "https://www.noahpinion.blog/p/roundup-91-rocketing-into-the-technofuture",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "Teen happiness; AI capabilities; Inflation; Inclusionary zoning; Cloud laws; Pronatalism; The Democrats",
-      "publishedAt": "2026-11-18T09:50:29.000Z",
-      "articleId": "f7a6bc6fbc7098c4"
     }
   ],
   "weather": null,
