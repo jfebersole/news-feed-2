@@ -1,10 +1,55 @@
 {
-  "generatedAt": "2026-12-18T16:11:20.934Z",
-  "fetchedAt": "2026-12-18T16:11:20.932Z",
+  "generatedAt": "2026-12-18T21:06:04.028Z",
+  "fetchedAt": "2026-12-18T21:06:04.025Z",
   "sourceCount": 25,
-  "itemCount": 181,
+  "itemCount": 183,
   "totalItemCount": 820,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
+      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range […]",
+      "publishedAt": "2026-12-18T19:29:59.000Z",
+      "articleId": "a969fa2084e2926e"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/widgets-and-workbenches/",
+      "title": "2026.51: Widgets and Workbenches",
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "articleId": "270dfadaef7e7a14"
+    },
+    {
+      "id": "Understanding AI:https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is",
+      "title": "The rapid pace of AI progress is a little bit illusory",
+      "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is",
+      "source": "Understanding AI",
+      "sourceUrl": "https://www.understandingai.org/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Models are completing longer-horizon tasks — but only some of them.",
+      "publishedAt": "2026-12-18T16:57:43.000Z",
+      "articleId": "116d2b183b356f09"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
+      "title": "Friday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast.",
+      "publishedAt": "2026-12-18T16:48:02.000Z",
+      "articleId": "a3f7ef8267bd612d"
+    },
     {
       "id": "David French (NYT):https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html",
       "title": "Shots and Prayers",
@@ -26,6 +71,18 @@
       "summary": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.",
       "publishedAt": "2026-12-18T14:09:53.000Z",
       "articleId": "30383b1158149892"
+    },
+    {
+      "id": "The Lowe Post:https://zachlowe.substack.com/p/giannis-antetokounmpo-miami-heat-offense-ball-screens",
+      "title": "Giannis and the Heat Are Meshing in Fascinating Ways",
+      "url": "https://zachlowe.substack.com/p/giannis-antetokounmpo-miami-heat-offense-ball-screens",
+      "source": "The Lowe Post",
+      "sourceUrl": "https://zachlowe.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Plus, random notes on the weird Eastern Conference",
+      "publishedAt": "2026-12-18T14:09:05.000Z",
+      "articleId": "176947a801983c15"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
@@ -71,6 +128,18 @@
       "summary": "New York braces for quarterback Shedeur Sanders, who is completing 74.2 percent of his passes this season for Cleveland.",
       "publishedAt": "2026-12-18T10:45:45.000Z",
       "articleId": "34d85d893372fe74"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-nfl-has-become-a-race-to-have",
+      "title": "The NFL Has Become a Race to Have the Ball Last",
+      "url": "https://neilpaine.substack.com/p/the-nfl-has-become-a-race-to-have",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "In the “Year of the Comeback”, teams are increasingly having to win the same game twice.",
+      "publishedAt": "2026-12-18T10:02:00.000Z",
+      "articleId": "1dbc11141205e2b2"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
@@ -205,18 +274,6 @@
       "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
       "publishedAt": "2026-12-17T11:00:00.000Z",
       "articleId": "615023cd9bcd825f"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-49ers-are-the-best-their-championship",
-      "title": "The 49ers Are the Best. Their Championship Clock Is Ticking.",
-      "url": "https://neilpaine.substack.com/p/the-49ers-are-the-best-their-championship",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "San Francisco has a franchise QB in his prime and the NFL’s top team. But history suggests their Super Bowl window may be narrower than it seems.",
-      "publishedAt": "2026-12-17T10:02:18.000Z",
-      "articleId": "1556aa434164c3ac"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
@@ -466,17 +523,6 @@
       "articleId": "c46493d6a57dbe90"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments",
-      "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won’t be a new drug but a new use for an old drug or combination of drugs. When thinking about AI and new treatments, most people think about an AI-designed new molecule. That won’t happen in 2027. Even some […]",
-      "publishedAt": "2026-12-15T12:13:27.000Z",
-      "articleId": "0d96771f9204523d"
-    },
-    {
       "id": "Slow Boring:https://www.slowboring.com/p/yes-the-industrial-revolution-raised",
       "title": "Yes, the Industrial Revolution raised living standards",
       "url": "https://www.slowboring.com/p/yes-the-industrial-revolution-raised",
@@ -521,17 +567,6 @@
       "summary": "A short but definitive guide.",
       "publishedAt": "2026-12-15T09:12:05.000Z",
       "articleId": "6f289c67d2169ae4"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
-      "title": "Los Angeles in the late 1980s",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime Lakers, and you could go see them at affordable rates by buying Clippers tickets. Nothing had burnt down yet, […]",
-      "publishedAt": "2026-12-15T07:36:31.000Z",
-      "articleId": "128733d5b4f9c3ea"
     },
     {
       "id": "Silver Bulletin:https://www.natesilver.net/p/sbsq-33-did-the-midterms-reshape",
@@ -1171,17 +1206,6 @@
       "summary": "The Giants' defense has some warts, and it became apparent Sunday against the 49ers how many of those Carter helps cover up.",
       "publishedAt": "2026-12-08T12:51:45.000Z",
       "articleId": "3b040af1e655e281"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
-      "articleId": "a461798baf540a15"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
