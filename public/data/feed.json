@@ -1,10 +1,32 @@
 {
-  "generatedAt": "2026-12-18T02:11:12.653Z",
-  "fetchedAt": "2026-12-18T02:11:12.650Z",
+  "generatedAt": "2026-12-18T09:27:18.492Z",
+  "fetchedAt": "2026-12-18T09:27:18.489Z",
   "sourceCount": 25,
-  "itemCount": 187,
-  "totalItemCount": 845,
+  "itemCount": 181,
+  "totalItemCount": 820,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
+      "title": "How does AI change talent spotting?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means […]",
+      "publishedAt": "2026-12-18T07:50:16.000Z",
+      "articleId": "59f7b22149e501cc"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
+      "title": "Who becomes a founder?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth […]",
+      "publishedAt": "2026-12-18T05:33:37.000Z",
+      "articleId": "e57b23f4d485c101"
+    },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/load-bearing",
       "title": "Load-Bearing",
@@ -288,18 +310,6 @@
       "articleId": "28aba226c706e1e7"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-many-basketball-lives-of-paul",
-      "title": "The Many Basketball Lives of Paul George",
-      "url": "https://neilpaine.substack.com/p/the-many-basketball-lives-of-paul",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "From franchise cornerstone to superstar sidekick to free-agent bust, PG-13 has been a lot of things in the NBA. And at 36, he’s reinventing himself again in Boston.",
-      "publishedAt": "2026-12-16T10:02:24.000Z",
-      "articleId": "987c9ac025d0d629"
-    },
-    {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
       "title": "*Google on the Brink*",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html",
@@ -446,18 +456,6 @@
       "articleId": "2cd19b378b2df0a9"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
-      "title": "The Most ABSURD Bowls of 2026-27 — and Maybe the Last Time We Get to Rank All Of Them",
-      "url": "https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "This year’s 36 non-playoff bowls are a record. I ranked them from least to most ridiculous, then looked at what a 24-team playoff could do to the whole operation.",
-      "publishedAt": "2026-12-15T10:01:43.000Z",
-      "articleId": "7ff0085a50057c8a"
-    },
-    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
       "title": "How to Take Care of Rabbits",
       "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -489,17 +487,6 @@
       "summary": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative […]",
       "publishedAt": "2026-12-15T05:51:29.000Z",
       "articleId": "3538939a29a6cacd"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
-      "title": "Is there a serious cost-benefit study of recent sports gambling?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today.",
-      "publishedAt": "2026-12-15T01:37:56.000Z",
-      "articleId": "77d5a22b30d222ef"
     },
     {
       "id": "Silver Bulletin:https://www.natesilver.net/p/sbsq-33-did-the-midterms-reshape",
@@ -535,17 +522,6 @@
       "summary": "Nvidia Will Rent Some Chips GPUs, Rocket Money, GameStop, EA, horse. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read in browser Nvidia rental model The basic story of business is that you build a factory to make widgets, you sell the widgets for money, and the money that you get is more than enough to pay for (1) the factory and (2) the variable costs (employees, electricity, etc.) of running the factory and making and selling the widgets. You build the factory once, first, and then you make and sell widgets for years. The factory costs a lot of money, and the widgets sell for much less money, but you can make a lot of widgets with one factory. You amortize the upfront cost of the factory over many widgets. And the basic story of finance is that it costs a lot of money to build the factory, and you don’t have the money because you haven’t sold the widgets yet. So you credibly promise someone — an investor — “hey, if you give me money now, I will build this factory and make widgets and sell them for more than enough money to pay for the factory.” The investor gives you the money, you build the factory, you make the widgets, you sell the widgets, and you give the investor back more money than she gave you. Perhaps she is a debt investor, and you give her her money back with interest, or perhaps she is an equity investor, and you give her a share of the widget profits. Or there are other variations. [1] The basic story of artificial intelligence is that the widgets are “intelligence,” and the factories are computer chips made by Nvidia Corp. You buy some Nvidia chips and use them to make intelligence, which you sell to customers. You buy the chips once, first, and then you make and sell the intelligence for years. The factories — the chips — cost a lot of money, but you can sell a lot of intelligence with one chip. This is obviously oversimplified in many ways, don’t take it too literally, and here is a footnote, [2] but I think it captures an important piece of what is going on. And the basic story of AI finance is that companies need to spend like $10 trillion buying Nvidia chips to produce intelligence, but they don’t have $10 trillion because they haven’t sold the intelligence yet. Some of the companies in this business — “hyperscalers” like Alphabet and Meta — have quite a lot of money from their...",
       "publishedAt": "2026-12-14T21:53:21.213Z",
       "articleId": "a68e7ad7e25ea4b0"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-4",
-      "title": "Incentives matter",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it’s flourishing. Ground beef hit $6.92 a pound in August, making a pasture full of bred cows a pasture full of money. Last year […]",
-      "publishedAt": "2026-12-14T19:25:57.000Z",
-      "articleId": "9c42c28c918786ec"
     },
     {
       "id": "David French (NYT):https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html",
@@ -613,18 +589,6 @@
       "summary": "The Giants struggled in all three phases of the game in Sunday's 38-10 loss. With four games left, their focus is on winning the division.",
       "publishedAt": "2026-12-14T10:29:10.000Z",
       "articleId": "4e3065ca097177b8"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/wake-forest-may-never-get-this-chance",
-      "title": "Wake Forest May Never Get This Chance Again",
-      "url": "https://neilpaine.substack.com/p/wake-forest-may-never-get-this-chance",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The Demon Deacons are three wins from a national championship — but not letting Jake Dickert coach them in the College Football Playoff could haunt them for decades.",
-      "publishedAt": "2026-12-14T10:02:01.000Z",
-      "articleId": "4069eaeaf0c2bcdd"
     },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7861291/2026/12/13/seahawks-giants-nfl-score-results/",
@@ -707,17 +671,6 @@
       "articleId": "55763efa8f8853fc"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
-      "title": "The Week That Was (December 7-11, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-7-11-2026",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-12T10:01:11.000Z",
-      "articleId": "5daea9d7bc823e12"
-    },
-    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/questionable-metaphors",
       "title": "Questionable Metaphors",
       "url": "https://www.astralcodexten.com/p/questionable-metaphors",
@@ -794,18 +747,6 @@
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
       "publishedAt": "2026-12-11T11:00:00.000Z",
       "articleId": "03a7503a9c67b402"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-flyers-cant-afford-to-get-matvei",
-      "title": "The Flyers Can’t Afford to Get Matvei Michkov Wrong",
-      "url": "https://neilpaine.substack.com/p/the-flyers-cant-afford-to-get-matvei",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The young Russian’s biggest supporters — and his biggest critics — have a point. How the Flyers navigate his development will shape the franchise’s future.",
-      "publishedAt": "2026-12-11T10:02:20.000Z",
-      "articleId": "dbe193f2f83da61a"
     },
     {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/cf6cz9jgqit0cbwwwsaycq8uebkrz7eih5cv0iwu.html",
@@ -984,18 +925,6 @@
       "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
       "publishedAt": "2026-12-10T11:00:00.000Z",
       "articleId": "2c979307319732b7"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/weve-basically-learned-nothing-about",
-      "title": "We’ve Basically Learned Nothing About the Sixers So Far — And That’s OK",
-      "url": "https://neilpaine.substack.com/p/weve-basically-learned-nothing-about",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The most an NBA Superteam can do at this point of a season is disqualify itself anyway.",
-      "publishedAt": "2026-12-10T10:01:55.000Z",
-      "articleId": "3e42b7a68cf5cdc5"
     },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/eg58rd5p2gx1h0g3krzk2qvhxf7sc4vu6l7dk0pt.html",
@@ -2120,10 +2049,10 @@
     {
       "name": "Tyler Cowen's Ethnic Dining Guide",
       "url": "https://tylercowensethnicdiningguide.com/",
-      "mode": "failed",
-      "itemCount": 0,
+      "mode": "rss",
+      "itemCount": 10,
       "feedUrl": "https://tylercowensethnicdiningguide.com/index.php/feed/",
-      "error": "Status code 415"
+      "error": null
     },
     {
       "name": "Astral Codex Ten",
@@ -2152,16 +2081,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2192,16 +2121,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss",
-      "itemCount": 19,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss",
-      "itemCount": 7,
+      "mode": "rss-proxy",
+      "itemCount": 1,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
