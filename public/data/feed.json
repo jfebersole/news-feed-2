@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-19T06:07:12.489Z",
-  "fetchedAt": "2026-12-19T06:07:12.486Z",
+  "generatedAt": "2026-12-19T12:03:05.776Z",
+  "fetchedAt": "2026-12-19T12:03:05.771Z",
   "sourceCount": 25,
   "itemCount": 182,
   "totalItemCount": 820,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
+      "title": "The Great Recession and fertility",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […]",
+      "publishedAt": "2026-12-19T07:40:01.000Z",
+      "articleId": "35f1e42b7cb6efc8"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
       "title": "One big reason why crime rates are falling",
@@ -476,17 +487,6 @@
       "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter […]",
       "publishedAt": "2026-12-16T08:13:55.000Z",
       "articleId": "0ac030ce270e1733"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
-      "title": "Where do the very talented women end up?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "The data-driven results of this paper are consistent with my intuitions: Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives’ military conscription tests, show that women in 1970 […]",
-      "publishedAt": "2026-12-16T05:43:30.000Z",
-      "articleId": "23a8bd66d9203966"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
