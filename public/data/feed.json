@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-20T10:45:21.606Z",
-  "fetchedAt": "2026-12-20T10:45:21.602Z",
+  "generatedAt": "2026-12-20T16:05:18.388Z",
+  "fetchedAt": "2026-12-20T16:05:18.385Z",
   "sourceCount": 25,
   "itemCount": 182,
   "totalItemCount": 820,
   "items": [
+    {
+      "id": "David French (NYT):https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+      "title": "The Alex Pretti Case Is the Most Important Murder Case in America",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+      "source": "David French (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/david-french",
+      "access": "paywalled",
+      "summary": "Can there be justice for Alex Pretti?",
+      "publishedAt": "2026-12-20T11:00:27.000Z",
+      "articleId": "4127f8bd82c17b8d"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation",
       "title": "The economics of restaurant evaluation",
@@ -2033,17 +2044,6 @@
       "summary": "BAAJA, rayon for missiles, US gas consumption, Cyberarmageddon, and more.",
       "publishedAt": "2026-11-21T13:04:03.000Z",
       "articleId": "1f06122ff64f993f"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7796615/2026/11/20/giants-jaguars-preview-week-11-harbaugh-skattebo/",
-      "title": "Giants' schedule ramps up in difficulty with Sunday's game against Jaguars",
-      "url": "https://www.nytimes.com/athletic/7796615/2026/11/20/giants-jaguars-preview-week-11-harbaugh-skattebo/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "The coming games will reveal whether the Giants are for real or just beneficiaries of the easiest schedule in the league through 10 weeks.",
-      "publishedAt": "2026-11-20T11:00:31.000Z",
-      "articleId": "a948510344c274b4"
     }
   ],
   "weather": null,
