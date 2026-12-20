@@ -1,10 +1,66 @@
 {
-  "generatedAt": "2026-12-20T04:49:46.693Z",
-  "fetchedAt": "2026-12-20T04:49:46.690Z",
+  "generatedAt": "2026-12-20T10:45:21.606Z",
+  "fetchedAt": "2026-12-20T10:45:21.602Z",
   "sourceCount": 25,
-  "itemCount": 180,
+  "itemCount": 182,
   "totalItemCount": 820,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation",
+      "title": "The economics of restaurant evaluation",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple […]",
+      "publishedAt": "2026-12-20T08:41:46.000Z",
+      "articleId": "386ced4f2b139c8f"
+    },
+    {
+      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7870735/2026/12/20/browns-giants-score-result-takeaways/",
+      "title": "Browns-Giants score predictions: Will Shedeur Sanders keep his hot streak going?",
+      "url": "https://www.nytimes.com/athletic/7870735/2026/12/20/browns-giants-score-result-takeaways/",
+      "source": "Dan Duggan (The Athletic)",
+      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
+      "access": "paywalled",
+      "summary": "Both the Browns and Giants will aim to further cement their postseason hopes when they meet Sunday in East Rutherford.",
+      "publishedAt": "2026-12-20T08:00:15.000Z",
+      "articleId": "7bd81ce01f3d354a"
+    },
+    {
+      "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "source": "Ezra Klein (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/ezra-klein",
+      "access": "paywalled",
+      "summary": "The jagged consequences of artificial intelligence.",
+      "publishedAt": "2026-12-20T07:08:58.000Z",
+      "articleId": "1d13e41af0e36e8c"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
+      "title": "The Effects of Teacher-Facing Generative AI",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing […]",
+      "publishedAt": "2026-12-20T05:49:53.000Z",
+      "articleId": "117c97e77943a084"
+    },
+    {
+      "id": "The Lowe Post:https://zachlowe.substack.com/p/the-most-dekings-pelicans-dysfunctional-bowl-iv-darius-acuff",
+      "title": "The Most Depressing Game of the NBA Season",
+      "url": "https://zachlowe.substack.com/p/the-most-dekings-pelicans-dysfunctional-bowl-iv-darius-acuff",
+      "source": "The Lowe Post",
+      "sourceUrl": "https://zachlowe.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Kings-Pelicans lived up to the anti-hype",
+      "publishedAt": "2026-12-19T21:40:53.000Z",
+      "articleId": "c6da8019ab21126c"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
       "title": "Debt information and legal institutions in ancient Greece",
@@ -398,17 +454,6 @@
       "articleId": "0298b9b0a4d87ea6"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
-      "title": "My excellent Conversation with Walter Isaacson",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for people’s memoirs means robots will eventually out-write us too, why American elites have traded wisdom for […]",
-      "publishedAt": "2026-12-17T05:26:28.000Z",
-      "articleId": "5975ce56e4b8d41d"
-    },
-    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/supplements-ive-stuck-with",
       "title": "Supplements I’ve Stuck With",
       "url": "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
@@ -442,17 +487,6 @@
       "summary": "We reflected on an insane year in Still Counting EP17.",
       "publishedAt": "2026-12-17T00:26:07.000Z",
       "articleId": "ae06264cde4ce9f4"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
-      "title": "AI in science: early insights",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode […]",
-      "publishedAt": "2026-12-16T19:58:32.000Z",
-      "articleId": "c9dfc67f7bd7b408"
     },
     {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/wx643my65110mguyup131gx6fj9rrcqtz36o0svt.html",
@@ -2010,17 +2044,6 @@
       "summary": "The coming games will reveal whether the Giants are for real or just beneficiaries of the easiest schedule in the league through 10 weeks.",
       "publishedAt": "2026-11-20T11:00:31.000Z",
       "articleId": "a948510344c274b4"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an",
-      "title": "Does it really matter if there’s an intelligence explosion?",
-      "url": "https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "Maybe this is the wrong frame for the AI safety discussion.",
-      "publishedAt": "2026-11-20T10:13:06.000Z",
-      "articleId": "5eaa9c7e7b032f26"
     }
   ],
   "weather": null,
