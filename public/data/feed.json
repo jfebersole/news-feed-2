@@ -1,10 +1,77 @@
 {
-  "generatedAt": "2026-12-21T05:24:14.485Z",
-  "fetchedAt": "2026-12-21T05:24:14.482Z",
+  "generatedAt": "2026-12-21T14:58:33.148Z",
+  "fetchedAt": "2026-12-21T14:58:33.145Z",
   "sourceCount": 25,
   "itemCount": 183,
   "totalItemCount": 819,
   "items": [
+    {
+      "id": "David French (NYT):https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+      "title": "The Alex Pretti Case Is the Most Important Murder Case in America",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+      "source": "David French (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/david-french",
+      "access": "paywalled",
+      "summary": "Can there be justice for Alex Pretti?",
+      "publishedAt": "2026-12-21T14:41:02.000Z",
+      "articleId": "4127f8bd82c17b8d"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/my-five-favorite-papers-about-land",
+      "title": "My five favorite papers about land use",
+      "url": "https://www.slowboring.com/p/my-five-favorite-papers-about-land",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The Christmas gift everyone will enjoy",
+      "publishedAt": "2026-12-21T11:01:41.000Z",
+      "articleId": "789cd5eeddecca54"
+    },
+    {
+      "id": "Stratechery:https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/",
+      "access": "paywalled",
+      "summary": "The most popular and most important posts on Stratechery in 2026.",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "articleId": "0f6cf29da91e870a"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
+      "title": "Germany fact of the day",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a ban under the country’s 1949 constitution. Only the country’s constitutional court, based in Karlsruhe, can impose a ban on a party. […]",
+      "publishedAt": "2026-12-21T09:57:30.000Z",
+      "articleId": "dfb319ecd4d29dee"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
+      "title": "The Lucas Museum of Narrative Art, Los Angeles",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […]",
+      "publishedAt": "2026-12-21T06:00:30.000Z",
+      "articleId": "35a1f95560b3a5cf"
+    },
+    {
+      "id": "Noahpinion:https://www.noahpinion.blog/p/the-universe-has-memory-now",
+      "title": "The Universe has memory now",
+      "url": "https://www.noahpinion.blog/p/the-universe-has-memory-now",
+      "source": "Noahpinion",
+      "sourceUrl": "https://www.noahpinion.blog/",
+      "access": "open",
+      "summary": "Thinking about a future where less of us is lost.",
+      "publishedAt": "2026-12-21T05:49:57.000Z",
+      "articleId": "d4a1024564ff3cae"
+    },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7879403/2026/12/20/new-york-giants-abdul-carter-crazed-dogs-browns/",
       "title": "Giants' 'crazed dogs' defense chews up Browns before ground game makes Cleveland 'tap out'",
@@ -59,17 +126,6 @@
       "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities […]",
       "publishedAt": "2026-12-20T17:21:40.000Z",
       "articleId": "d31e46aa32017fcc"
-    },
-    {
-      "id": "David French (NYT):https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
-      "title": "The Alex Pretti Case Is the Most Important Murder Case in America",
-      "url": "https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
-      "source": "David French (NYT)",
-      "sourceUrl": "https://www.nytimes.com/by/david-french",
-      "access": "paywalled",
-      "summary": "Can there be justice for Alex Pretti?",
-      "publishedAt": "2026-12-20T11:00:27.000Z",
-      "articleId": "4127f8bd82c17b8d"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation",
@@ -375,17 +431,6 @@
       "articleId": "59f7b22149e501cc"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
-      "title": "Who becomes a founder?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth […]",
-      "publishedAt": "2026-12-18T05:33:37.000Z",
-      "articleId": "e57b23f4d485c101"
-    },
-    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/load-bearing",
       "title": "Load-Bearing",
       "url": "https://www.astralcodexten.com/p/load-bearing",
@@ -440,17 +485,6 @@
       "summary": "The Brew Shop - Weekly Email Update Check out what is new to the shop this week ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­...",
       "publishedAt": "2026-12-17T18:22:36.066Z",
       "articleId": "0b79447ba471d0d9"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
-      "title": "Thursday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And this for econ theory proofs.",
-      "publishedAt": "2026-12-17T17:12:12.000Z",
-      "articleId": "2348394c3c70d2f0"
     },
     {
       "id": "Slow Boring:https://www.slowboring.com/p/writers-just-say-what-you-mean",
@@ -1107,18 +1141,6 @@
       "articleId": "709899a68a7c589a"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-semiconductors",
-      "title": "“The Argument” podcast, ad free: Semiconductors and a sex scandal",
-      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-semiconductors",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
-      "publishedAt": "2026-12-10T11:02:43.000Z",
-      "articleId": "9f805144b6ab3873"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
       "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
       "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -1206,17 +1228,6 @@
       "summary": "Almost Sold Out: New Vonhelmick x Kenji Shi-toku Knives! Forged in collaboration, the next iteration of our shi-toku knives is here. Only a limited number remain—grab yours soon!Earlier this year, our team h... ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ Watch now Almost Sold Out: New Vonhelmick x Kenji Shi-toku Knives! J. Kenji López-Alt Dec 9, 2026 View in app View in app Forged in collaboration, the next iteration of our shi-toku knives is here. Only a limited number remain—grab yours soon! Earlier this year, our team headed to Japan with one very specific purpose: To join Vonhelmick Knife Co. , one of our knife-making partners, on a trip to the world-famous metalworking region of Tsubame-Sanjō. There, we met the family behind Aiba Steel and had the chance to explore countless factories, foundries, workshops, and forges alongside them—all with the goal of making our next iteration of shi-toku knives the best one yet. Walk down memory lane with us to meet the Aibas and learn more about Aiba Steel. Now, we are excited to announce, the day has finally come! Introducing the Vonhelmick x Kenji Shi-toku Knife, Blue Steel Edition With materials from Aiba Steel, these knives are designed in our signature shi-toku design. Using SUS 405 Stainless Steel cladding and a core of Aogami 2 (Blue Paper Steel No. 2), these knives are engineered for exceptional sharpness and precision. They’re hammered under a Sakamoto Shiki spring...",
       "publishedAt": "2026-12-09T18:09:00.856Z",
       "articleId": "d0d1724287605944"
-    },
-    {
-      "id": "Stratechery:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-      "title": "iOS and AI, The App Inversion, AI Abstraction",
-      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/",
-      "access": "paywalled",
-      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
-      "publishedAt": "2026-12-09T11:00:00.000Z",
-      "articleId": "5f549e748d4f2a3e"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/america-needs-safe-subways",
@@ -2042,18 +2053,6 @@
       "summary": "What should we think about that?",
       "publishedAt": "2026-11-22T06:27:25.000Z",
       "articleId": "fcdd58de04d485df"
-    },
-    {
-      "id": "Construction Physics:https://www.construction-physics.com/p/reading-list-11212026",
-      "title": "Reading List 11/21/2026",
-      "url": "https://www.construction-physics.com/p/reading-list-11212026",
-      "source": "Construction Physics",
-      "sourceUrl": "https://www.construction-physics.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "BAAJA, rayon for missiles, US gas consumption, Cyberarmageddon, and more.",
-      "publishedAt": "2026-11-21T13:04:03.000Z",
-      "articleId": "1f06122ff64f993f"
     }
   ],
   "weather": null,
