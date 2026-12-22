@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T22:33:17.444Z",
-  "fetchedAt": "2026-12-21T22:33:17.442Z",
+  "generatedAt": "2026-12-22T03:52:11.720Z",
+  "fetchedAt": "2026-12-22T03:52:11.717Z",
   "sourceCount": 25,
-  "itemCount": 184,
-  "totalItemCount": 818,
+  "itemCount": 183,
+  "totalItemCount": 817,
   "items": [
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
@@ -35,7 +35,7 @@
       "sourceUrl": "https://www.nytimes.com/by/david-french",
       "access": "paywalled",
       "summary": "Can there be justice for Alex Pretti?",
-      "publishedAt": "2026-12-21T17:32:25.000Z",
+      "publishedAt": "2026-12-21T17:32:26.000Z",
       "articleId": "4127f8bd82c17b8d"
     },
     {
@@ -1151,18 +1151,6 @@
       "articleId": "17eb57c896db2f8b"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/we-wont-make-safe-cities-by-stopping",
-      "title": "We won’t make safe cities by “stopping hate”",
-      "url": "https://www.slowboring.com/p/we-wont-make-safe-cities-by-stopping",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Mass transit needs normal crime control, not woke platitudes.",
-      "publishedAt": "2026-12-10T11:02:47.000Z",
-      "articleId": "709899a68a7c589a"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
       "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
       "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -2186,7 +2174,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 12,
+      "itemCount": 11,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
