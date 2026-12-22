@@ -1,10 +1,67 @@
 {
-  "generatedAt": "2026-12-22T03:52:11.720Z",
-  "fetchedAt": "2026-12-22T03:52:11.717Z",
+  "generatedAt": "2026-12-22T11:26:43.847Z",
+  "fetchedAt": "2026-12-22T11:26:43.843Z",
   "sourceCount": 25,
-  "itemCount": 183,
-  "totalItemCount": 817,
+  "itemCount": 189,
+  "totalItemCount": 843,
   "items": [
+    {
+      "id": "Works in Progress:https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+      "title": "The fall and rise of the American boarding house",
+      "url": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+      "source": "Works in Progress",
+      "sourceUrl": "https://www.worksinprogress.news/",
+      "access": "open",
+      "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+      "publishedAt": "2026-12-22T11:16:08.000Z",
+      "articleId": "bdfff98795b35583"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-seven-biggest-myths-about-american",
+      "title": "The seven biggest myths about American politics",
+      "url": "https://www.slowboring.com/p/the-seven-biggest-myths-about-american",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Getting this right is core to my worldview",
+      "publishedAt": "2026-12-22T11:02:08.000Z",
+      "articleId": "ea5f471662c6b5c2"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men",
+      "title": "The Rise of Non-Employment Among Prime-Aged Men",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "From a recent paper by Brian Curran, Bruce D. Meyer, Derek Wu: The non-employment rate of prime-aged men (ages 25-54) nearly quadrupled from 2.9% in 1965 to 11.1% in 2023. Using more than five decades of survey and Census data, we examine the nature and determinants of this rise and what it implies for welfare. […]",
+      "publishedAt": "2026-12-22T10:52:02.000Z",
+      "articleId": "afb5cf4c61376cfe"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
+      "title": "The Carolina Panthers Are… What, Exactly?",
+      "url": "https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Bryce Young and company boast one of the league’s best offenses this season — and some of the wildest week-to-week swings in performance on both sides of the ball in modern NFL history.",
+      "publishedAt": "2026-12-22T10:01:20.000Z",
+      "articleId": "a309b4d9dec71c1c"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+      "title": "*The Race for Rare Earths*",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the rare […]",
+      "publishedAt": "2026-12-22T06:11:18.000Z",
+      "articleId": "a983b370f3d311da"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
       "title": "Who Benefits from U.S. Permitting Reform?",
@@ -340,17 +397,6 @@
       "articleId": "349712a655fa84bd"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
-      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range […]",
-      "publishedAt": "2026-12-18T19:29:59.000Z",
-      "articleId": "a969fa2084e2926e"
-    },
-    {
       "id": "Stratechery:https://stratechery.com/2026/widgets-and-workbenches/",
       "title": "2026.51: Widgets and Workbenches",
       "url": "https://stratechery.com/2026/widgets-and-workbenches/",
@@ -372,17 +418,6 @@
       "summary": "Models are completing longer-horizon tasks — but only some of them.",
       "publishedAt": "2026-12-18T16:57:43.000Z",
       "articleId": "116d2b183b356f09"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast.",
-      "publishedAt": "2026-12-18T16:48:02.000Z",
-      "articleId": "a3f7ef8267bd612d"
     },
     {
       "id": "David French (NYT):https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html",
@@ -451,6 +486,18 @@
       "summary": "New York braces for quarterback Shedeur Sanders, who is completing 74.2 percent of his passes this season for Cleveland.",
       "publishedAt": "2026-12-18T10:45:45.000Z",
       "articleId": "34d85d893372fe74"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-nfl-has-become-a-race-to-have",
+      "title": "The NFL Has Become a Race to Have the Ball Last",
+      "url": "https://neilpaine.substack.com/p/the-nfl-has-become-a-race-to-have",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "In the “Year of the Comeback”, teams are increasingly having to win the same game twice.",
+      "publishedAt": "2026-12-18T10:02:00.000Z",
+      "articleId": "1dbc11141205e2b2"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/load-bearing",
@@ -541,6 +588,18 @@
       "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
       "publishedAt": "2026-12-17T11:00:00.000Z",
       "articleId": "615023cd9bcd825f"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-49ers-are-the-best-their-championship",
+      "title": "The 49ers Are the Best. Their Championship Clock Is Ticking.",
+      "url": "https://neilpaine.substack.com/p/the-49ers-are-the-best-their-championship",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "San Francisco has a franchise QB in his prime and the NFL’s top team. But history suggests their Super Bowl window may be narrower than it seems.",
+      "publishedAt": "2026-12-17T10:02:18.000Z",
+      "articleId": "1556aa434164c3ac"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/supplements-ive-stuck-with",
@@ -646,6 +705,18 @@
       "articleId": "28aba226c706e1e7"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-many-basketball-lives-of-paul",
+      "title": "The Many Basketball Lives of Paul George",
+      "url": "https://neilpaine.substack.com/p/the-many-basketball-lives-of-paul",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "From franchise cornerstone to superstar sidekick to free-agent bust, PG-13 has been a lot of things in the NBA. And at 36, he’s reinventing himself again in Boston.",
+      "publishedAt": "2026-12-16T10:02:24.000Z",
+      "articleId": "987c9ac025d0d629"
+    },
+    {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
       "title": "Why Catholic Conversions In Tech?",
       "url": "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
@@ -735,6 +806,18 @@
       "summary": "Why a country of rules feels so freeing -- or, the freedom of social conformity",
       "publishedAt": "2026-12-15T10:54:08.000Z",
       "articleId": "2cd19b378b2df0a9"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
+      "title": "The Most ABSURD Bowls of 2026-27 — and Maybe the Last Time We Get to Rank All Of Them",
+      "url": "https://neilpaine.substack.com/p/the-most-absurd-bowls-of-2026-27",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "This year’s 36 non-playoff bowls are a record. I ranked them from least to most ridiculous, then looked at what a 24-team playoff could do to the whole operation.",
+      "publishedAt": "2026-12-15T10:01:43.000Z",
+      "articleId": "7ff0085a50057c8a"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -2040,18 +2123,6 @@
       "summary": "The Giants tormented Jacksonville QB Trevor Lawrence, sacking him three times and intercepting him twice.",
       "publishedAt": "2026-11-23T00:04:04.000Z",
       "articleId": "7ab237531076ff4d"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/ai-people-are-very-very-very-very",
-      "title": "AI people are very, very, very, very rich",
-      "url": "https://www.noahpinion.blog/p/ai-people-are-very-very-very-very",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "What should we think about that?",
-      "publishedAt": "2026-11-22T06:27:25.000Z",
-      "articleId": "fcdd58de04d485df"
     }
   ],
   "weather": null,
@@ -2069,10 +2140,10 @@
     {
       "name": "Tyler Cowen's Ethnic Dining Guide",
       "url": "https://tylercowensethnicdiningguide.com/",
-      "mode": "rss",
-      "itemCount": 10,
+      "mode": "failed",
+      "itemCount": 0,
       "feedUrl": "https://tylercowensethnicdiningguide.com/index.php/feed/",
-      "error": null
+      "error": "Status code 415"
     },
     {
       "name": "Astral Codex Ten",
@@ -2101,16 +2172,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2141,16 +2212,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 2,
+      "mode": "rss",
+      "itemCount": 7,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2174,7 +2245,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 11,
+      "itemCount": 12,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
