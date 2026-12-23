@@ -1,10 +1,55 @@
 {
-  "generatedAt": "2026-12-23T07:10:05.522Z",
-  "fetchedAt": "2026-12-23T07:10:05.518Z",
+  "generatedAt": "2026-12-23T15:44:41.176Z",
+  "fetchedAt": "2026-12-23T15:44:41.173Z",
   "sourceCount": 25,
-  "itemCount": 184,
-  "totalItemCount": 816,
+  "itemCount": 186,
+  "totalItemCount": 817,
   "items": [
+    {
+      "id": "Construction Physics:https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "source": "Construction Physics",
+      "sourceUrl": "https://www.construction-physics.com/",
+      "access": "open",
+      "summary": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+      "publishedAt": "2026-12-23T14:03:49.000Z",
+      "articleId": "60f947eb134246f4"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/sports-and-other-parenting-rackets",
+      "title": "Sports and other parenting rackets",
+      "url": "https://www.slowboring.com/p/sports-and-other-parenting-rackets",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Trying and only somewhat succeeding at avoiding the youth sports escalator",
+      "publishedAt": "2026-12-23T11:02:06.000Z",
+      "articleId": "66843a370f82aff0"
+    },
+    {
+      "id": "Works in Progress:https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+      "title": "Why does England have green belts?",
+      "url": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+      "source": "Works in Progress",
+      "sourceUrl": "https://www.worksinprogress.news/",
+      "access": "open",
+      "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+      "publishedAt": "2026-12-23T10:17:35.000Z",
+      "articleId": "4e06d230118d7a88"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4",
+      "title": "Australia fact of the day",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past decade, compared with 2 per cent in the US. “It’s a homegrown downturn,” Bloxham said, pointing to the need to […]",
+      "publishedAt": "2026-12-23T08:02:58.000Z",
+      "articleId": "da28669845bd1ecd"
+    },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer",
       "title": "What does JD Vance have to offer our country?",
@@ -394,17 +439,6 @@
       "summary": "Kings-Pelicans lived up to the anti-hype",
       "publishedAt": "2026-12-19T21:40:53.000Z",
       "articleId": "c6da8019ab21126c"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
-      "title": "Debt information and legal institutions in ancient Greece",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to […]",
-      "publishedAt": "2026-12-19T19:42:27.000Z",
-      "articleId": "b0331fee77a69cd7"
     },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/knioofev70wcg1wtrffb9iysmtazziw7iumndtsl.html",
@@ -2052,17 +2086,6 @@
       "summary": "It’s almost impossible to make money from investing in biotech, unless you know the right people.",
       "publishedAt": "2026-11-23T16:32:28.000Z",
       "articleId": "b271bad6a863dc20"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7805262/2026/11/23/new-york-giants-jaguars-defense-rattled/",
-      "title": "How the 'remarkable' Giants defense 'rattled' Jaguars, silenced NY's doubters",
-      "url": "https://www.nytimes.com/athletic/7805262/2026/11/23/new-york-giants-jaguars-defense-rattled/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "The Jaguars entered Sunday with one of the hottest offenses in the NFL. The Giants didn't care. \"They (had) to come see us.\"",
-      "publishedAt": "2026-11-23T11:00:41.000Z",
-      "articleId": "8c46818e663a7201"
     }
   ],
   "weather": null,
@@ -2185,7 +2208,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 11,
+      "itemCount": 12,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
