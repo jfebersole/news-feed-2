@@ -1,10 +1,44 @@
 {
-  "generatedAt": "2026-12-23T00:25:12.283Z",
-  "fetchedAt": "2026-12-23T00:25:12.281Z",
+  "generatedAt": "2026-12-23T07:10:05.522Z",
+  "fetchedAt": "2026-12-23T07:10:05.518Z",
   "sourceCount": 25,
-  "itemCount": 183,
+  "itemCount": 184,
   "totalItemCount": 816,
   "items": [
+    {
+      "id": "Noahpinion:https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer",
+      "title": "What does JD Vance have to offer our country?",
+      "url": "https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer",
+      "source": "Noahpinion",
+      "sourceUrl": "https://www.noahpinion.blog/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "There’s no compelling ideas or vision here.",
+      "publishedAt": "2026-12-23T06:17:01.000Z",
+      "articleId": "0594859742e23bbb"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why",
+      "title": "Matt Clifford on where the food is good and why",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own. TasteAtlas […]",
+      "publishedAt": "2026-12-23T05:43:19.000Z",
+      "articleId": "d10636882b62d7af"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip",
+      "title": "Clint Eastwood, RIP",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "",
+      "publishedAt": "2026-12-23T02:28:59.000Z",
+      "articleId": "eab12289ba4adf6a"
+    },
     {
       "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
       "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
@@ -384,17 +418,6 @@
       "articleId": "f4e101c6efcf60d3"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
-      "title": "Saturday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what […]",
-      "publishedAt": "2026-12-19T16:51:01.000Z",
-      "articleId": "07963ff8cc16d559"
-    },
-    {
       "id": "Construction Physics:https://www.construction-physics.com/p/reading-list-121926",
       "title": "Reading List 12/19/26",
       "url": "https://www.construction-physics.com/p/reading-list-121926",
@@ -405,17 +428,6 @@
       "summary": "US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more",
       "publishedAt": "2026-12-19T13:02:24.000Z",
       "articleId": "52e56d843181aebb"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
-      "title": "The Great Recession and fertility",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […]",
-      "publishedAt": "2026-12-19T07:40:01.000Z",
-      "articleId": "35f1e42b7cb6efc8"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology",

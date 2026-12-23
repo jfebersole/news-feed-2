@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "paywalled": false,
+  "access": "open",
+  "url": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html",
+  "source": "Marginal Revolution",
+  "title": "Matt Clifford on where the food is good and why",
+  "subtitle": null,
+  "byline": null,
+  "publishedAt": null,
+  "contentHtml": "<blockquote><p>Borrowing an approach from the economist <a href=\"https://www.nber.org/papers/w26020\" target=\"_blank\" rel=\"noopener noreferrer\">Joel Waldfogel</a>, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures:</p></blockquote>\n<ul>\n<li><a href=\"https://yougov.com/en-gb/articles/22632-italian-cuisine-worlds-most-popular\" target=\"_blank\" rel=\"noopener noreferrer\">YouGov</a> asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own.</li>\n<li><a href=\"https://www.tasteatlas.com/best/cuisines\" target=\"_blank\" rel=\"noopener noreferrer\">TasteAtlas</a> scores cuisines using ~700,000 ratings of individual foods.</li>\n<li><a href=\"https://www.ranker.com/list/countries-with-the-best-food/ranker-travel\" target=\"_blank\" rel=\"noopener noreferrer\">Ranker</a> has 88,000 people voting on which country has the best food. (They put the Kingdom of Naples 11th, so I wouldn’t rely on it alone.)</li>\n</ul>\n<blockquote><p>Each is flawed, but they agree surprisingly well: every pair correlates at between 0.6 and 0.8. So I averaged them. The top ten are <strong>Italy, Mexico, Japan, China, Greece, Spain, France, India, Thailand and Turkey</strong>…</p>\n<p>The best single predictor is disappointingly dull: population. On its own it explains over a third of the observed variation.</p>\n<p>There are 166 land borders between the countries in the data. The more populous neighbour has the better-regarded food <strong>75% of the time</strong>. The richer one wins just 53% of the time, i.e. a coin toss. Even in Frank’s nine hand-picked pairs, his winner is the bigger country in seven.</p>\n<p>Some of this is just fame. But I’d guess it’s also because we judge a cuisine by its greatest hits. A big country has more regions and more cooks, so it gets more tickets in the lottery. Its best ten dishes will tend to beat a small country’s best ten even if the average meal is identical. Frank gets close to this when he wonders how we’d rate Guatemala if it happened to contain Oaxaca.</p></blockquote>\n<p>Here is <a href=\"https://mattclifford.substack.com/p/can-you-run-a-regression-on-dinner\" target=\"_blank\" rel=\"noopener noreferrer\">the full essay</a>, Paul Romer should be happy.</p>",
+  "wordCount": 279,
+  "imageCount": 0,
+  "linkCount": 5
+}
