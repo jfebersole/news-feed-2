@@ -1,10 +1,32 @@
 {
-  "generatedAt": "2026-12-22T19:13:47.730Z",
-  "fetchedAt": "2026-12-22T19:13:47.727Z",
+  "generatedAt": "2026-12-23T00:25:12.283Z",
+  "fetchedAt": "2026-12-23T00:25:12.281Z",
   "sourceCount": 25,
-  "itemCount": 186,
-  "totalItemCount": 818,
+  "itemCount": 183,
+  "totalItemCount": 816,
   "items": [
+    {
+      "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "source": "Ezra Klein (NYT)",
+      "sourceUrl": "https://www.nytimes.com/by/ezra-klein",
+      "access": "paywalled",
+      "summary": "The jagged consequences of artificial intelligence.",
+      "publishedAt": "2026-12-22T22:42:24.000Z",
+      "articleId": "1d13e41af0e36e8c"
+    },
+    {
+      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/the-terrible-two",
+      "title": "The Terrible Two",
+      "url": "https://www.astralcodexten.com/p/the-terrible-two",
+      "source": "Astral Codex Ten",
+      "sourceUrl": "https://www.astralcodexten.com/",
+      "access": "open",
+      "summary": "...",
+      "publishedAt": "2026-12-22T21:45:26.000Z",
+      "articleId": "6a94af0e9c2bdf41"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
       "title": "A Theory of Complexity Aversion",
@@ -117,6 +139,18 @@
       "articleId": "afb5cf4c61376cfe"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
+      "title": "The Carolina Panthers Are… What, Exactly?",
+      "url": "https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Bryce Young and company boast one of the league’s best offenses this season — and some of the wildest week-to-week swings in performance on both sides of the ball in modern NFL history.",
+      "publishedAt": "2026-12-22T10:01:20.000Z",
+      "articleId": "a309b4d9dec71c1c"
+    },
+    {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
       "title": "*The Race for Rare Earths*",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html",
@@ -204,18 +238,6 @@
       "summary": "The most popular and most important posts on Stratechery in 2026.",
       "publishedAt": "2026-12-21T11:00:00.000Z",
       "articleId": "0f6cf29da91e870a"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-college-football-playoffs-elite",
-      "title": "The College Football Playoff’s Elite Eight Is a Clash of Pedigrees",
-      "url": "https://neilpaine.substack.com/p/the-college-football-playoffs-elite",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Utah, Wake Forest, Iowa and BYU are making history. Georgia, Notre Dame, Miami and Texas have plenty of it already.",
-      "publishedAt": "2026-12-21T10:01:49.000Z",
-      "articleId": "7a6db7ba6986503d"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
@@ -317,17 +339,6 @@
       "articleId": "386ced4f2b139c8f"
     },
     {
-      "id": "Ezra Klein (NYT):https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
-      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-      "source": "Ezra Klein (NYT)",
-      "sourceUrl": "https://www.nytimes.com/by/ezra-klein",
-      "access": "paywalled",
-      "summary": "The jagged consequences of artificial intelligence.",
-      "publishedAt": "2026-12-20T07:08:58.000Z",
-      "articleId": "1d13e41af0e36e8c"
-    },
-    {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
       "title": "The Effects of Teacher-Facing Generative AI",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html",
@@ -394,17 +405,6 @@
       "summary": "US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more",
       "publishedAt": "2026-12-19T13:02:24.000Z",
       "articleId": "52e56d843181aebb"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-14-18",
-      "title": "The Week That Was (December 14-18, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-14-18",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-19T10:01:35.000Z",
-      "articleId": "c2f23328fa67e577"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
@@ -1050,18 +1050,6 @@
       "summary": "How Europe’s nations can break the gridlock and unleash an AI infrastructure boom",
       "publishedAt": "2026-12-11T17:48:47.000Z",
       "articleId": "03ce6e4a356f76b5"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-case-for-yglesias-bashing",
-      "title": "The case for Yglesias-bashing",
-      "url": "https://www.slowboring.com/p/the-case-for-yglesias-bashing",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Plus New York factionalism and the prospects for comprehensive immigration reform",
-      "publishedAt": "2026-12-11T11:02:15.000Z",
-      "articleId": "946f6f5b348e6f0a"
     },
     {
       "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7854438/2026/12/11/giants-seahawks-week-14-preview-malik-nabers-jj-mccarthy/",
@@ -1918,17 +1906,6 @@
       "articleId": "add6560ea07e62fb"
     },
     {
-      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/anima-bicameral",
-      "title": "Anima, Bicameral",
-      "url": "https://www.astralcodexten.com/p/anima-bicameral",
-      "source": "Astral Codex Ten",
-      "sourceUrl": "https://www.astralcodexten.com/",
-      "access": "open",
-      "summary": "...",
-      "publishedAt": "2026-11-25T21:20:38.000Z",
-      "articleId": "c70b40fb54d0d348"
-    },
-    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/how-to-make-thanksgiving-even-better",
       "title": "How to make Thanksgiving even better",
       "url": "https://www.noahpinion.blog/p/how-to-make-thanksgiving-even-better",
@@ -2074,17 +2051,6 @@
       "summary": "The Jaguars entered Sunday with one of the hottest offenses in the NFL. The Giants didn't care. \"They (had) to come see us.\"",
       "publishedAt": "2026-11-23T11:00:41.000Z",
       "articleId": "8c46818e663a7201"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7793452/2026/11/22/new-york-giants-jacksonville-jaguars-result-score/",
-      "title": "Giants defense torments Jaguars en route to signature win: Is NY a real contender?",
-      "url": "https://www.nytimes.com/athletic/7793452/2026/11/22/new-york-giants-jacksonville-jaguars-result-score/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "The Giants tormented Jacksonville QB Trevor Lawrence, sacking him three times and intercepting him twice.",
-      "publishedAt": "2026-11-23T00:04:04.000Z",
-      "articleId": "7ab237531076ff4d"
     }
   ],
   "weather": null,
@@ -2183,7 +2149,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 2,
+      "itemCount": 1,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2207,7 +2173,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 12,
+      "itemCount": 11,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
