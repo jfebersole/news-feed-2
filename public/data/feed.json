@@ -1,10 +1,90 @@
 {
-  "generatedAt": "2026-12-24T10:09:58.033Z",
-  "fetchedAt": "2026-12-24T10:09:58.031Z",
+  "generatedAt": "2026-12-24T17:41:01.267Z",
+  "fetchedAt": "2026-12-24T17:41:01.265Z",
   "sourceCount": 25,
-  "itemCount": 184,
-  "totalItemCount": 816,
+  "itemCount": 183,
+  "totalItemCount": 817,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. Andrew Batson jazz recommendations. 2. Arnold Kling on the struggle to matter. 3. Data on economics articles written with AI. 4. Fingerprinting chess players with their move timings. 5. Bring back the boarding house. 6. AI is progressing only slowly with comedic taste. 7. What happens in the Lok Sabha? 8. Michael Holoyd, RIP. […]",
+      "publishedAt": "2026-12-24T16:55:11.000Z",
+      "articleId": "86c77e44b829d606"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/im-giving-what-i-can-and-you-should",
+      "title": "I’m giving what I can and you should too",
+      "url": "https://www.slowboring.com/p/im-giving-what-i-can-and-you-should",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "open",
+      "summary": "Committing yourself to helping others",
+      "publishedAt": "2026-12-24T16:01:01.000Z",
+      "articleId": "2a65a898b6926929"
+    },
+    {
+      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/which-christmas-classics-are-we-forgetting",
+      "title": "Which Christmas Classics are We Forgetting?",
+      "url": "https://www.cantgetmuchhigher.com/p/which-christmas-classics-are-we-forgetting",
+      "source": "Can't Get Much Higher",
+      "sourceUrl": "https://www.cantgetmuchhigher.com/",
+      "access": "open",
+      "summary": "Not everything about Christmas is forever",
+      "publishedAt": "2026-12-24T14:31:05.000Z",
+      "articleId": "768196206cf629e3"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
+      "title": "Santa: An Interesting Perspective",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived seventeen centuries ago can still, through his intercession, move otherwise sensible adults to sneak about their own house in […]",
+      "publishedAt": "2026-12-24T12:18:17.000Z",
+      "articleId": "fe28bed9cc26b976"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-gov",
+      "title": "“The Argument” podcast, ad free: Gov. Kathy Hochul joins us LIVE",
+      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-gov",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
+      "publishedAt": "2026-12-24T11:01:09.000Z",
+      "articleId": "064f66563b500d32"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-case-for-a-hardwired-ai-pause",
+      "title": "The case for a “hardwired” A.I. pause",
+      "url": "https://www.slowboring.com/p/the-case-for-a-hardwired-ai-pause",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Plus digital ID, some movie recommendations, and an abundance agenda for pharmaceuticals",
+      "publishedAt": "2026-12-24T11:01:01.000Z",
+      "articleId": "73fd9ecdab9e9259"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/welcome-to-the-nbas-unofficial-opening",
+      "title": "Welcome to the NBA’s Unofficial Opening Day. (A Lot Has Already Been Decided.)",
+      "url": "https://neilpaine.substack.com/p/welcome-to-the-nbas-unofficial-opening",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "By Christmas, the vast majority of eventual playoff teams are already in position, and the championship picture is even clearer. So what can we still learn from holiday hoops?",
+      "publishedAt": "2026-12-24T10:01:53.000Z",
+      "articleId": "0d7f4da1bf2563a3"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
       "title": "Economic Development and the Production of Eminent Individuals",
@@ -417,28 +497,6 @@
       "summary": "The most popular and most important posts on Stratechery in 2026.",
       "publishedAt": "2026-12-21T11:00:00.000Z",
       "articleId": "0f6cf29da91e870a"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
-      "title": "Germany fact of the day",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a ban under the country’s 1949 constitution. Only the country’s constitutional court, based in Karlsruhe, can impose a ban on a party. […]",
-      "publishedAt": "2026-12-21T09:57:30.000Z",
-      "articleId": "dfb319ecd4d29dee"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
-      "title": "The Lucas Museum of Narrative Art, Los Angeles",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […]",
-      "publishedAt": "2026-12-21T06:00:30.000Z",
-      "articleId": "35a1f95560b3a5cf"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/the-universe-has-memory-now",
@@ -940,18 +998,6 @@
       "articleId": "e519a84046ac3d1e"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/2026-was-a-terrible-year-for-the",
-      "title": "2026 was a terrible year for the housing market",
-      "url": "https://www.slowboring.com/p/2026-was-a-terrible-year-for-the",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Many local governments are trying to boost housing, but the macro headwinds are severe.",
-      "publishedAt": "2026-12-14T23:01:30.000Z",
-      "articleId": "5e54626e928a2c5e"
-    },
-    {
       "id": "Money Stuff (Bloomberg):https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/tabbdtw4x7fpcfikggbzfv08sb80gdjnbasq68r5.html",
       "title": "Money Stuff: Nvidia Will Rent Some Chips",
       "url": "https://kill-the-newsletter.com/feeds/gny0ji85cmjhbsuwjspj/entries/tabbdtw4x7fpcfikggbzfv08sb80gdjnbasq68r5.html",
@@ -997,17 +1043,6 @@
       "articleId": "0ba190b97befb739"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-lefts-bernie-succession-crisis",
-      "title": "The left’s Bernie succession crisis",
-      "url": "https://www.slowboring.com/p/the-lefts-bernie-succession-crisis",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "open",
-      "summary": "What happens to the 2028 field without Alexandria Ocasio-Cortez",
-      "publishedAt": "2026-12-14T11:02:42.000Z",
-      "articleId": "c9ef27d88b1abbe2"
-    },
-    {
       "id": "Josh Barro:https://www.joshbarro.com/p/we-can-just-ban-sports-betting",
       "title": "We Can Just Ban Sports Betting",
       "url": "https://www.joshbarro.com/p/we-can-just-ban-sports-betting",
@@ -1039,18 +1074,6 @@
       "summary": "Sam Darnold finished with a perfect 158.3 passer rating in Sunday's rout of the Giants.",
       "publishedAt": "2026-12-14T00:35:14.000Z",
       "articleId": "ab55b9e6f890202a"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/sunday-thread-mailbag-acb",
-      "title": "Sunday Thread + Mailbag",
-      "url": "https://www.slowboring.com/p/sunday-thread-mailbag-acb",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "full",
-      "summary": "Ask your questions below.",
-      "publishedAt": "2026-12-13T18:01:15.000Z",
-      "articleId": "495e1f81bc19a5ce"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
@@ -2030,39 +2053,6 @@
       "summary": "I think AI coding tools are miraculous. So why do I feel so unsettled?",
       "publishedAt": "2026-11-24T18:24:31.000Z",
       "articleId": "42fa149b9bf9957a"
-    },
-    {
-      "id": "Works in Progress:https://www.worksinprogress.news/p/how-to-make-a-lovable-city",
-      "title": "How to make a lovable city",
-      "url": "https://www.worksinprogress.news/p/how-to-make-a-lovable-city",
-      "source": "Works in Progress",
-      "sourceUrl": "https://www.worksinprogress.news/",
-      "access": "open",
-      "summary": "Camillo Sitte made the blueprint for beautiful cities. Here are his five principles.",
-      "publishedAt": "2026-11-24T16:10:36.000Z",
-      "articleId": "f7bb07f538cbbaab"
-    },
-    {
-      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/days-of-the-week-an-album-a-day",
-      "title": "Days of the Week: An Album a Day",
-      "url": "https://www.cantgetmuchhigher.com/p/days-of-the-week-an-album-a-day",
-      "source": "Can't Get Much Higher",
-      "sourceUrl": "https://www.cantgetmuchhigher.com/",
-      "access": "open",
-      "summary": "Featuring Deftones, Bill Evans, Nicki Minaj, and others",
-      "publishedAt": "2026-11-24T14:31:40.000Z",
-      "articleId": "709bcbfa4b5ae42e"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7808233/2026/11/24/new-york-giants-paulson-adebo-greg-newsome-jaguars-dennard-wilson/",
-      "title": "After riding bench most of the season, Paulson Adebo stepped up when Giants needed him most",
-      "url": "https://www.nytimes.com/athletic/7808233/2026/11/24/new-york-giants-paulson-adebo-greg-newsome-jaguars-dennard-wilson/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "Cutting Adebo in the offseason felt like a no-brainer, but the veteran could force the Giants to reassess if he keeps playing this well.",
-      "publishedAt": "2026-11-24T12:39:06.000Z",
-      "articleId": "cd6d15cf2df6b20c"
     }
   ],
   "weather": null,
@@ -2161,7 +2151,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 1,
+      "itemCount": 2,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
