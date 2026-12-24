@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-23T21:16:57.181Z",
-  "fetchedAt": "2026-12-23T21:16:57.176Z",
+  "generatedAt": "2026-12-24T02:30:14.888Z",
+  "fetchedAt": "2026-12-24T02:30:14.884Z",
   "sourceCount": 25,
   "itemCount": 184,
-  "totalItemCount": 817,
+  "totalItemCount": 816,
   "items": [
+    {
+      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "source": "Astral Codex Ten",
+      "sourceUrl": "https://www.astralcodexten.com/",
+      "access": "open",
+      "summary": "...",
+      "publishedAt": "2026-12-23T21:17:16.000Z",
+      "articleId": "0412a1533ed226ab"
+    },
     {
       "id": "Silver Bulletin:https://www.natesilver.net/p/the-18-regions-of-the-united-states",
       "title": "The 18 regions of the United States",
@@ -27,6 +38,17 @@
       "summary": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A basket of 115 global life sciences technology companies added 33 per cent to their market values between the start […]",
       "publishedAt": "2026-12-23T19:54:09.000Z",
       "articleId": "85369a6f692de05d"
+    },
+    {
+      "id": "Scott Sumner:https://scottsumner.substack.com/p/bad-intentions",
+      "title": "Bad intentions",
+      "url": "https://scottsumner.substack.com/p/bad-intentions",
+      "source": "Scott Sumner",
+      "sourceUrl": "https://scottsumner.substack.com/",
+      "access": "open",
+      "summary": "Why commies are more respectable than fascists",
+      "publishedAt": "2026-12-23T18:02:03.000Z",
+      "articleId": "a7c10af59a8ca67d"
     },
     {
       "id": "J. Kenji López-Alt:https://kill-the-newsletter.com/feeds/1f43x14oa0jh1nq3ojfk/entries/mbo29q1dqguorwtaffkry5c4zmvd9qpij38s8ct6.html",
@@ -1053,18 +1075,6 @@
       "articleId": "d7f2e329fb6d7914"
     },
     {
-      "id": "Slow Boring:https://www.slowboring.com/p/todays-millennials-tomorrows-boomers",
-      "title": "Today’s millennials, tomorrow’s boomers",
-      "url": "https://www.slowboring.com/p/todays-millennials-tomorrows-boomers",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Congress isn’t really getting younger. Everyone is getting older.",
-      "publishedAt": "2026-12-12T14:01:46.000Z",
-      "articleId": "ba045055b56fbd40"
-    },
-    {
       "id": "Construction Physics:https://www.construction-physics.com/p/reading-list-121226",
       "title": "Reading List 12/12/26",
       "url": "https://www.construction-physics.com/p/reading-list-121226",
@@ -1909,17 +1919,6 @@
       "articleId": "d114f4238c8d75c2"
     },
     {
-      "id": "Astral Codex Ten:https://www.astralcodexten.com/p/book-review-contest-2026-winners",
-      "title": "Book Review Contest 2026 Winners",
-      "url": "https://www.astralcodexten.com/p/book-review-contest-2026-winners",
-      "source": "Astral Codex Ten",
-      "sourceUrl": "https://www.astralcodexten.com/",
-      "access": "open",
-      "summary": "...",
-      "publishedAt": "2026-11-27T20:32:19.000Z",
-      "articleId": "b3b3484a476cb9a6"
-    },
-    {
       "id": "Noahpinion:https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
       "title": "The coming age of sodium-ion batteries",
       "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
@@ -2186,7 +2185,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 12,
+      "itemCount": 11,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
