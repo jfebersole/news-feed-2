@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-26T09:46:36.826Z",
-  "fetchedAt": "2026-12-26T09:46:36.823Z",
+  "generatedAt": "2026-12-26T16:17:11.012Z",
+  "fetchedAt": "2026-12-26T16:17:11.007Z",
   "sourceCount": 25,
-  "itemCount": 179,
-  "totalItemCount": 817,
+  "itemCount": 178,
+  "totalItemCount": 816,
   "items": [
+    {
+      "id": "Construction Physics:https://www.construction-physics.com/p/top-construction-physics-posts-of",
+      "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+      "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+      "source": "Construction Physics",
+      "sourceUrl": "https://www.construction-physics.com/",
+      "access": "open",
+      "summary": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+      "publishedAt": "2026-12-26T13:37:13.000Z",
+      "articleId": "9e228c6ac4fbd053"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
       "title": "Hey AIs!",
@@ -892,18 +903,6 @@
       "summary": "Cycles of taste cannot explain the unpopularity of postwar building.",
       "publishedAt": "2026-12-16T11:13:52.000Z",
       "articleId": "141627e02de90bad"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/kids-should-do-homework",
-      "title": "Kids should do homework",
-      "url": "https://www.slowboring.com/p/kids-should-do-homework",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Leveling down in the name of “equity” is a bad bet.",
-      "publishedAt": "2026-12-16T11:02:19.000Z",
-      "articleId": "29d5fcd69049200b"
     },
     {
       "id": "Stratechery:https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
@@ -1994,17 +1993,6 @@
       "summary": "As I noted in my last essay, I increasingly think that the process of creating new technologies is usefully thought of as a search process — the would-be inventor must sift through a huge mass of possibilities and pluck out from within it the specific arrangement of phenomena, parts, and components that actually performs some useful function.",
       "publishedAt": "2026-11-27T15:58:24.000Z",
       "articleId": "ec4e1a4be053a10a"
-    },
-    {
-      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/does-thanksgiving-music-exist-c1e",
-      "title": "Does Thanksgiving Music Exist?",
-      "url": "https://www.cantgetmuchhigher.com/p/does-thanksgiving-music-exist-c1e",
-      "source": "Can't Get Much Higher",
-      "sourceUrl": "https://www.cantgetmuchhigher.com/",
-      "access": "open",
-      "summary": "Revisiting a classic for the holiday",
-      "publishedAt": "2026-11-26T14:03:38.000Z",
-      "articleId": "43516e3e4ec43c98"
     }
   ],
   "weather": null,
@@ -2127,7 +2115,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 10,
+      "itemCount": 9,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
