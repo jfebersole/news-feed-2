@@ -1,10 +1,44 @@
 {
-  "generatedAt": "2026-12-27T14:30:12.360Z",
-  "fetchedAt": "2026-12-27T14:30:12.355Z",
+  "generatedAt": "2026-12-27T19:40:20.348Z",
+  "fetchedAt": "2026-12-27T19:40:20.346Z",
   "sourceCount": 25,
-  "itemCount": 179,
-  "totalItemCount": 817,
+  "itemCount": 180,
+  "totalItemCount": 818,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy, […]",
+      "publishedAt": "2026-12-27T18:21:40.000Z",
+      "articleId": "b01510592948dccf"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/sunday-thread-mailbag-88d",
+      "title": "Sunday Thread + Mailbag",
+      "url": "https://www.slowboring.com/p/sunday-thread-mailbag-88d",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "full",
+      "summary": "Ask your questions below.",
+      "publishedAt": "2026-12-27T18:01:04.000Z",
+      "articleId": "01411690749c26d4"
+    },
+    {
+      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/this-newsletter-needs-to-change-2026",
+      "title": "This Newsletter Needs to Change: 2026",
+      "url": "https://www.cantgetmuchhigher.com/p/this-newsletter-needs-to-change-2026",
+      "source": "Can't Get Much Higher",
+      "sourceUrl": "https://www.cantgetmuchhigher.com/",
+      "access": "open",
+      "summary": "Or, The State of the Newsletter in 2026",
+      "publishedAt": "2026-12-27T15:01:51.000Z",
+      "articleId": "2a219df23f1f677a"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026",
       "title": "The Top MR Posts of 2026",
@@ -247,17 +281,6 @@
       "summary": "Not everything about Christmas is forever",
       "publishedAt": "2026-12-24T14:31:05.000Z",
       "articleId": "768196206cf629e3"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
-      "title": "Santa: An Interesting Perspective",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived seventeen centuries ago can still, through his intercession, move otherwise sensible adults to sneak about their own house in […]",
-      "publishedAt": "2026-12-24T12:18:17.000Z",
-      "articleId": "fe28bed9cc26b976"
     },
     {
       "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-gov",
@@ -1993,17 +2016,6 @@
       "summary": "A guest post by Alex Shoer",
       "publishedAt": "2026-11-27T19:42:40.000Z",
       "articleId": "193f6798336dcc10"
-    },
-    {
-      "id": "Construction Physics:https://www.construction-physics.com/p/the-invention-algorithm",
-      "title": "The Invention Algorithm",
-      "url": "https://www.construction-physics.com/p/the-invention-algorithm",
-      "source": "Construction Physics",
-      "sourceUrl": "https://www.construction-physics.com/",
-      "access": "open",
-      "summary": "As I noted in my last essay, I increasingly think that the process of creating new technologies is usefully thought of as a search process — the would-be inventor must sift through a huge mass of possibilities and pluck out from within it the specific arrangement of phenomena, parts, and components that actually performs some useful function.",
-      "publishedAt": "2026-11-27T15:58:24.000Z",
-      "articleId": "ec4e1a4be053a10a"
     }
   ],
   "weather": null,
@@ -2126,7 +2138,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 9,
+      "itemCount": 10,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
