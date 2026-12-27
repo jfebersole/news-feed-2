@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-27T19:40:20.348Z",
-  "fetchedAt": "2026-12-27T19:40:20.346Z",
+  "generatedAt": "2026-12-27T23:45:09.931Z",
+  "fetchedAt": "2026-12-27T23:45:09.928Z",
   "sourceCount": 25,
   "itemCount": 180,
   "totalItemCount": 818,
   "items": [
+    {
+      "id": "Noahpinion:https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
+      "title": "Japan, Inc. can thrive in the age of AI",
+      "url": "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
+      "source": "Noahpinion",
+      "sourceUrl": "https://www.noahpinion.blog/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "The country doesn’t have leading models, but it could excel at AI adoption.",
+      "publishedAt": "2026-12-27T23:16:52.000Z",
+      "articleId": "916d9fa1006a4efb"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
       "title": "Sunday assorted links",
@@ -2005,17 +2017,6 @@
       "summary": "A guest post by Alec Stapp of the Institute for Progress",
       "publishedAt": "2026-11-28T17:17:22.000Z",
       "articleId": "d114f4238c8d75c2"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
-      "title": "The coming age of sodium-ion batteries",
-      "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "A guest post by Alex Shoer",
-      "publishedAt": "2026-11-27T19:42:40.000Z",
-      "articleId": "193f6798336dcc10"
     }
   ],
   "weather": null,
