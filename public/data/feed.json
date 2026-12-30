@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-29T23:29:05.595Z",
-  "fetchedAt": "2026-12-29T23:29:05.589Z",
+  "generatedAt": "2026-12-30T06:06:08.754Z",
+  "fetchedAt": "2026-12-30T06:06:08.750Z",
   "sourceCount": 25,
-  "itemCount": 185,
-  "totalItemCount": 818,
+  "itemCount": 182,
+  "totalItemCount": 817,
   "items": [
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia",
+      "title": "Come to Armenia",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […]",
+      "publishedAt": "2026-12-30T05:32:30.000Z",
+      "articleId": "c781b1e34d618dcd"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
       "title": "Private equity markets in everything",
@@ -82,6 +93,18 @@
       "summary": "New York still has a strong chance of winning the NFC East, but its margin for error shrank after Monday's defeat.",
       "publishedAt": "2026-12-29T10:30:43.000Z",
       "articleId": "9e0dfe8f176194e4"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/is-jaxon-smith-njigba-having-the",
+      "title": "Is Jaxon Smith-Njigba Having the GOAT Wide Receiver Season?",
+      "url": "https://neilpaine.substack.com/p/is-jaxon-smith-njigba-having-the",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "How much credit you give JSN for thriving in the NFL’s most run-heavy offense could decide his place among the best years since 1970.",
+      "publishedAt": "2026-12-29T10:01:09.000Z",
+      "articleId": "68384b620c60f547"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
@@ -366,17 +389,6 @@
       "articleId": "fb54d83360623f1e"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
-      "title": "Why Are We Conscious?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "From the QJE yet!: Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the […]",
-      "publishedAt": "2026-12-26T17:19:03.000Z",
-      "articleId": "2f2b3a9bd9dc72ee"
-    },
-    {
       "id": "Construction Physics:https://www.construction-physics.com/p/top-construction-physics-posts-of",
       "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
       "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
@@ -386,17 +398,6 @@
       "summary": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
       "publishedAt": "2026-12-26T13:37:13.000Z",
       "articleId": "9e228c6ac4fbd053"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-21-25",
-      "title": "The Week That Was (December 21-25, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-21-25",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-26T10:02:01.000Z",
-      "articleId": "c899ae2c7f8d21ec"
     },
     {
       "id": "Walking the World:https://walkingtheworld.substack.com/p/various-thoughts-from-a-christmas",
@@ -420,17 +421,6 @@
       "summary": "And in the long run, they will make the U.S. more resilient.",
       "publishedAt": "2026-12-25T19:37:56.000Z",
       "articleId": "bdc36d07f04168f2"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-ghosts-of-christmas-sports-past",
-      "title": "The Ghosts of Christmas-Sports Past",
-      "url": "https://neilpaine.substack.com/p/the-ghosts-of-christmas-sports-past",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "Which sports really own which holidays — and whatever happened to Christmas hockey??",
-      "publishedAt": "2026-12-25T10:01:47.000Z",
-      "articleId": "fec981eb8baae8b1"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/what-child-is-this",
@@ -2052,28 +2042,6 @@
       "summary": "Traditional architecture is alive and well in Lahore. A photo essay of Kamil Khan Mumtaz’s greatest works.",
       "publishedAt": "2026-11-30T14:13:04.000Z",
       "articleId": "602df42c02cbdffb"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7823474/2026/11/29/giants-gritty-win-colts-john-harbaugh/",
-      "title": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts",
-      "url": "https://www.nytimes.com/athletic/7823474/2026/11/29/giants-gritty-win-colts-john-harbaugh/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "The Giants are 7-3-1 in Harbaugh's first season as New York's coach, and the changes are palpable.",
-      "publishedAt": "2026-11-30T01:34:51.000Z",
-      "articleId": "1e64a3d197dd98d3"
-    },
-    {
-      "id": "Noahpinion:https://www.noahpinion.blog/p/why-rabbits-0d2",
-      "title": "Why rabbits?",
-      "url": "https://www.noahpinion.blog/p/why-rabbits-0d2",
-      "source": "Noahpinion",
-      "sourceUrl": "https://www.noahpinion.blog/",
-      "access": "open",
-      "summary": "A repost.",
-      "publishedAt": "2026-11-30T01:01:33.000Z",
-      "articleId": "3f5e7cb5b4bf2c68"
     }
   ],
   "weather": null,
@@ -2172,7 +2140,7 @@
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
       "mode": "rss-proxy",
-      "itemCount": 3,
+      "itemCount": 2,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
