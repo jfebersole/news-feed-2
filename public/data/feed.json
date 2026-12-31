@@ -1,20 +1,89 @@
 {
-  "generatedAt": "2026-12-31T10:39:49.594Z",
-  "fetchedAt": "2026-12-31T10:39:49.591Z",
+  "generatedAt": "2026-12-31T18:39:04.625Z",
+  "fetchedAt": "2026-12-31T18:39:04.623Z",
   "sourceCount": 25,
-  "itemCount": 191,
-  "totalItemCount": 855,
+  "itemCount": 183,
+  "totalItemCount": 819,
   "items": [
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/what-i-learned-from-the-322-posts",
-      "title": "What I Learned From the 322 Posts I Wrote in 2026",
-      "url": "https://neilpaine.substack.com/p/what-i-learned-from-the-322-posts",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
       "access": "open",
-      "summary": "What a year of posting (almost) every day tells us about sports, and the evolution of Neil’s Substack.",
-      "publishedAt": "2026-12-31T10:01:58.000Z",
-      "articleId": "52d0a3987b3086ba"
+      "summary": "1. Joanna Biggs on Ingeborg Bachmann. 2. Daniella Sheir on Ingmar Bergman. 3. On the Rondeau Couperin project (NYT). 4. Bill Allen, RIP. 5. Zhengdong Wang year-end letter on AI. 6. The Economist on what are possibly new tests of string theory. 7. Gavin Leech breakthroughs of the year. 8. Henry Oliver and Rebecca Lowe […]",
+      "publishedAt": "2026-12-31T16:51:21.000Z",
+      "articleId": "8660b426a3049207"
+    },
+    {
+      "id": "Understanding AI:https://www.understandingai.org/p/we-made-17-predictions-about-2026",
+      "title": "We made 17 predictions about 2026 — here’s how we did",
+      "url": "https://www.understandingai.org/p/we-made-17-predictions-about-2026",
+      "source": "Understanding AI",
+      "sourceUrl": "https://www.understandingai.org/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "We had nine good predictions and eight not-so-good ones.",
+      "publishedAt": "2026-12-31T16:41:59.000Z",
+      "articleId": "e29ef3b8752511b9"
+    },
+    {
+      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7900566/2026/12/31/giants-daniel-jones-qb-reunion-falcons/",
+      "title": "Giants pursued Daniel Jones reunion before Falcons elevated him to active roster: Source",
+      "url": "https://www.nytimes.com/athletic/7900566/2026/12/31/giants-daniel-jones-qb-reunion-falcons/",
+      "source": "Dan Duggan (The Athletic)",
+      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
+      "access": "paywalled",
+      "summary": "Jones declined the Giants’ interest and elected to stick with the Falcons.",
+      "publishedAt": "2026-12-31T13:35:55.000Z",
+      "articleId": "74707cc978e34064"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day",
+      "title": "Christmas fact of the day",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Searches for “Christmas gift husband” peak on December 17 every year, while searches for “Christmas gift wife” peak on December 23. Here are many other things Kent Hendricks learned this year.",
+      "publishedAt": "2026-12-31T13:11:40.000Z",
+      "articleId": "67d8f97926373e2f"
+    },
+    {
+      "id": "Construction Physics:https://www.construction-physics.com/p/the-federal-government-should-do",
+      "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+      "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+      "source": "Construction Physics",
+      "sourceUrl": "https://www.construction-physics.com/",
+      "access": "open",
+      "summary": "In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and automatically hit the brakes.",
+      "publishedAt": "2026-12-31T13:02:34.000Z",
+      "articleId": "7ef40638f075c21d"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/the-argument-podcast-ad-free-matt",
+      "title": "“The Argument” podcast, ad free: Matt and Jerusalem answer YOUR questions",
+      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-matt",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Stream this week’s episode without ads and get the transcript and show notes.",
+      "publishedAt": "2026-12-31T12:56:17.000Z",
+      "articleId": "26c0af2011d2a8f1"
+    },
+    {
+      "id": "Slow Boring:https://www.slowboring.com/p/lying-is-the-most-overrated-strategy",
+      "title": "Lying is the most overrated strategy in politics",
+      "url": "https://www.slowboring.com/p/lying-is-the-most-overrated-strategy",
+      "source": "Slow Boring",
+      "sourceUrl": "https://www.slowboring.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Plus data centers, Harry Potter, and more",
+      "publishedAt": "2026-12-31T11:02:26.000Z",
+      "articleId": "b353d955e39b9961"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
@@ -422,17 +491,6 @@
       "articleId": "20e54cffef33bf41"
     },
     {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet",
-      "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency […]",
-      "publishedAt": "2026-12-28T12:17:24.000Z",
-      "articleId": "7da0205c10f4684f"
-    },
-    {
       "id": "Slow Boring:https://www.slowboring.com/p/the-2028-democratic-presidential",
       "title": "The 2028 Democratic presidential primary tiers",
       "url": "https://www.slowboring.com/p/the-2028-democratic-presidential",
@@ -454,29 +512,6 @@
       "summary": "A game against another top NFC opponent will allow the Giants to establish themselves as a threat after Seattle destroyed them in Week 14.",
       "publishedAt": "2026-12-28T11:01:48.000Z",
       "articleId": "f076a4ac63e7099a"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/mario-lemieux-retired-as-hockeys",
-      "title": "Mario Lemieux Retired As Hockey’s Best Player. Then He Came Back As Hockey’s Best Player.",
-      "url": "https://neilpaine.substack.com/p/mario-lemieux-retired-as-hockeys",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Twenty-six years ago Sunday, Lemieux returned from a 44-month retirement. It took him 33 seconds to record a point — and no time at all to re-establish himself as the NHL’s best.",
-      "publishedAt": "2026-12-28T10:01:58.000Z",
-      "articleId": "e3881247bf81d9f9"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
-      "title": "Teortaxes rant on AI",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended.",
-      "publishedAt": "2026-12-28T07:50:10.000Z",
-      "articleId": "eb3064fd9d9a50fa"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
@@ -525,17 +560,6 @@
       "articleId": "9e228c6ac4fbd053"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-21-25",
-      "title": "The Week That Was (December 21-25, 2026)",
-      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-21-25",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
-      "publishedAt": "2026-12-26T10:02:01.000Z",
-      "articleId": "c899ae2c7f8d21ec"
-    },
-    {
       "id": "Walking the World:https://walkingtheworld.substack.com/p/various-thoughts-from-a-christmas",
       "title": "Various Thoughts from a Christmas Eve McDonald’s",
       "url": "https://walkingtheworld.substack.com/p/various-thoughts-from-a-christmas",
@@ -557,17 +581,6 @@
       "summary": "And in the long run, they will make the U.S. more resilient.",
       "publishedAt": "2026-12-25T19:37:56.000Z",
       "articleId": "bdc36d07f04168f2"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-ghosts-of-christmas-sports-past",
-      "title": "The Ghosts of Christmas-Sports Past",
-      "url": "https://neilpaine.substack.com/p/the-ghosts-of-christmas-sports-past",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "open",
-      "summary": "Which sports really own which holidays — and whatever happened to Christmas hockey??",
-      "publishedAt": "2026-12-25T10:01:47.000Z",
-      "articleId": "fec981eb8baae8b1"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/what-child-is-this",
@@ -625,18 +638,6 @@
       "summary": "Plus digital ID, some movie recommendations, and an abundance agenda for pharmaceuticals",
       "publishedAt": "2026-12-24T11:01:01.000Z",
       "articleId": "73fd9ecdab9e9259"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/welcome-to-the-nbas-unofficial-opening",
-      "title": "Welcome to the NBA’s Unofficial Opening Day. (A Lot Has Already Been Decided.)",
-      "url": "https://neilpaine.substack.com/p/welcome-to-the-nbas-unofficial-opening",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "By Christmas, the vast majority of eventual playoff teams are already in position, and the championship picture is even clearer. So what can we still learn from holiday hoops?",
-      "publishedAt": "2026-12-24T10:01:53.000Z",
-      "articleId": "0d7f4da1bf2563a3"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/noah-smith-and-arvind-subramanian",
@@ -727,18 +728,6 @@
       "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
       "publishedAt": "2026-12-23T10:17:35.000Z",
       "articleId": "4e06d230118d7a88"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/whatever-happened-to-the-teams-who",
-      "title": "Whatever Happened to the Teams Who Were Supposed to Win Forever?",
-      "url": "https://neilpaine.substack.com/p/whatever-happened-to-the-teams-who",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "From the Yankees to the Cowboys and Lakers, sports’ most prestigious franchises have lost their knack for winning championships — even as their brands remain as recognizable as ever.",
-      "publishedAt": "2026-12-23T10:01:43.000Z",
-      "articleId": "540ec6c3157e68de"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer",
@@ -853,18 +842,6 @@
       "articleId": "ea5f471662c6b5c2"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
-      "title": "The Carolina Panthers Are… What, Exactly?",
-      "url": "https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Bryce Young and company boast one of the league’s best offenses this season — and some of the wildest week-to-week swings in performance on both sides of the ball in modern NFL history.",
-      "publishedAt": "2026-12-22T10:01:20.000Z",
-      "articleId": "a309b4d9dec71c1c"
-    },
-    {
       "id": "One Useful Thing:https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
       "title": "Machines I Built in My Sleep",
       "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
@@ -896,18 +873,6 @@
       "summary": "Two Rules for Better Leftover Roast Meat Sandwiches Cold lamb sandwiches with punchy condiments make an excellent argument for roasting a bigger leg of lamb than you think you’ll need.Here’s a little so... ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ Two Rules for Better Leftover Roast Meat Sandwiches J. Kenji López-Alt Dec 21, 2026 View in app View in app Cold lamb sandwiches with punchy condiments make an excellent argument for roasting a bigger leg of lamb than you think you’ll need. Here’s a little something for those of you who find yourselves with some leftover Reverse-Seared Leg of Lamb and Mint Salsa Verde . (I know, I know… “ Leftovers? What are leftovers? ” ) I’m a big fan of cold roast lamb, particularly when it’s had a night in the fridge to sit around in some mint salsa verde I spooned over it the day before. In fact, if I know I’m going to be eating my leftover lamb cold, I’ll toss it with the leftover sauce before putting it away just to give it a bit of extra time to marinate in those flavors. That’s the thing about eating leftover roasts: they don’t eat like hot roasts, and I have a couple simple rules for dealing with that. First: Cold meat generally needs more seasoning than hot meat does. A slice of lamb that tasted perfectly seasoned straight out of the oven or hot on your plate can taste a little bland straight out of the fridge (particularly once you’ve stuck it between two big pieces of bread)....",
       "publishedAt": "2026-12-21T17:31:48.568Z",
       "articleId": "d0a5948c02201d00"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/my-five-favorite-papers-about-land",
-      "title": "My five favorite papers about land use",
-      "url": "https://www.slowboring.com/p/my-five-favorite-papers-about-land",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "The Christmas gift everyone will enjoy",
-      "publishedAt": "2026-12-21T11:01:41.000Z",
-      "articleId": "789cd5eeddecca54"
     },
     {
       "id": "Stratechery:https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
@@ -2092,62 +2057,6 @@
       "summary": "Featuring Neil Young, Eric Clapton, Joni Mitchell, and others",
       "publishedAt": "2026-12-02T14:31:10.000Z",
       "articleId": "10e2779e2fcd43ca"
-    },
-    {
-      "id": "The Lowe Post:https://zachlowe.substack.com/p/golden-state-warriors-steph-curry-trade-rumors",
-      "title": "The Warriors Still Have a Hand to Play",
-      "url": "https://zachlowe.substack.com/p/golden-state-warriors-steph-curry-trade-rumors",
-      "source": "The Lowe Post",
-      "sourceUrl": "https://zachlowe.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "I expect Golden State to be aggressive ahead of the trade deadline. Where that might lead, exactly, is unclear.",
-      "publishedAt": "2026-12-01T17:06:36.000Z",
-      "articleId": "25813f92ad1b4d64"
-    },
-    {
-      "id": "Silver Bulletin:https://www.natesilver.net/p/the-media-has-newsletter-envy",
-      "title": "The media has newsletter envy",
-      "url": "https://www.natesilver.net/p/the-media-has-newsletter-envy",
-      "source": "Silver Bulletin",
-      "sourceUrl": "https://www.natesilver.net/",
-      "access": "open",
-      "summary": "There’s no more free lunch. But newsletters are a better business than the legacy model they’re disrupting — if you put in the work.",
-      "publishedAt": "2026-12-01T16:25:58.000Z",
-      "articleId": "0ac953ca55efd2c1"
-    },
-    {
-      "id": "Can't Get Much Higher:https://www.cantgetmuchhigher.com/p/helping-those-in-extreme-poverty",
-      "title": "Helping Those in Extreme Poverty",
-      "url": "https://www.cantgetmuchhigher.com/p/helping-those-in-extreme-poverty",
-      "source": "Can't Get Much Higher",
-      "sourceUrl": "https://www.cantgetmuchhigher.com/",
-      "access": "open",
-      "summary": "A brief Giving Tuesday request",
-      "publishedAt": "2026-12-01T14:30:42.000Z",
-      "articleId": "e5a02c7a4a0dee31"
-    },
-    {
-      "id": "Works in Progress:https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-      "title": "The invention of the supermarket",
-      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-      "source": "Works in Progress",
-      "sourceUrl": "https://www.worksinprogress.news/",
-      "access": "open",
-      "summary": "The first supermarkets were cold and impersonal. That was their virtue.",
-      "publishedAt": "2026-12-01T13:55:01.000Z",
-      "articleId": "0a5bf18bf2f2eb99"
-    },
-    {
-      "id": "Dan Duggan (The Athletic):https://www.nytimes.com/athletic/7826900/2026/12/01/new-york-giants-j-j-mccarthy-winning-john-harbaugh/",
-      "title": "J.J. McCarthy hasn't been perfect for Giants, but he's doing enough to win",
-      "url": "https://www.nytimes.com/athletic/7826900/2026/12/01/new-york-giants-j-j-mccarthy-winning-john-harbaugh/",
-      "source": "Dan Duggan (The Athletic)",
-      "sourceUrl": "https://www.nytimes.com/athletic/author/dan-duggan/",
-      "access": "paywalled",
-      "summary": "Giants coach John Harbaugh wants his quarterback to play free and \"let it rip,\" and that's exactly what McCarthy's doing.",
-      "publishedAt": "2026-12-01T12:41:37.000Z",
-      "articleId": "962e598d86c4e01d"
     }
   ],
   "weather": null,
@@ -2197,16 +2106,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2237,16 +2146,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss",
-      "itemCount": 20,
+      "mode": "rss-proxy",
+      "itemCount": 10,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss",
-      "itemCount": 9,
+      "mode": "rss-proxy",
+      "itemCount": 2,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
@@ -2270,7 +2179,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 11,
+      "itemCount": 12,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
