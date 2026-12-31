@@ -1,10 +1,54 @@
 {
-  "generatedAt": "2026-12-31T02:33:52.934Z",
-  "fetchedAt": "2026-12-31T02:33:52.931Z",
+  "generatedAt": "2026-12-31T10:39:49.594Z",
+  "fetchedAt": "2026-12-31T10:39:49.591Z",
   "sourceCount": 25,
-  "itemCount": 183,
-  "totalItemCount": 818,
+  "itemCount": 191,
+  "totalItemCount": 855,
   "items": [
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/what-i-learned-from-the-322-posts",
+      "title": "What I Learned From the 322 Posts I Wrote in 2026",
+      "url": "https://neilpaine.substack.com/p/what-i-learned-from-the-322-posts",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "What a year of posting (almost) every day tells us about sports, and the evolution of Neil’s Substack.",
+      "publishedAt": "2026-12-31T10:01:58.000Z",
+      "articleId": "52d0a3987b3086ba"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
+      "title": "Myths, Morals, and Movies",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "From the most recent American Economic Review: Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring […]",
+      "publishedAt": "2026-12-31T08:33:09.000Z",
+      "articleId": "3851451d1ef08754"
+    },
+    {
+      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation",
+      "title": "Arthur Jafa and Tyler Cowen in conversation",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html",
+      "source": "Marginal Revolution",
+      "sourceUrl": "https://marginalrevolution.com/",
+      "access": "open",
+      "summary": "Yes, Arthur Jafa the famous artist. As a fan of CWT he requested me as his interviewer for a session at The New Museum, to accompany his major exhibit there. Please do note that several times Arthur deploys a word that I would not use, either publicly or privately. Apologies if that offends you! This […]",
+      "publishedAt": "2026-12-31T06:13:46.000Z",
+      "articleId": "2bcfcfc226e8ca08"
+    },
+    {
+      "id": "Noahpinion:https://www.noahpinion.blog/p/let-people-write-with-ai",
+      "title": "Let people write with AI",
+      "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
+      "source": "Noahpinion",
+      "sourceUrl": "https://www.noahpinion.blog/",
+      "access": "open",
+      "summary": "We have a tool that makes people better writers. Banning it forever isn’t an option.",
+      "publishedAt": "2026-12-31T04:38:36.000Z",
+      "articleId": "47b6f4b892c6b8b5"
+    },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
       "title": "Vox Populi 68% Vox Dei",
@@ -412,6 +456,18 @@
       "articleId": "f076a4ac63e7099a"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/mario-lemieux-retired-as-hockeys",
+      "title": "Mario Lemieux Retired As Hockey’s Best Player. Then He Came Back As Hockey’s Best Player.",
+      "url": "https://neilpaine.substack.com/p/mario-lemieux-retired-as-hockeys",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Twenty-six years ago Sunday, Lemieux returned from a 44-month retirement. It took him 33 seconds to record a point — and no time at all to re-establish himself as the NHL’s best.",
+      "publishedAt": "2026-12-28T10:01:58.000Z",
+      "articleId": "e3881247bf81d9f9"
+    },
+    {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
       "title": "Teortaxes rant on AI",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html",
@@ -421,17 +477,6 @@
       "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended.",
       "publishedAt": "2026-12-28T07:50:10.000Z",
       "articleId": "eb3064fd9d9a50fa"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
-      "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when […]",
-      "publishedAt": "2026-12-28T06:17:56.000Z",
-      "articleId": "7366f5ad7aa6fe9e"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
@@ -444,17 +489,6 @@
       "summary": "The country doesn’t have leading models, but it could excel at AI adoption.",
       "publishedAt": "2026-12-27T23:16:52.000Z",
       "articleId": "916d9fa1006a4efb"
-    },
-    {
-      "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
-      "title": "Sunday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html",
-      "source": "Marginal Revolution",
-      "sourceUrl": "https://marginalrevolution.com/",
-      "access": "open",
-      "summary": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy, […]",
-      "publishedAt": "2026-12-27T18:21:40.000Z",
-      "articleId": "b01510592948dccf"
     },
     {
       "id": "Slow Boring:https://www.slowboring.com/p/sunday-thread-mailbag-88d",
@@ -491,6 +525,17 @@
       "articleId": "9e228c6ac4fbd053"
     },
     {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-week-that-was-december-21-25",
+      "title": "The Week That Was (December 21-25, 2026)",
+      "url": "https://neilpaine.substack.com/p/the-week-that-was-december-21-25",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "A roundup of what I wrote, read, watched, etc. over the past week.",
+      "publishedAt": "2026-12-26T10:02:01.000Z",
+      "articleId": "c899ae2c7f8d21ec"
+    },
+    {
       "id": "Walking the World:https://walkingtheworld.substack.com/p/various-thoughts-from-a-christmas",
       "title": "Various Thoughts from a Christmas Eve McDonald’s",
       "url": "https://walkingtheworld.substack.com/p/various-thoughts-from-a-christmas",
@@ -512,6 +557,17 @@
       "summary": "And in the long run, they will make the U.S. more resilient.",
       "publishedAt": "2026-12-25T19:37:56.000Z",
       "articleId": "bdc36d07f04168f2"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-ghosts-of-christmas-sports-past",
+      "title": "The Ghosts of Christmas-Sports Past",
+      "url": "https://neilpaine.substack.com/p/the-ghosts-of-christmas-sports-past",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "Which sports really own which holidays — and whatever happened to Christmas hockey??",
+      "publishedAt": "2026-12-25T10:01:47.000Z",
+      "articleId": "fec981eb8baae8b1"
     },
     {
       "id": "Astral Codex Ten:https://www.astralcodexten.com/p/what-child-is-this",
@@ -569,6 +625,18 @@
       "summary": "Plus digital ID, some movie recommendations, and an abundance agenda for pharmaceuticals",
       "publishedAt": "2026-12-24T11:01:01.000Z",
       "articleId": "73fd9ecdab9e9259"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/welcome-to-the-nbas-unofficial-opening",
+      "title": "Welcome to the NBA’s Unofficial Opening Day. (A Lot Has Already Been Decided.)",
+      "url": "https://neilpaine.substack.com/p/welcome-to-the-nbas-unofficial-opening",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "By Christmas, the vast majority of eventual playoff teams are already in position, and the championship picture is even clearer. So what can we still learn from holiday hoops?",
+      "publishedAt": "2026-12-24T10:01:53.000Z",
+      "articleId": "0d7f4da1bf2563a3"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/noah-smith-and-arvind-subramanian",
@@ -659,6 +727,18 @@
       "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
       "publishedAt": "2026-12-23T10:17:35.000Z",
       "articleId": "4e06d230118d7a88"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/whatever-happened-to-the-teams-who",
+      "title": "Whatever Happened to the Teams Who Were Supposed to Win Forever?",
+      "url": "https://neilpaine.substack.com/p/whatever-happened-to-the-teams-who",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "From the Yankees to the Cowboys and Lakers, sports’ most prestigious franchises have lost their knack for winning championships — even as their brands remain as recognizable as ever.",
+      "publishedAt": "2026-12-23T10:01:43.000Z",
+      "articleId": "540ec6c3157e68de"
     },
     {
       "id": "Noahpinion:https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer",
@@ -771,6 +851,18 @@
       "summary": "Getting this right is core to my worldview",
       "publishedAt": "2026-12-22T11:02:08.000Z",
       "articleId": "ea5f471662c6b5c2"
+    },
+    {
+      "id": "Neil Paine:https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
+      "title": "The Carolina Panthers Are… What, Exactly?",
+      "url": "https://neilpaine.substack.com/p/the-carolina-panthers-are-what-exactly",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "paywalled",
+      "paywallType": "partial",
+      "summary": "Bryce Young and company boast one of the league’s best offenses this season — and some of the wildest week-to-week swings in performance on both sides of the ball in modern NFL history.",
+      "publishedAt": "2026-12-22T10:01:20.000Z",
+      "articleId": "a309b4d9dec71c1c"
     },
     {
       "id": "One Useful Thing:https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
@@ -2105,16 +2197,16 @@
     {
       "name": "Walking the World",
       "url": "https://walkingtheworld.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://walkingtheworld.substack.com/feed",
       "error": null
     },
     {
       "name": "Scott Sumner",
       "url": "https://scottsumner.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://scottsumner.substack.com/feed",
       "error": null
     },
@@ -2145,16 +2237,16 @@
     {
       "name": "The Lowe Post",
       "url": "https://zachlowe.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 10,
+      "mode": "rss",
+      "itemCount": 20,
       "feedUrl": "https://zachlowe.substack.com/feed",
       "error": null
     },
     {
       "name": "Neil Paine",
       "url": "https://neilpaine.substack.com/",
-      "mode": "rss-proxy",
-      "itemCount": 2,
+      "mode": "rss",
+      "itemCount": 9,
       "feedUrl": "https://neilpaine.substack.com/feed",
       "error": null
     },
