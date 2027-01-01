@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-31T18:39:04.625Z",
-  "fetchedAt": "2026-12-31T18:39:04.623Z",
+  "generatedAt": "2027-01-01T00:22:59.208Z",
+  "fetchedAt": "2027-01-01T00:22:59.205Z",
   "sourceCount": 25,
   "itemCount": 183,
-  "totalItemCount": 819,
+  "totalItemCount": 818,
   "items": [
+    {
+      "id": "Scott Sumner:https://scottsumner.substack.com/p/films-of-2026-q4",
+      "title": "Films of 2026: Q4",
+      "url": "https://scottsumner.substack.com/p/films-of-2026-q4",
+      "source": "Scott Sumner",
+      "sourceUrl": "https://scottsumner.substack.com/",
+      "access": "open",
+      "summary": "And a few observations on a complicated year.",
+      "publishedAt": "2026-12-31T17:54:54.000Z",
+      "articleId": "4d364e7dae6f74b5"
+    },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
       "title": "Thursday assorted links",
@@ -84,6 +95,17 @@
       "summary": "Plus data centers, Harry Potter, and more",
       "publishedAt": "2026-12-31T11:02:26.000Z",
       "articleId": "b353d955e39b9961"
+    },
+    {
+      "id": "Neil Paine:https://www.neilpaine.com/p/what-i-learned-from-the-322-posts",
+      "title": "What I Learned From the 322 Posts I Wrote in 2026",
+      "url": "https://www.neilpaine.com/p/what-i-learned-from-the-322-posts",
+      "source": "Neil Paine",
+      "sourceUrl": "https://neilpaine.substack.com/",
+      "access": "open",
+      "summary": "What a year of posting (almost) every day tells us about sports, and the evolution of Neil’s Substack.",
+      "publishedAt": "2026-12-31T10:01:58.000Z",
+      "articleId": "66308370065a7245"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
@@ -254,16 +276,16 @@
       "articleId": "4f6b38dee120b154"
     },
     {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/can-utah-save-us-from-a-pair-of-cfp",
+      "id": "Neil Paine:https://www.neilpaine.com/p/can-utah-save-us-from-a-pair-of-cfp",
       "title": "Can Utah Save Us From a Pair of CFP Reruns?",
-      "url": "https://neilpaine.substack.com/p/can-utah-save-us-from-a-pair-of-cfp",
+      "url": "https://www.neilpaine.com/p/can-utah-save-us-from-a-pair-of-cfp",
       "source": "Neil Paine",
       "sourceUrl": "https://neilpaine.substack.com/",
       "access": "paywalled",
       "paywallType": "partial",
       "summary": "The CFP’s four quarterfinal favorites are college football royalty. And if they all win, we’ll get two semifinal matchups we’ve already seen this season.",
       "publishedAt": "2026-12-30T10:02:12.000Z",
-      "articleId": "037953e037f39fac"
+      "articleId": "2b709dc453cb2492"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027",
@@ -364,18 +386,6 @@
       "summary": "New York still has a strong chance of winning the NFC East, but its margin for error shrank after Monday's defeat.",
       "publishedAt": "2026-12-29T10:30:43.000Z",
       "articleId": "9e0dfe8f176194e4"
-    },
-    {
-      "id": "Neil Paine:https://neilpaine.substack.com/p/is-jaxon-smith-njigba-having-the",
-      "title": "Is Jaxon Smith-Njigba Having the GOAT Wide Receiver Season?",
-      "url": "https://neilpaine.substack.com/p/is-jaxon-smith-njigba-having-the",
-      "source": "Neil Paine",
-      "sourceUrl": "https://neilpaine.substack.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "How much credit you give JSN for thriving in the NFL’s most run-heavy offense could decide his place among the best years since 1970.",
-      "publishedAt": "2026-12-29T10:01:09.000Z",
-      "articleId": "68384b620c60f547"
     },
     {
       "id": "Marginal Revolution:https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
@@ -828,18 +838,6 @@
       "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
       "publishedAt": "2026-12-22T11:16:08.000Z",
       "articleId": "bdfff98795b35583"
-    },
-    {
-      "id": "Slow Boring:https://www.slowboring.com/p/the-seven-biggest-myths-about-american",
-      "title": "The seven biggest myths about American politics",
-      "url": "https://www.slowboring.com/p/the-seven-biggest-myths-about-american",
-      "source": "Slow Boring",
-      "sourceUrl": "https://www.slowboring.com/",
-      "access": "paywalled",
-      "paywallType": "partial",
-      "summary": "Getting this right is core to my worldview",
-      "publishedAt": "2026-12-22T11:02:08.000Z",
-      "articleId": "ea5f471662c6b5c2"
     },
     {
       "id": "One Useful Thing:https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
@@ -2179,7 +2177,7 @@
       "name": "Slow Boring",
       "url": "https://www.slowboring.com/",
       "mode": "rss",
-      "itemCount": 12,
+      "itemCount": 11,
       "feedUrl": "https://www.slowboring.com/feed",
       "error": null
     },
